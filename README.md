@@ -7,7 +7,7 @@
 ```
 GitHub Actions（每天 21:30 UTC = 东亚早上）
   └─ pipeline/run_daily.py
-       ① 采集   sources.py        OpenAlex + arXiv，Crossref / Semantic Scholar 补充元数据与引用数
+       ① 采集   sources.py        OpenAlex + Crossref（核心期刊 ISSN + 检索词）+ arXiv，Semantic Scholar 补充引用数
        ② 筛选   select_papers.py  日期窗口 · DOI/arXiv/标题三重去重 · 关键词相关性 · 每领域配额
        ③ 分析   analyze.py        Claude 用英文生成一份结构化解读（含 AI 相关性评分，跑题论文自动丢弃）
        ④ 翻译   analyze.py        同一份解读忠实翻译成 zh / zh-hant / ja（四种语言内容完全一致）
@@ -68,14 +68,14 @@ python pipeline/import_manual.py work/candidates.json work/analyses.json --featu
 ## 上线步骤
 
 1. 推到 GitHub 仓库。
-2. 仓库 Settings → Secrets → Actions 添加 `ANTHROPIC_API_KEY`（必填），`OPENALEX_EMAIL`、`OPENALEX_API_KEY`、`S2_API_KEY`、`CROSSREF_MAILTO`（可选，提高限额）。
+2. 仓库 Settings → Secrets → Actions 添加 `ANTHROPIC_API_KEY`（必填），`OPENALEX_EMAIL`、`OPENALEX_API_KEY`、`S2_API_KEY`、`CROSSREF_MAILTO`（可选，提高限额）。注意：OpenAlex 无 key 时同一 IP 每天共用免费额度，用完后本次运行会自动跳过 OpenAlex、只用 Crossref 和 arXiv；建议免费申请 `OPENALEX_API_KEY`。
 3. Vercel 导入仓库（框架自动识别 Next.js），设置环境变量 `NEXT_PUBLIC_SITE_URL=https://你的域名`。
 4. **删除示例数据**：`data/papers/demo-*.json` 和 `data/weekly/2026-W49.json`（页面上标有"示例内容"）。
 5. Actions 页面手动触发一次 "Daily digest" 验证，之后每天自动运行。
 
 ## 调整领域与数量
 
-全部在 [data/topics.json](data/topics.json)：`openalex_queries`（检索词）、`arxiv_query`、`keywords`（相关性打分）、`max_per_topic` / `max_per_day`、`primary`（精选论文优先来自该领域）。新增领域只需加一项，网站自动生成对应页面。
+全部在 [data/topics.json](data/topics.json)：`openalex_queries`（检索词）、`crossref_issns`（核心期刊 ISSN，命中的论文排序优先）、`crossref_queries`、`arxiv_query`、`keywords`（相关性打分）、`max_per_topic` / `max_per_day`、`primary`（精选论文优先来自该领域）。新增领域只需加一项，网站自动生成对应页面。
 
 ## 成本（粗略估算）
 

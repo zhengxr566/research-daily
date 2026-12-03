@@ -28,6 +28,8 @@
         "urban green space",
         "urban heat island"
       ],
+      "crossref_issns": ["0169-2046", "0042-0980", "2399-8083", "0733-9488", "1618-8667", "0264-2751", "2413-8851"],
+      "crossref_queries": ["urban planning", "urban green space"],
       "arxiv_query": "abs:\"urban planning\" OR abs:\"green space\" OR abs:\"urban form\"",
       "keywords": ["urban", "city", "landscape", "green space", "green infrastructure", "park", "planning", "land use", "street", "neighborhood", "heat island", "vegetation"]
     },
@@ -64,8 +66,10 @@
         "ja": "交通計画、OD 分析、歩行行動、モビリティ、道路ネットワーク。"
       },
       "openalex_queries": ["travel behavior", "walkability", "human mobility", "public transit", "origin-destination"],
+      "crossref_issns": ["0361-1981", "2169-4052", "0965-8564", "0191-2615", "0968-090X", "1361-9209", "1366-5545", "1369-8478", "0966-6923", "0967-070X", "2214-367X", "0049-4488", "0144-1647", "2473-2907", "2673-7590", "2652-8800", "2213-624X", "2772-4247"],
+      "crossref_queries": ["public transport", "travel behaviour", "traffic safety", "road traffic"],
       "arxiv_query": "abs:\"human mobility\" OR abs:\"traffic forecasting\" OR abs:\"public transit\"",
-      "keywords": ["mobility", "transport", "transit", "traffic", "walking", "walkability", "cycling", "travel", "trip", "road network", "origin-destination"]
+      "keywords": ["mobility", "transport", "transportation", "transit", "traffic", "walking", "walkability", "cycling", "travel", "trip", "road network", "origin-destination", "vehicle", "road", "congestion", "metro", "bus", "railway", "commuter", "commuting", "driver", "pedestrian", "intersection", "evacuation"]
     },
     {
       "slug": "geospatial",
@@ -82,6 +86,8 @@
         "ja": "GIS、リモートセンシング、空間統計、GeoAI。"
       },
       "openalex_queries": ["remote sensing", "GeoAI", "spatial statistics", "street view imagery"],
+      "crossref_issns": ["1365-8816", "2072-4292", "2220-9964", "0924-2716", "0198-9715"],
+      "crossref_queries": ["GIS", "remote sensing"],
       "arxiv_query": "cat:physics.geo-ph OR abs:\"remote sensing\" OR abs:\"geospatial\"",
       "keywords": ["gis", "remote sensing", "satellite", "spatial", "geospatial", "geoai", "lidar", "street view", "spatiotemporal", "land cover"]
     }

@@ -87,6 +87,7 @@ def score(c: dict, keywords: list[str]) -> float:
     s += 1.0 if c.get("venue") and c["venue"] != "arXiv" else 0
     s += min((c.get("citations") or 0), 20) * 0.1
     s += min(len(c.get("abstract", "")) / 600, 1.5)
+    s += 6.0 if c.get("core_journal") else 0  # listed in the topic's crossref_issns
     return s
 
 

@@ -21,7 +21,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from envfile import load_env  # noqa: E402
 
 load_env()
-from sources import enrich_crossref, enrich_semantic_scholar, fetch_arxiv, fetch_openalex  # noqa: E402
+from sources import enrich_crossref, enrich_semantic_scholar, fetch_arxiv, fetch_crossref, fetch_openalex  # noqa: E402
 from select_papers import MIN_RELEVANCE, all_keys, dedupe, paper_id, relevance, score  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -41,15 +41,40 @@ def seen_keys() -> set[str]:
     return keys
 
 
+OPENALEX_EXHAUSTED = False
+
+
+def _mark_openalex_exhausted() -> None:
+    global OPENALEX_EXHAUSTED
+    OPENALEX_EXHAUSTED = True
+
+
 def collect(topic: dict, since: date, until: date, n: int) -> list[dict]:
     cands: list[dict] = []
     for q in topic.get("openalex_queries", []):
+        if OPENALEX_EXHAUSTED:
+            break
         try:
             got = fetch_openalex(q, since, until, per_page=min(n, 50))
             print(f"  OpenAlex '{q}': {len(got)}")
             cands += got
         except Exception as e:  # one failing source must not stop the day
             print(f"  ! OpenAlex '{q}' failed: {e}")
+            if "429" in str(e):
+                print("  ! OpenAlex daily quota used up - skipping OpenAlex for the rest of this run (set OPENALEX_API_KEY)")
+                _mark_openalex_exhausted()
+    # Crossref: core-journal ISSNs (high precision) + free-text queries (broader)
+    cr_jobs = ([("journals", None, topic["crossref_issns"])] if topic.get("crossref_issns") else []) + [(q, q, None) for q in topic.get("crossref_queries", [])]
+    for label, q, issns in cr_jobs:
+        try:
+            got = fetch_crossref(q, since, until, rows=min(n, 80) if issns else min(n, 40), issns=issns)
+            if issns:
+                for c in got:
+                    c["core_journal"] = True  # ranked higher in select_papers.score
+            print(f"  Crossref '{label}': {len(got)}")
+            cands += got
+        except Exception as e:
+            print(f"  ! Crossref '{label}' failed: {e}")
     if topic.get("arxiv_query"):
         try:
             got = fetch_arxiv(topic["arxiv_query"], since, max_results=n)

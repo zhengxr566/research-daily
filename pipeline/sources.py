@@ -1,11 +1,13 @@
-"""Step ① — paper collection from OpenAlex, arXiv, with Crossref / Semantic Scholar enrichment.
+"""Step ① — paper collection from OpenAlex, arXiv and Crossref, with Crossref / Semantic Scholar enrichment.
 
 Every fetcher returns a list of normalised "candidate" dicts:
     {title, abstract, authors, venue, published, doi, url, pdf_url, source, source_ids, open_access, citations}
 """
 from __future__ import annotations
 
+import html
 import os
+import re
 import time
 import xml.etree.ElementTree as ET
 from datetime import date
@@ -125,6 +127,64 @@ def fetch_arxiv(search_query: str, since: date, max_results: int = 60) -> list[d
             "concepts": [c.get("term", "") for c in e.findall("a:category", ATOM)],
         })
     time.sleep(3)  # arXiv asks for ≥3 s between calls
+    return out
+
+
+# ---------------------------------------------------------------- Crossref search
+def _strip_jats(s: str) -> str:
+    """Crossref abstracts are JATS XML fragments: drop tags, entities and a leading 'Abstract'."""
+    s = html.unescape(re.sub(r"<[^>]+>", " ", s or ""))
+    s = re.sub(r"\s+", " ", s).strip()
+    return re.sub(r"^(abstract|summary)\s*[:.]?\s*", "", s, flags=re.I)
+
+
+def _crossref_date(m: dict) -> str | None:
+    for key in ("published-online", "published", "published-print", "issued"):
+        parts = (m.get(key) or {}).get("date-parts") or [[]]
+        if len(parts[0]) == 3:
+            y, mo, d = parts[0]
+            return f"{y:04d}-{mo:02d}-{d:02d}"
+    return None
+
+
+def fetch_crossref(query: str | None, since: date, until: date, rows: int = 40, issns: list[str] | None = None) -> list[dict]:
+    """Recent journal articles with deposited abstracts, by free-text query and/or journal ISSN.
+
+    Crossref has no subject filter, so a bare query is noisy; listing core journals' ISSNs
+    gives high precision, and the relevance filter in select_papers handles the rest.
+    """
+    filt = [f"from-pub-date:{since}", f"until-pub-date:{until}", "has-abstract:true", "type:journal-article"]
+    filt += [f"issn:{i}" for i in (issns or [])]  # repeated issn filters are OR-ed by Crossref
+    params = {
+        "filter": ",".join(filt),
+        "rows": rows,
+        "select": "DOI,title,author,container-title,published,published-online,published-print,issued,abstract,license,is-referenced-by-count,link",
+    }
+    if query:
+        params["query.bibliographic"] = query
+    if os.getenv("CROSSREF_MAILTO"):
+        params["mailto"] = os.environ["CROSSREF_MAILTO"]
+    items = _get("https://api.crossref.org/works", params).json()["message"]["items"]
+    out = []
+    for m in items:
+        title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", (m.get("title") or [""])[0]))).strip()
+        doi = normalize_doi(m.get("DOI"))
+        pdf = next((l["URL"] for l in m.get("link", []) if l.get("content-type") == "application/pdf"), None)
+        out.append({
+            "title": title,
+            "abstract": _strip_jats(m.get("abstract", "")),
+            "authors": [" ".join(x for x in (a.get("given"), a.get("family")) if x) or a.get("name", "") for a in m.get("author", [])],
+            "venue": (m.get("container-title") or [None])[0],
+            "published": _crossref_date(m),
+            "doi": doi,
+            "url": f"https://doi.org/{doi}" if doi else None,
+            "pdf_url": pdf,
+            "source": "Crossref",
+            "source_ids": {},
+            "open_access": any("creativecommons" in (l.get("URL") or "") for l in m.get("license", [])),
+            "citations": m.get("is-referenced-by-count"),
+            "concepts": [],
+        })
     return out
 
 
