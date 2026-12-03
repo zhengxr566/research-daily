@@ -1,7 +1,11 @@
 import { LANGS, type Lang } from "./types";
 import { HREFLANG } from "./i18n";
 
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://researchdaily.com").replace(/\/$/, "");
+// Strip BOMs / whitespace that can sneak into env values (e.g. when piped from Windows PowerShell),
+// otherwise `new URL(SITE_URL)` throws and the whole build fails.
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://researchdaily.com")
+  .replace(/[﻿​\s]/g, "")
+  .replace(/\/$/, "");
 
 /** Default share image (public/og.png, 1200×630). */
 export const OG_IMAGE = { url: `${SITE_URL}/og.png`, width: 1200, height: 630, alt: "Research Daily" };
