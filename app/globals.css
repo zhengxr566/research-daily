@@ -15,6 +15,13 @@
   --radius: 14px;
   color-scheme: light;
 }
+/* Japanese pages: standard Japanese gothic fonts everywhere (headings too), so kana and kanji
+   use Japanese glyph shapes instead of falling back to Chinese fonts. */
+:root:lang(ja) {
+  --sans: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", YuGothic, Meiryo, "Noto Sans JP", system-ui, sans-serif;
+  --serif: var(--sans);
+}
+:lang(ja) body { letter-spacing: 0.02em; }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #141513;
