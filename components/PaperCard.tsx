@@ -16,6 +16,7 @@ export default function PaperCard({ paper, lang, topics, featured = false }: { p
         {topicObjs.map((tp) => tp.name[lang]).join(" · ")}
         <span className="dot">·</span>
         {paper.venue ? paper.venue.split(":")[0] : paper.source}
+        {typeof paper.journal_impact === "number" && <span title={d.journalImpactNote}> ({d.journalImpact} {paper.journal_impact.toFixed(1)})</span>}
         <span className="dot">·</span>
         {formatDate(paper.published, lang)}
         {paper.demo && (

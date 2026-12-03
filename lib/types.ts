@@ -31,6 +31,8 @@ export interface Paper {
   featured?: boolean;
   citations?: number | null;
   open_access?: boolean;
+  journal_impact?: number | null; // OpenAlex 2-yr mean citedness of the venue
+  journal_h_index?: number | null;
   analysis: Partial<Record<Lang, Analysis>>;
   model?: string;
   generated_at?: string;

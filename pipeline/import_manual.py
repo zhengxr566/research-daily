@@ -66,6 +66,8 @@ def main() -> None:
             "digest_date": c["digest_date"],
             "citations": c.get("citations"),
             "open_access": c.get("open_access"),
+            "journal_impact": c.get("journal_impact"),
+            "journal_h_index": c.get("journal_h_index"),
             "abstract_source": c["abstract"],
             "analysis": {lang: {f: a[lang][f] for f in FIELDS} for lang in LANGS},
             "model": args.model,

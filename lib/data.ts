@@ -12,7 +12,13 @@ export function getAllPapers(): Paper[] {
   const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith(".json")) : [];
   paperCache = files
     .map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")) as Paper)
-    .sort((a, b) => b.digest_date.localeCompare(a.digest_date) || Number(!!b.featured) - Number(!!a.featured) || b.published.localeCompare(a.published));
+    .sort(
+      (a, b) =>
+        b.digest_date.localeCompare(a.digest_date) ||
+        Number(!!b.featured) - Number(!!a.featured) ||
+        (b.journal_impact ?? -1) - (a.journal_impact ?? -1) || // within a day: higher-impact journals first
+        b.published.localeCompare(a.published)
+    );
   return paperCache;
 }
 

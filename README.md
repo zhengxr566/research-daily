@@ -8,7 +8,8 @@
 GitHub Actions（每天 21:30 UTC = 东亚早上）
   └─ pipeline/run_daily.py
        ① 采集   sources.py        OpenAlex + Crossref（核心期刊 ISSN + 检索词）+ arXiv，Semantic Scholar 补充引用数
-       ② 筛选   select_papers.py  日期窗口 · DOI/arXiv/标题三重去重 · 关键词相关性 · 每领域配额
+       ② 筛选   select_papers.py  日期窗口 · DOI/arXiv/标题三重去重 · 关键词相关性门槛
+                journals.py       每领域按期刊影响力取 Top 10（OpenAlex 两年平均被引，缓存于 data/journals.json，90 天刷新）
        ③ 分析   analyze.py        Claude 用英文生成一份结构化解读（含 AI 相关性评分，跑题论文自动丢弃）
        ④ 翻译   analyze.py        同一份解读忠实翻译成 zh / zh-hant / ja（四种语言内容完全一致）
        ⑤ 写入   data/papers/*.json → git commit & push
@@ -75,11 +76,11 @@ python pipeline/import_manual.py work/candidates.json work/analyses.json --featu
 
 ## 调整领域与数量
 
-全部在 [data/topics.json](data/topics.json)：`openalex_queries`（检索词）、`crossref_issns`（核心期刊 ISSN，命中的论文排序优先）、`crossref_queries`、`arxiv_query`、`keywords`（相关性打分）、`max_per_topic` / `max_per_day`、`primary`（精选论文优先来自该领域）。新增领域只需加一项，网站自动生成对应页面。
+全部在 [data/topics.json](data/topics.json)：`openalex_queries`（检索词）、`crossref_issns`（核心期刊 ISSN，命中的论文排序优先）、`crossref_queries`、`arxiv_query`、`keywords`（相关性打分）、`max_per_topic`（默认 10）/ `max_per_day`（默认 40）、`rank_by`（`journal_impact` 或 `relevance`）、`spare_per_topic`（备选篇数，AI 判定跑题时递补）、`primary`（精选论文优先来自该领域）。新增领域只需加一项，网站自动生成对应页面。
 
 ## 成本（粗略估算）
 
-默认模型 `claude-opus-5-5`（可用环境变量 `RD_MODEL` 更换）。每篇约 1 次分析（effort=high）+ 1 次翻译（effort=low），约 $0.1–0.2/篇；每天 12 篇约 $1.5–2.5，每月约 $50–70。降本选项：改用 Message Batches API（半价，适合每日定时任务），或减少 `max_per_day`。
+默认模型 `claude-opus-5-5`（可用环境变量 `RD_MODEL` 更换）。每篇约 1 次分析（effort=high）+ 1 次翻译（effort=low），约 $0.1–0.2/篇；按每领域 Top 10、4 个领域每天约 40 篇计，约 $4–8/天、每月约 $120–240。降本选项：改用 Message Batches API（半价，适合每日定时任务），或减少 `max_per_day`。
 
 ## 内容质量保障
 

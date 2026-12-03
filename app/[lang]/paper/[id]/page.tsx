@@ -87,6 +87,16 @@ export default async function PaperPage({ params }: { params: Promise<{ lang: st
           <dt>{d.published}</dt>
           <dd>{formatDate(p.published, lang)}</dd>
           {p.doi && (<><dt>DOI</dt><dd><a href={`https://doi.org/${p.doi}`} target="_blank" rel="noopener noreferrer">{p.doi}</a></dd></>)}
+          {typeof p.journal_impact === "number" && (
+            <>
+              <dt>{d.journalImpact}</dt>
+              <dd>
+                {p.journal_impact.toFixed(1)}
+                {typeof p.journal_h_index === "number" && <> · h-index {p.journal_h_index}</>}
+                <span className="meta"> ({d.journalImpactNote})</span>
+              </dd>
+            </>
+          )}
           {typeof p.citations === "number" && (<><dt>{d.citations}</dt><dd>{p.citations}</dd></>)}
           <dt>{d.source}</dt>
           <dd>{p.source}{p.open_access ? " · Open Access" : ""}</dd>

@@ -86,6 +86,7 @@ def fetch_openalex(query: str, since: date, until: date, per_page: int = 50) -> 
             "pdf_url": loc.get("pdf_url") or oa.get("oa_url"),
             "source": "OpenAlex",
             "source_ids": {"openalex": w.get("id", "").rsplit("/", 1)[-1]},
+            "issns": [i.upper() for i in (src.get("issn") or ([src["issn_l"]] if src.get("issn_l") else []))],
             "open_access": bool(oa.get("is_oa")),
             "citations": w.get("cited_by_count"),
             "concepts": [t.get("display_name", "") for t in (w.get("topics") or [])[:5]],
@@ -122,6 +123,7 @@ def fetch_arxiv(search_query: str, since: date, max_results: int = 60) -> list[d
             "pdf_url": pdf,
             "source": "arXiv",
             "source_ids": {"arxiv": base_id},
+            "issns": [],
             "open_access": True,
             "citations": None,
             "concepts": [c.get("term", "") for c in e.findall("a:category", ATOM)],
@@ -158,7 +160,7 @@ def fetch_crossref(query: str | None, since: date, until: date, rows: int = 40, 
     params = {
         "filter": ",".join(filt),
         "rows": rows,
-        "select": "DOI,title,author,container-title,published,published-online,published-print,issued,abstract,license,is-referenced-by-count,link",
+        "select": "DOI,ISSN,title,author,container-title,published,published-online,published-print,issued,abstract,license,is-referenced-by-count,link",
     }
     if query:
         params["query.bibliographic"] = query
@@ -181,6 +183,7 @@ def fetch_crossref(query: str | None, since: date, until: date, rows: int = 40, 
             "pdf_url": pdf,
             "source": "Crossref",
             "source_ids": {},
+            "issns": [i.upper() for i in m.get("ISSN", [])],
             "open_access": any("creativecommons" in (l.get("URL") or "") for l in m.get("license", [])),
             "citations": m.get("is-referenced-by-count"),
             "concepts": [],

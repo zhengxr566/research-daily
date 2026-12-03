@@ -23,6 +23,7 @@ from envfile import load_env  # noqa: E402
 load_env()
 from sources import enrich_crossref, enrich_semantic_scholar, fetch_arxiv, fetch_crossref, fetch_openalex  # noqa: E402
 from select_papers import MIN_RELEVANCE, all_keys, dedupe, paper_id, relevance, score  # noqa: E402
+import journals  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -115,15 +116,32 @@ def main() -> None:
     cands = dedupe(raw, seen_keys())
     print(f"[select] {len(raw)} raw → {len(cands)} new unique")
 
+    # journal impact for every on-topic candidate (cached; refreshed from OpenAlex when possible)
+    relevant = [c for c in cands if any(relevance(c, t["keywords"]) >= MIN_RELEVANCE for t in topics if t["slug"] in c["_topics"])]
+    jcache = journals.refresh({i for c in relevant for i in c.get("issns", [])}, journals.load())
+    for c in relevant:
+        c["journal_impact"], c["journal_h_index"] = journals.lookup(c, jcache)
+
+    # ③ per topic: the top N by journal impact (ties and unknown-impact journals ordered by
+    # relevance score); a few extras are kept because the LLM may reject some as off-topic
+    per_topic = s["max_per_topic"]
+    rank_by_impact = s.get("rank_by", "journal_impact") == "journal_impact"
     picked: list[dict] = []
-    for t in topics:  # per-topic quota keeps the digest balanced
-        pool = [c for c in cands if t["slug"] in c["_topics"] and c not in picked and relevance(c, t["keywords"]) >= MIN_RELEVANCE]
-        pool.sort(key=lambda c: score(c, t["keywords"]), reverse=True)
-        # take a few extra: the LLM may reject some as off-topic
-        picked += pool[: s["max_per_topic"] + 2]
-    picked = picked[: max_day + 4]
-    for c in picked:
-        print(f"  ✓ {c['title'][:90]}")
+    for t in topics:
+        pool = [c for c in relevant if t["slug"] in c["_topics"] and c not in picked and relevance(c, t["keywords"]) >= MIN_RELEVANCE]
+        if rank_by_impact:
+            pool.sort(key=lambda c: (c["journal_impact"] is not None, c["journal_impact"] or 0, score(c, t["keywords"])), reverse=True)
+        else:
+            pool.sort(key=lambda c: score(c, t["keywords"]), reverse=True)
+        chosen = pool[: per_topic + s.get("spare_per_topic", 4)]
+        for k, c in enumerate(chosen):
+            c["_pick_topic"] = t["slug"]
+            c["_spare"] = k >= per_topic  # only used if a top pick is rejected
+        picked += chosen
+        print(f"[rank] {t['slug']}: {len(pool)} on-topic, keeping top {min(len(pool), per_topic)} (+spares)")
+        for k, c in enumerate(chosen):
+            imp = f"{c['journal_impact']:.1f}" if c["journal_impact"] is not None else "  ? "
+            print(f"  {'✓' if k < per_topic else '·'} [{imp}] {(c.get('venue') or '')[:28]:28} | {c['title'][:70]}")
 
     if args.dry_run:
         print("[dry-run] stopping before AI analysis")
@@ -153,8 +171,11 @@ def main() -> None:
             if res["relevance"] < 3 or not res["topics"]:
                 print(f"  - off-topic (relevance {res['relevance']}), skipped")
                 continue
-            main_topic = res["topics"][0]
-            if len(written) >= max_day or sum(main_topic in p["topics"] for p in written) >= s["max_per_topic"]:
+            pick = c["_pick_topic"]
+            if pick not in res["topics"]:
+                print(f"  - not judged part of {pick}, skipped")
+                continue
+            if len(written) >= max_day or sum(p["_pick_topic"] == pick for p in written) >= per_topic:
                 print("  - quota reached, skipped")
                 continue
             tr = translate(res["en"])
@@ -177,19 +198,23 @@ def main() -> None:
             "digest_date": digest_date.isoformat(),
             "citations": c.get("citations"),
             "open_access": c.get("open_access"),
+            "journal_impact": c.get("journal_impact"),
+            "journal_h_index": c.get("journal_h_index"),
             "abstract_source": c["abstract"],  # kept for auditing the summary against its source
             "analysis": {"en": res["en"], **tr},
             "model": MODEL,
             "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "_pick_topic": pick,
         }
         written.append(paper)
 
     if written:
-        # feature the highest-scoring paper from the primary topic
+        # feature the paper from the highest-impact journal in the primary topic
         primary = next((t for t in cfg["topics"] if t.get("primary")), cfg["topics"][0])
-        best = max(written, key=lambda p: (primary["slug"] in p["topics"], score({"title": p["title"], "abstract": p["abstract_source"], "citations": p["citations"], "open_access": p["open_access"], "venue": p["venue"]}, primary["keywords"])))
+        best = max(written, key=lambda p: (primary["slug"] in p["topics"], p["journal_impact"] or 0))
         best["featured"] = True
     for p in written:
+        p.pop("_pick_topic", None)
         (PAPERS / f"{p['id']}.json").write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[done] wrote {len(written)} papers for {digest_date}")
 
