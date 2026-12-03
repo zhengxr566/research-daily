@@ -15,7 +15,7 @@ export default function PaperCard({ paper, lang, topics, featured = false }: { p
       <div className="meta">
         {topicObjs.map((tp) => tp.name[lang]).join(" · ")}
         <span className="dot">·</span>
-        {paper.venue || paper.source}
+        {paper.venue ? paper.venue.split(":")[0] : paper.source}
         <span className="dot">·</span>
         {formatDate(paper.published, lang)}
         {paper.demo && (

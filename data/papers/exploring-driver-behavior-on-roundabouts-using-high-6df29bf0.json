@@ -1,0 +1,149 @@
+{
+  "id": "exploring-driver-behavior-on-roundabouts-using-high-6df29bf0",
+  "title": "Exploring Driver Behavior on Roundabouts Using High-Resolution Vehicle Trajectory Data",
+  "authors": [
+    "Ericka Mora Campos",
+    "Seri Park",
+    "Siying An",
+    "Aobo Wang",
+    "Zong Tian"
+  ],
+  "venue": "Transportation Research Record: Journal of the Transportation Research Board",
+  "published": "2026-11-30",
+  "doi": "10.1177/03611981261507086",
+  "url": "https://doi.org/10.1177/03611981261507086",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "transportation"
+  ],
+  "digest_date": "2026-12-03",
+  "citations": 0,
+  "open_access": false,
+  "abstract_source": "Roundabouts, recognized as a proven roadway intersection type to enhance traffic safety, have been increasingly adopted in the U.S. and globally. Nevertheless, conventional approaches for evaluating safety and driving behaviors at roundabouts often face challenges, due primarily to data collection difficulties such as sensor limitations, substantial installation costs, and labor-intensive procedures. Emerging crowdsourced vehicle telematics data can offer a promising complement, providing high-resolution and continuous vehicle movement trajectories at 1 s intervals between waypoints with lane-level positional accuracy. To explore the practical potential of this data source, this research examines high-resolution vehicle telemetry trajectory data through case studies of two multi-lane roundabouts in Reno, Nevada, U.S., focusing on detailed analyses of driver maneuvers and behavioral patterns. Results revealed that non-compliant driving behaviors were frequently observed when vehicles entered multi-lane roundabouts from single-lane approaches, resulting from improper lane selection and vehicle path deviations. Furthermore, the observed 85th percentile speeds exiting the roundabout commonly exceeded the posted speed limits by approximately 5 to 10 mph. This research highlighted an application of high-resolution vehicle telemetry trajectory data in capturing nuanced insights into traffic behavior at roundabouts without reliance on manual data collection or extensive sensor deployment. The findings demonstrate the potential of vehicle telematics data as a scalable, cost-effective, and innovative approach for evaluating roundabout safety performance and driving behaviors, ultimately informing targeted roundabout design improvements and traffic safety enhancement strategies.",
+  "analysis": {
+    "en": {
+      "title": "Exploring Driver Behavior on Roundabouts Using High-Resolution Vehicle Trajectory Data",
+      "tldr": "Crowdsourced vehicle telematics trajectories from two multi-lane roundabouts in Reno, Nevada reveal frequent improper lane selection on entry and 85th-percentile exit speeds about 5–10 mph above the posted limit.",
+      "background": "Roundabouts are a proven safety treatment and are increasingly used in the U.S. and elsewhere, but evaluating driver behaviour at them is hard: sensors are limited and costly to install, and manual data collection is labour-intensive. Crowdsourced vehicle telematics now provide continuous trajectories at 1-second intervals with lane-level positional accuracy.",
+      "objective": "To explore whether high-resolution crowdsourced vehicle trajectory data can capture detailed driver manoeuvres and behaviour patterns at multi-lane roundabouts.",
+      "methodology": "Case studies of two multi-lane roundabouts in Reno, Nevada, U.S., analysing high-resolution vehicle telemetry trajectories (1 s waypoint intervals, lane-level accuracy) to examine lane selection, vehicle paths and speeds. The abstract does not state the number of trajectories or the observation period.",
+      "findings": [
+        "Non-compliant driving was frequently observed when vehicles entered multi-lane roundabouts from single-lane approaches, due to improper lane selection and vehicle path deviations.",
+        "Observed 85th-percentile exit speeds commonly exceeded posted speed limits by about 5 to 10 mph.",
+        "The data captured these behaviours without manual data collection or extensive sensor deployment."
+      ],
+      "contributions": [
+        "Demonstrates crowdsourced telematics as a scalable, low-cost source for roundabout safety and behaviour analysis.",
+        "Identifies specific design-relevant issues — single-lane-to-multi-lane entries and exit speeds — that can guide targeted improvements."
+      ],
+      "limitations": [
+        "Likely: only two roundabouts in one city were studied, so the behaviour patterns may not generalise.",
+        "Likely: crowdsourced telematics come from connected vehicles that may not represent the full driver population.",
+        "The analysis is descriptive; the abstract does not report links between these behaviours and crash outcomes."
+      ],
+      "commentary": "For road agencies, the appeal is clear: roundabout behaviour can be audited from commercially available trajectory data instead of costly field studies. The two findings — confusion at single-to-multi-lane entries and high exit speeds — point to concrete fixes such as lane markings, signage and exit geometry. The next step is to scale up to many roundabouts and test whether these behaviours predict crashes.",
+      "keywords": [
+        "Roundabouts",
+        "Vehicle Telematics",
+        "Trajectory Data",
+        "Driver Behavior",
+        "Traffic Safety",
+        "Crowdsourced Data"
+      ]
+    },
+    "zh": {
+      "title": "基于高分辨率车辆轨迹数据的环岛驾驶行为研究",
+      "tldr": "利用美国内华达州里诺市两个多车道环岛的众包车联网轨迹数据，研究发现入环时车道选择不当的情况频繁出现，出环时第 85 百分位车速比限速高出约 5–10 英里/小时。",
+      "background": "环岛是公认能提升交通安全的交叉口形式，在美国和全球的应用日益增多。但评估环岛驾驶行为面临困难：传感器能力有限、安装成本高，人工数据采集费时费力。众包车联网数据现可提供间隔 1 秒、具有车道级定位精度的连续行驶轨迹。",
+      "objective": "探讨高分辨率众包车辆轨迹数据能否刻画多车道环岛上的具体驾驶操作和行为模式。",
+      "methodology": "以美国内华达州里诺市两个多车道环岛为案例，分析高分辨率车辆遥测轨迹（航点间隔 1 秒、车道级精度），考察车道选择、行驶路径和车速。摘要未说明轨迹数量和观测时段。",
+      "findings": [
+        "车辆从单车道进口驶入多车道环岛时，经常出现因车道选择不当和行驶路径偏移导致的违规驾驶行为。",
+        "观测到的出环第 85 百分位车速通常比限速高出约 5 至 10 英里/小时。",
+        "上述行为无需人工采集数据或大量部署传感器即可捕捉。"
+      ],
+      "contributions": [
+        "证明众包车联网数据可作为环岛安全与行为分析的可扩展、低成本数据源。",
+        "指出与设计直接相关的具体问题——单车道接入多车道的进口和出环车速——可指导有针对性的改进。"
+      ],
+      "limitations": [
+        "可能：仅研究了一个城市的两个环岛，行为模式未必具有普遍性。",
+        "可能：众包车联网数据来自联网车辆，未必代表全部驾驶人群体。",
+        "分析属于描述性研究，摘要未报告这些行为与事故结果之间的联系。"
+      ],
+      "commentary": "对道路管理部门而言，其吸引力显而易见：可以利用商业轨迹数据审查环岛驾驶行为，而无需开展昂贵的现场调查。两项发现——单车道接入多车道时的困惑和较高的出环车速——指向标线、标志和出口几何设计等具体改进措施。下一步应扩展到更多环岛，并检验这些行为能否预测事故。",
+      "keywords": [
+        "环岛",
+        "车联网数据",
+        "轨迹数据",
+        "驾驶行为",
+        "交通安全",
+        "众包数据"
+      ]
+    },
+    "zh-hant": {
+      "title": "以高解析度車輛軌跡資料探討圓環駕駛行為",
+      "tldr": "利用美國內華達州雷諾市兩處多車道圓環的群眾外包車載資通訊軌跡資料，研究發現進入圓環時車道選擇不當的情形頻繁發生，駛離圓環的第 85 百分位車速比速限高出約 5–10 英里/小時。",
+      "background": "圓環是公認能提升交通安全的路口型式，在美國與全球的採用日益增加。然而評估圓環駕駛行為並不容易：感測器能力有限、設置成本高，人工資料蒐集又相當費力。群眾外包車載資通訊資料如今可提供間隔 1 秒、具車道級定位精度的連續行駛軌跡。",
+      "objective": "探討高解析度群眾外包車輛軌跡資料能否捕捉多車道圓環上的細部駕駛操作與行為型態。",
+      "methodology": "以美國內華達州雷諾市兩處多車道圓環為案例，分析高解析度車輛遙測軌跡（航點間隔 1 秒、車道級精度），檢視車道選擇、行駛路徑與車速。摘要未說明軌跡數量與觀測期間。",
+      "findings": [
+        "車輛由單車道進口駛入多車道圓環時，經常出現因車道選擇不當與行駛路徑偏移造成的違規駕駛行為。",
+        "觀測到的駛離圓環第 85 百分位車速，通常比速限高出約 5 至 10 英里/小時。",
+        "上述行為無需人工蒐集資料或大量布設感測器即可掌握。"
+      ],
+      "contributions": [
+        "證明群眾外包車載資通訊資料可作為圓環安全與行為分析的可擴充、低成本資料來源。",
+        "指出與設計直接相關的具體問題——單車道接入多車道的進口與駛離車速——可引導有針對性的改善。"
+      ],
+      "limitations": [
+        "可能：僅研究單一城市的兩處圓環，行為型態未必具普遍性。",
+        "可能：群眾外包資料來自聯網車輛，未必代表全體駕駛人。",
+        "分析屬描述性質，摘要未報告這些行為與事故結果之間的關聯。"
+      ],
+      "commentary": "對道路主管機關而言，其吸引力顯而易見：可運用商業軌跡資料檢視圓環駕駛行為，而不必進行昂貴的現地調查。兩項發現——單車道接入多車道時的混淆與偏高的駛離車速——指向標線、標誌與出口幾何設計等具體改善方向。下一步應擴大至更多圓環，並檢驗這些行為能否預測事故。",
+      "keywords": [
+        "圓環",
+        "車載資通訊",
+        "軌跡資料",
+        "駕駛行為",
+        "交通安全",
+        "群眾外包資料"
+      ]
+    },
+    "ja": {
+      "title": "高解像度車両軌跡データを用いたラウンドアバウトにおける運転行動の分析",
+      "tldr": "米国ネバダ州リノの2つの多車線ラウンドアバウトにおけるクラウドソース型テレマティクス軌跡データから、流入時の不適切な車線選択が頻発し、流出時の85パーセンタイル速度が制限速度を約5〜10 mph上回ることが明らかになった。",
+      "background": "ラウンドアバウトは交通安全向上の効果が実証された交差点形式であり、米国や世界で導入が進んでいる。しかし、センサーの性能の限界や高い設置費用、労力のかかる手作業の調査により、ラウンドアバウトでの運転行動の評価は難しい。近年のクラウドソース型車両テレマティクスデータは、1秒間隔で車線レベルの位置精度を持つ連続的な走行軌跡を提供する。",
+      "objective": "高解像度のクラウドソース型車両軌跡データにより、多車線ラウンドアバウトにおける詳細な運転操作や行動パターンを把握できるかを検討すること。",
+      "methodology": "米国ネバダ州リノの2つの多車線ラウンドアバウトを事例として、高解像度の車両テレメトリ軌跡（ウェイポイント間隔1秒、車線レベルの精度）を分析し、車線選択、走行経路、速度を調べた。抄録には軌跡数や観測期間は示されていない。",
+      "findings": [
+        "単車線の流入路から多車線ラウンドアバウトに進入する際、不適切な車線選択や走行経路の逸脱による違反的な運転が頻繁に観察された。",
+        "流出時の85パーセンタイル速度は、一般に制限速度を約5〜10 mph上回っていた。",
+        "これらの行動は、手作業によるデータ収集や大規模なセンサー設置なしに把握できた。"
+      ],
+      "contributions": [
+        "クラウドソース型テレマティクスデータが、ラウンドアバウトの安全性・運転行動分析のための拡張性が高く低コストなデータ源となることを示した。",
+        "単車線から多車線への流入部や流出速度など、設計に直結する具体的な課題を特定し、的を絞った改善の指針を示した。"
+      ],
+      "limitations": [
+        "推測：1都市の2か所のラウンドアバウトのみを対象としており、行動パターンを一般化できるとは限らない。",
+        "推測：クラウドソース型データはコネクテッドカーに由来し、全ドライバーを代表していない可能性がある。",
+        "分析は記述的であり、抄録ではこれらの行動と事故発生との関係は示されていない。"
+      ],
+      "commentary": "道路管理者にとっての魅力は明らかで、費用のかかる現地調査の代わりに市販の軌跡データでラウンドアバウトの運転行動を点検できる。単車線から多車線への流入時の混乱と高い流出速度という2つの知見は、区画線、標識、流出部の幾何構造といった具体的な改善策を示している。今後は対象を多数のラウンドアバウトに広げ、これらの行動が事故を予測するかを検証することが求められる。",
+      "keywords": [
+        "ラウンドアバウト",
+        "車両テレマティクス",
+        "軌跡データ",
+        "運転行動",
+        "交通安全",
+        "クラウドソースデータ"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-03T07:05:29+00:00"
+}

@@ -1,0 +1,155 @@
+{
+  "id": "modeling-household-multi-vehicle-use-and-roadway-df6c1f0f",
+  "title": "Modeling Household Multi-Vehicle Use and Roadway-Type Choice During Wildfire Evacuation",
+  "authors": [
+    "Emad Hamdi Salih",
+    "Hamid Ahmed Awad",
+    "Mahnaz Babapour"
+  ],
+  "venue": "Future Transportation",
+  "published": "2026-12-01",
+  "doi": "10.3390/futuretransp6060293",
+  "url": "https://doi.org/10.3390/futuretransp6060293",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "transportation"
+  ],
+  "digest_date": "2026-12-03",
+  "citations": 0,
+  "open_access": true,
+  "abstract_source": "Household behavior during evacuation from wildfire-prone areas, especially in terms of the number of vehicles used and the type of road selected, can play a role in shaping traffic demand and distributing vehicle flows across different parts of the network. The present study aimed to examine these two dimensions of decision-making under evacuation conditions by analyzing data from 831 coded responses in a 2022 survey. This survey was administered to households that reside in wildfire risk areas within California, Oregon, and Colorado. A binary logit model was developed to assess how likely it is for a household to utilize more than one vehicle. The model used 734 observations. Additionally, the preferences for road types for those respondents who utilized a motor vehicle were assessed through the use of a multinomial logit model. The multinomial logit model was developed from 794 observations. The research also analyzed cross-model relationships, sensitivity through the use of a nested logit model, and provided adjusted road choice probabilities along with confidence intervals. For private vehicle users, 38 percent stated they would be utilizing at least two vehicles during evacuation; therefore, this is considered a conservative lower-bound estimate of 1.49 vehicles per household. The results showed that household decisions to use more than one vehicle during evacuation were related to factors such as the number of vehicles owned, previous experience of evacuation during wildfires, and the level of preparedness for emergency conditions. In terms of route selection, individuals for whom the use of navigation systems was part of their usual travel behavior had a relatively greater preference for highways. In contrast, respondents who made the decision to evacuate following emergency conditions or receiving an official order showed a greater tendency to use local roads. Despite these patterns, the ability of the multinomial logit model to explain variations in road type selection was low, and the McFadden index value was only 0.041. In addition, examining the unadjusted relationship between the number of vehicles intended for evacuation and the selected route type showed that the strength of the association was very limited (Cramer’s V = 0.063), and this relationship was not statistically significant (p = 0.401). Based on these results, the number of vehicles used by each household for evacuation and its preferences in road type selection are considered two related but distinct dimensions of evacuation behavior that should be considered together in travel demand modeling. Considering these two dimensions at the same time can help develop evacuation scenarios with more realistic behavioral assumptions and provide better estimates of traffic flow distribution across the network. However, to examine the validity of the findings and their applicability to different areas and conditions, additional studies based on actual evacuation behavior and information about the structure and characteristics of transportation networks are necessary.",
+  "analysis": {
+    "en": {
+      "title": "Modeling Household Multi-Vehicle Use and Roadway-Type Choice During Wildfire Evacuation",
+      "tldr": "A survey of households in wildfire-risk areas of California, Oregon and Colorado finds that 38% of private-vehicle evacuees would take two or more vehicles, while roadway choice is only weakly explained and largely independent of how many vehicles a household uses.",
+      "background": "During wildfire evacuations, how many vehicles each household takes and which types of road they use shape traffic demand and how flows spread across the network. Both decisions matter for evacuation planning but are rarely modelled together.",
+      "objective": "To examine household decisions on using more than one vehicle and on roadway type during wildfire evacuation, and how the two decisions relate.",
+      "methodology": "The study used 831 coded responses from a 2022 survey of households in wildfire-risk areas of California, Oregon and Colorado. A binary logit model (734 observations) estimated the likelihood of using more than one vehicle, and a multinomial logit model (794 observations) estimated road-type preferences. Cross-model relationships, a nested logit sensitivity check and adjusted road-choice probabilities with confidence intervals were also reported.",
+      "findings": [
+        "38% of private-vehicle users said they would use at least two vehicles, implying a conservative lower-bound estimate of 1.49 vehicles per household.",
+        "Using more than one vehicle was related to the number of vehicles owned, previous wildfire evacuation experience and emergency preparedness.",
+        "People who routinely use navigation systems preferred highways, whereas those who evacuated in response to emergency conditions or an official order leaned towards local roads.",
+        "The road-choice model had low explanatory power (McFadden index 0.041), and the link between vehicle number and road type was weak and not significant (Cramér's V = 0.063, p = 0.401)."
+      ],
+      "contributions": [
+        "Quantifies multi-vehicle evacuation, a factor that can substantially raise traffic demand compared with assuming one vehicle per household.",
+        "Shows that vehicle number and road-type choice are related but distinct behavioural dimensions that evacuation demand models should include together.",
+        "Reports weak model fit transparently, which helps calibrate how much weight planners should give to the road-choice results."
+      ],
+      "limitations": [
+        "Based on stated intentions from a survey rather than observed evacuation behaviour, as the authors note.",
+        "The road-type choice model explains little of the variation (McFadden index 0.041).",
+        "The authors call for further studies using actual evacuation behaviour and network characteristics to test validity in other areas and conditions."
+      ],
+      "commentary": "The 1.49 vehicles-per-household figure is the headline for practitioners: evacuation models that assume one vehicle per household may underestimate demand. The study's candour about weak explanatory power for route choice is welcome — it suggests road-type choice depends on factors not captured here, such as network layout and real-time conditions. Linking such surveys with GPS or traffic data from actual evacuations would be a strong next step.",
+      "keywords": [
+        "Wildfire Evacuation",
+        "Travel Demand",
+        "Multi-Vehicle Use",
+        "Route Choice",
+        "Discrete Choice Models",
+        "Emergency Planning"
+      ]
+    },
+    "zh": {
+      "title": "山火疏散中家庭多车使用与道路类型选择的建模",
+      "tldr": "一项针对加州、俄勒冈州和科罗拉多州山火风险区家庭的调查发现，38% 的私家车疏散者会使用两辆或更多车辆，而道路类型选择的可解释程度很低，且与家庭使用的车辆数基本无关。",
+      "background": "在山火疏散中，每个家庭使用多少辆车以及选择何种类型的道路，会影响交通需求及车流在路网中的分布。这两项决策对疏散规划都很重要，但很少被放在一起建模。",
+      "objective": "考察山火疏散中家庭是否使用多辆车以及选择何种道路类型的决策，并分析两者之间的关系。",
+      "methodology": "研究使用 2022 年对加州、俄勒冈州和科罗拉多州山火风险区家庭调查的 831 份编码回答。采用二元 logit 模型（734 个观测）估计使用多辆车的可能性，采用多项 logit 模型（794 个观测）估计道路类型偏好。研究还分析了跨模型关系，利用巢式 logit 模型进行敏感性检验，并给出带置信区间的调整后道路选择概率。",
+      "findings": [
+        "38% 的私家车使用者表示将使用至少两辆车，据此保守估计每户至少 1.49 辆车。",
+        "使用多辆车与家庭拥有的车辆数、以往山火疏散经历以及应急准备程度相关。",
+        "日常使用导航系统的人更偏好高速公路，而因紧急状况或接到官方命令才决定疏散的人更倾向于使用地方道路。",
+        "道路选择模型的解释力较低（McFadden 指数为 0.041），车辆数与道路类型之间的关联很弱且不显著（Cramér's V = 0.063，p = 0.401）。"
+      ],
+      "contributions": [
+        "量化了多车疏散现象；与“每户一辆车”的假设相比，这可能显著提高交通需求。",
+        "表明车辆数与道路类型选择是相关但不同的行为维度，疏散需求模型应同时纳入。",
+        "坦诚报告模型拟合较弱，有助于规划者判断道路选择结果的可信程度。"
+      ],
+      "limitations": [
+        "作者指出，研究基于调查中的意向陈述，而非实际观测到的疏散行为。",
+        "道路类型选择模型对变化的解释很有限（McFadden 指数为 0.041）。",
+        "作者呼吁利用实际疏散行为和路网特征开展进一步研究，以检验结论在其他地区和条件下的有效性。"
+      ],
+      "commentary": "“每户 1.49 辆车”是对实务人员最重要的数字：假设每户一辆车的疏散模型可能低估需求。研究坦言路径选择的解释力较弱，这一点值得肯定——说明道路类型选择取决于本研究未涵盖的因素，如路网布局和实时路况。将此类调查与实际疏散中的 GPS 或交通数据结合，将是很好的下一步。",
+      "keywords": [
+        "山火疏散",
+        "出行需求",
+        "多车使用",
+        "路径选择",
+        "离散选择模型",
+        "应急规划"
+      ]
+    },
+    "zh-hant": {
+      "title": "野火疏散中家戶多車使用與道路類型選擇之建模",
+      "tldr": "一項針對加州、奧勒岡州與科羅拉多州野火風險區家戶的調查發現，38% 的私人運具疏散者會使用兩輛以上車輛，而道路類型選擇的可解釋程度很低，且與家戶使用的車輛數大致無關。",
+      "background": "在野火疏散時，每個家戶使用幾輛車以及選擇何種類型的道路，會影響交通需求及車流在路網上的分布。這兩項決策對疏散規劃都很重要，卻很少被一併建模。",
+      "objective": "探討野火疏散中家戶是否使用多輛車與道路類型選擇的決策，並分析兩者之關係。",
+      "methodology": "研究使用 2022 年針對加州、奧勒岡州與科羅拉多州野火風險區家戶調查的 831 份編碼回覆。以二元羅吉特模型（734 筆觀測）估計使用多輛車的可能性，以多項羅吉特模型（794 筆觀測）估計道路類型偏好。研究亦分析跨模型關係，以巢式羅吉特模型進行敏感度檢驗，並提供含信賴區間的調整後道路選擇機率。",
+      "findings": [
+        "38% 的私人運具使用者表示將使用至少兩輛車，據此保守估計每戶至少 1.49 輛車。",
+        "使用多輛車與家戶持有車輛數、過去野火疏散經驗及緊急應變準備程度相關。",
+        "平日使用導航系統者較偏好高速公路，而因緊急狀況或接獲官方命令才決定疏散者較傾向使用地方道路。",
+        "道路選擇模型的解釋力偏低（McFadden 指標為 0.041），車輛數與道路類型之間的關聯很弱且不顯著（Cramér's V = 0.063，p = 0.401）。"
+      ],
+      "contributions": [
+        "量化多車疏散現象；相較於「每戶一輛車」的假設，這可能使交通需求明顯增加。",
+        "顯示車輛數與道路類型選擇是相關但不同的行為面向，疏散需求模型應同時納入。",
+        "坦白揭露模型配適度偏弱，有助規劃者衡量道路選擇結果的可信度。"
+      ],
+      "limitations": [
+        "作者指出，研究依據調查中的意向陳述，而非實際觀察到的疏散行為。",
+        "道路類型選擇模型對變異的解釋相當有限（McFadden 指標為 0.041）。",
+        "作者呼籲以實際疏散行為與路網特性進行後續研究，以檢驗結果在其他地區與條件下的效度。"
+      ],
+      "commentary": "「每戶 1.49 輛車」是對實務人員最關鍵的數字：假設每戶一輛車的疏散模型可能低估需求。研究坦承路徑選擇的解釋力偏弱，值得肯定——顯示道路類型選擇取決於本研究未涵蓋的因素，例如路網配置與即時路況。將這類調查與實際疏散時的 GPS 或交通資料結合，會是很好的下一步。",
+      "keywords": [
+        "野火疏散",
+        "旅運需求",
+        "多車使用",
+        "路徑選擇",
+        "離散選擇模型",
+        "緊急應變規劃"
+      ]
+    },
+    "ja": {
+      "title": "山火事避難時における世帯の複数台車両利用と道路種別選択のモデル化",
+      "tldr": "カリフォルニア、オレゴン、コロラド各州の山火事リスク地域の世帯調査から、自家用車で避難する人の38%が2台以上の車両を使うと回答した一方、道路種別の選択はほとんど説明できず、利用車両数ともほぼ無関係であることが示された。",
+      "background": "山火事からの避難では、各世帯が何台の車両を使い、どの種別の道路を選ぶかが交通需要とネットワーク上の交通流の分布を左右する。いずれの判断も避難計画にとって重要だが、両者を同時にモデル化した研究は少ない。",
+      "objective": "山火事避難時における世帯の複数台車両利用の判断と道路種別の選択、および両者の関係を検討すること。",
+      "methodology": "カリフォルニア、オレゴン、コロラド各州の山火事リスク地域に住む世帯を対象とした2022年の調査から、831件のコード化された回答を用いた。二項ロジットモデル（734観測）で複数台利用の確率を、多項ロジットモデル（794観測）で道路種別の選好を推定した。さらにモデル間の関係の分析、ネスティッドロジットモデルによる感度分析、信頼区間付きの調整済み道路選択確率も示した。",
+      "findings": [
+        "自家用車利用者の38%が少なくとも2台の車両を使うと回答し、1世帯あたり1.49台という控えめな下限推計が得られた。",
+        "複数台の利用は、保有台数、過去の山火事避難経験、緊急時への備えの程度と関連していた。",
+        "日常的にナビゲーションを使う人は高速道路を選好し、緊急事態の発生や公式の避難命令を受けて避難を決めた人は一般道を選ぶ傾向があった。",
+        "道路選択モデルの説明力は低く（McFadden指数0.041）、利用車両数と道路種別の関連は弱く有意でなかった（クラメールのV = 0.063、p = 0.401）。"
+      ],
+      "contributions": [
+        "1世帯1台の仮定に比べて交通需要を大きく押し上げうる、複数台での避難を定量化した。",
+        "利用車両数と道路種別選択は関連しつつも異なる行動の側面であり、避難需要モデルで両方を考慮すべきことを示した。",
+        "モデルの当てはまりの弱さを率直に報告しており、道路選択の結果をどの程度重視すべきかの判断材料となる。"
+      ],
+      "limitations": [
+        "著者らが述べるとおり、実際の避難行動ではなく調査で表明された意向に基づいている。",
+        "道路種別選択モデルが説明できる変動はわずかである（McFadden指数0.041）。",
+        "著者らは、他の地域や条件での妥当性を検証するため、実際の避難行動と道路ネットワーク特性に基づくさらなる研究が必要としている。"
+      ],
+      "commentary": "実務者にとって最大のポイントは「1世帯1.49台」という数字であり、1世帯1台を仮定する避難モデルは需要を過小評価している可能性がある。経路選択の説明力の低さを率直に認めている点は評価でき、道路種別の選択がネットワーク構成やリアルタイムの状況など本研究で扱っていない要因に左右されることを示唆している。実際の避難時のGPSデータや交通データと組み合わせることが、次の有力な一歩となるだろう。",
+      "keywords": [
+        "山火事避難",
+        "交通需要",
+        "複数台車両利用",
+        "経路選択",
+        "離散選択モデル",
+        "防災計画"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-03T07:05:29+00:00"
+}

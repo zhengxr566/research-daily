@@ -1,0 +1,156 @@
+{
+  "id": "what-influences-indian-commuters-willingness-to-pay-b6254801",
+  "title": "What Influences Indian Commuters’ Willingness to Pay for Congestion Pricing, and How Much are they Willing to Pay? A Case of Hyderabad City",
+  "authors": [
+    "Naveed Farooz Marazi",
+    "Prasanta K. Sahu",
+    "Bandhan Bandhu Majumdar",
+    "Dimitris Potoglou"
+  ],
+  "venue": "Transportation Research Record: Journal of the Transportation Research Board",
+  "published": "2026-12-01",
+  "doi": "10.1177/03611981261508096",
+  "url": "https://doi.org/10.1177/03611981261508096",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "transportation"
+  ],
+  "digest_date": "2026-12-03",
+  "citations": 0,
+  "open_access": false,
+  "abstract_source": "Congestion pricing (CP) is an important yet underutilised tool for managing traffic congestion. Effective public participation in CP formulation is necessary for a successful CP scheme. Public participation in a scheme can be investigated using either acceptance evaluation or willingness to pay (WTP) methods. Commuters’ WTP to minimise travel time on congested roads can validate the acceptance of a CP scheme. To validate this approach, the study employed a hybrid methodology that combined latent class analysis for commuter segmentation with the contingent valuation method for WTP estimation across the identified segments in Hyderabad, one of India’s most important cities. Further, Tobit models were developed to identify the determinants of commuters’ WTP towards CP across commuter segments. The model estimates revealed that respondents classified as ‘environmental-pricing proponents’ exhibited the highest WTP for the CP scheme, were more likely to score high on ‘environmental improvements’ and had higher levels of education and annual income. The class of ‘time-saving proponents’ exhibited the second-highest WTP, and their propensity to pay was associated with reduced travel time, age and gender. Respondents belonging to class ‘safety-pricing proponents’ were more likely to score high on safety improvements. The significant determinants for the associated WTP were age, vehicle ownership, public transport infrastructure improvements and departure time shift. Based on the results, several policy-centric discussions are presented, including public education and outreach, safer urban streets and steps towards climate change goals.",
+  "analysis": {
+    "en": {
+      "title": "What Influences Indian Commuters' Willingness to Pay for Congestion Pricing, and How Much are they Willing to Pay? A Case of Hyderabad City",
+      "tldr": "Segmenting Hyderabad commuters into attitudinal classes, the study finds that 'environmental-pricing proponents' are willing to pay the most for congestion pricing, followed by 'time-saving proponents', with age, vehicle ownership and transit improvements among the key determinants.",
+      "background": "Congestion pricing is an effective but underused tool for managing traffic, and its success depends on public acceptance. Commuters' willingness to pay (WTP) to save travel time on congested roads can serve as evidence of whether a pricing scheme would be accepted.",
+      "objective": "To identify commuter segments in Hyderabad, India, estimate their willingness to pay for congestion pricing, and determine which factors drive WTP within each segment.",
+      "methodology": "A hybrid approach combined latent class analysis to segment commuters with the contingent valuation method to estimate WTP for each segment. Tobit models were then estimated to identify the determinants of WTP across segments. The abstract does not report the sample size or the monetary WTP values.",
+      "findings": [
+        "'Environmental-pricing proponents' showed the highest WTP; they tended to rate environmental improvements highly and had higher education and income.",
+        "'Time-saving proponents' had the second-highest WTP, associated with reduced travel time, age and gender.",
+        "'Safety-pricing proponents' were more likely to rate safety improvements highly.",
+        "Significant determinants of WTP included age, vehicle ownership, public transport infrastructure improvements and shifts in departure time."
+      ],
+      "contributions": [
+        "Provides rare empirical evidence on congestion-pricing WTP in an Indian city.",
+        "Shows that commuters are not a single public: distinct attitudinal segments value pricing for environmental, time-saving or safety reasons.",
+        "Links findings to policy levers such as public outreach, safer streets and climate goals."
+      ],
+      "limitations": [
+        "Likely: contingent valuation captures stated rather than actual payment behaviour and may overstate WTP.",
+        "Likely: a single-city survey; results may differ in other Indian cities with different travel patterns and income levels.",
+        "The abstract does not report the WTP amounts or sample characteristics, so the size of the effects cannot be judged from it."
+      ],
+      "commentary": "The segmentation is the most useful part for policymakers: framing a congestion charge around environmental benefits, time savings or safety may resonate with different groups. That transit improvements affect WTP supports the common advice to pair pricing with visible public transport investment. Readers wanting the actual rupee values will need the full paper.",
+      "keywords": [
+        "Congestion Pricing",
+        "Willingness to Pay",
+        "Latent Class Analysis",
+        "Contingent Valuation",
+        "Tobit Model",
+        "Hyderabad"
+      ]
+    },
+    "zh": {
+      "title": "哪些因素影响印度通勤者对拥堵收费的支付意愿，他们愿意支付多少？以海得拉巴市为例",
+      "tldr": "研究将海得拉巴通勤者按态度分为不同类别，发现“环境收费支持者”对拥堵收费的支付意愿最高，其次是“节时收费支持者”；年龄、车辆拥有情况和公交改善等是主要影响因素。",
+      "background": "拥堵收费是管理交通拥堵的有效工具，但应用不足，其成败取决于公众接受度。通勤者为在拥堵道路上节省出行时间而愿意支付的金额（支付意愿，WTP）可以作为判断收费方案能否被接受的依据。",
+      "objective": "识别印度海得拉巴的通勤者群体，估计各群体对拥堵收费的支付意愿，并确定影响各群体支付意愿的因素。",
+      "methodology": "研究采用混合方法：先用潜在类别分析对通勤者进行细分，再用条件价值评估法估计各类别的支付意愿，随后建立 Tobit 模型识别各类别支付意愿的影响因素。摘要未报告样本量和具体的支付金额。",
+      "findings": [
+        "“环境收费支持者”的支付意愿最高，他们更看重环境改善，且受教育程度和收入较高。",
+        "“节时收费支持者”的支付意愿位居第二，与出行时间减少、年龄和性别相关。",
+        "“安全收费支持者”更看重安全改善。",
+        "支付意愿的显著影响因素包括年龄、车辆拥有情况、公共交通设施改善以及出发时间调整。"
+      ],
+      "contributions": [
+        "提供了印度城市拥堵收费支付意愿这一较少见的实证证据。",
+        "表明通勤者并非同质群体：不同态度群体分别出于环境、节时或安全原因认可收费。",
+        "将研究结果与公众宣传、更安全的街道和气候目标等政策手段相联系。"
+      ],
+      "limitations": [
+        "可能：条件价值评估法反映的是陈述意愿而非实际支付行为，可能高估支付意愿。",
+        "可能：仅为单一城市调查，在出行模式和收入水平不同的其他印度城市结果可能不同。",
+        "摘要未报告支付金额和样本特征，无法据此判断效应大小。"
+      ],
+      "commentary": "对政策制定者而言，人群细分是最有用的部分：围绕环境效益、节省时间或安全来阐释拥堵收费，可能分别打动不同群体。公交改善会影响支付意愿，这也支持了“收费应与看得见的公交投资配套”的常见建议。想了解具体卢比金额的读者需要阅读全文。",
+      "keywords": [
+        "拥堵收费",
+        "支付意愿",
+        "潜在类别分析",
+        "条件价值评估法",
+        "Tobit 模型",
+        "海得拉巴"
+      ]
+    },
+    "zh-hant": {
+      "title": "哪些因素影響印度通勤者對擁擠收費的支付意願？他們願意支付多少？以海德拉巴市為例",
+      "tldr": "研究依態度將海德拉巴通勤者分群，發現「環境收費支持者」對擁擠收費的支付意願最高，其次為「節時收費支持者」；年齡、車輛持有與大眾運輸改善等為主要影響因素。",
+      "background": "擁擠收費是管理交通壅塞的有效工具，但運用不足，其成敗取決於民眾接受度。通勤者為在壅塞道路上節省旅行時間而願意支付的金額（支付意願，WTP），可作為判斷收費方案能否被接受的依據。",
+      "objective": "辨識印度海德拉巴的通勤者族群，估計各族群對擁擠收費的支付意願，並找出影響各族群支付意願的因素。",
+      "methodology": "研究採用混合方法：先以潛在類別分析將通勤者分群，再以條件評估法估計各群的支付意願，接著建立 Tobit 模型辨識各群支付意願的影響因素。摘要未報告樣本數與具體支付金額。",
+      "findings": [
+        "「環境收費支持者」的支付意願最高，較重視環境改善，且教育程度與所得較高。",
+        "「節時收費支持者」的支付意願居次，與旅行時間減少、年齡及性別相關。",
+        "「安全收費支持者」較重視安全改善。",
+        "支付意願的顯著影響因素包括年齡、車輛持有、大眾運輸設施改善及出發時間調整。"
+      ],
+      "contributions": [
+        "提供印度城市擁擠收費支付意願這類少見的實證證據。",
+        "顯示通勤者並非同質群體：不同態度族群分別基於環境、節時或安全理由認同收費。",
+        "將研究結果連結至民眾溝通、更安全的街道及氣候目標等政策工具。"
+      ],
+      "limitations": [
+        "可能：條件評估法反映的是陳述意願而非實際付費行為，可能高估支付意願。",
+        "可能：僅為單一城市調查，在旅運型態與所得水準不同的其他印度城市，結果可能不同。",
+        "摘要未報告支付金額與樣本特性，無法據此判斷效果大小。"
+      ],
+      "commentary": "對決策者而言，族群區隔是最實用的部分：以環境效益、節省時間或安全來說明擁擠收費，可能分別打動不同族群。大眾運輸改善會影響支付意願，也呼應了「收費應搭配看得見的大眾運輸投資」的常見建議。想知道實際盧比金額的讀者需參閱全文。",
+      "keywords": [
+        "擁擠收費",
+        "支付意願",
+        "潛在類別分析",
+        "條件評估法",
+        "Tobit 模型",
+        "海德拉巴"
+      ]
+    },
+    "ja": {
+      "title": "インドの通勤者のロードプライシングへの支払意思額に影響する要因は何か、またいくら支払う意思があるのか？ハイデラバード市の事例",
+      "tldr": "ハイデラバードの通勤者を態度に基づく潜在クラスに分類した結果、混雑課金への支払意思額は「環境重視の課金支持層」が最も高く、「時間短縮重視の課金支持層」がそれに続き、年齢、自動車保有、公共交通の改善などが主要な規定要因であることが示された。",
+      "background": "混雑課金（ロードプライシング）は交通混雑の管理に有効でありながら十分に活用されていない手段であり、その成否は市民の受容に左右される。混雑した道路での所要時間短縮に対する通勤者の支払意思額（WTP）は、課金制度が受け入れられるかを判断する根拠となりうる。",
+      "objective": "インド・ハイデラバードの通勤者のセグメントを特定し、各セグメントの混雑課金に対する支払意思額を推計するとともに、その規定要因を明らかにすること。",
+      "methodology": "潜在クラス分析による通勤者のセグメント化と、仮想評価法（CVM）による各セグメントの支払意思額推計を組み合わせたハイブリッド手法を用いた。さらにトービットモデルにより、セグメントごとの支払意思額の規定要因を分析した。抄録にはサンプル数と具体的な支払意思額は示されていない。",
+      "findings": [
+        "「環境重視の課金支持層」の支払意思額が最も高く、環境改善を重視し、学歴と年収が高い傾向にあった。",
+        "「時間短縮重視の課金支持層」の支払意思額は2番目に高く、所要時間の短縮、年齢、性別と関連していた。",
+        "「安全重視の課金支持層」は安全性の向上を重視する傾向にあった。",
+        "支払意思額の有意な規定要因は、年齢、自動車保有、公共交通インフラの改善、出発時刻の変更であった。"
+      ],
+      "contributions": [
+        "インドの都市における混雑課金の支払意思額について、数少ない実証的知見を提供した。",
+        "通勤者は一様ではなく、環境、時間短縮、安全という異なる理由で課金を評価する態度セグメントが存在することを示した。",
+        "広報・啓発、より安全な街路、気候変動目標などの政策手段と結果を結びつけた。"
+      ],
+      "limitations": [
+        "推測：仮想評価法は実際の支払行動ではなく表明された意思を測るため、支払意思額を過大に推計する可能性がある。",
+        "推測：単一都市の調査であり、移動パターンや所得水準の異なる他のインドの都市では結果が異なる可能性がある。",
+        "抄録には支払意思額やサンプル特性が示されておらず、効果の大きさは判断できない。"
+      ],
+      "commentary": "政策担当者にとって最も有用なのはセグメント化の結果である。環境上の便益、時間短縮、安全性のいずれを前面に出すかによって、響く層が異なる可能性がある。公共交通の改善が支払意思額に影響するという結果は、課金を目に見える公共交通投資と組み合わせるべきだという一般的な提言を裏づける。具体的なルピー額を知りたい読者は本文を参照する必要がある。",
+      "keywords": [
+        "混雑課金",
+        "支払意思額",
+        "潜在クラス分析",
+        "仮想評価法",
+        "トービットモデル",
+        "ハイデラバード"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-03T07:05:28+00:00"
+}

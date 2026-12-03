@@ -1,0 +1,156 @@
+{
+  "id": "a-new-perspective-on-metro-land-use-91cbc351",
+  "title": "A New Perspective on Metro-Land Use Connection: Non-Metro Connections in Station Pairs",
+  "authors": [
+    "Tingting Li",
+    "Lingqian Hu",
+    "Jiangping Zhou"
+  ],
+  "venue": "Transportation Research Record: Journal of the Transportation Research Board",
+  "published": "2026-12-01",
+  "doi": "10.1177/03611981261506347",
+  "url": "https://doi.org/10.1177/03611981261506347",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "transportation",
+    "urban-planning"
+  ],
+  "digest_date": "2026-12-03",
+  "citations": 0,
+  "open_access": true,
+  "abstract_source": "This research expands the scope of transit-oriented development (TOD) research by investigating a common but overlooked phenomenon in which many metro riders alight at one station, engage in activities outside of the metro system, and board at a different station. Such consecutive activities reflect complex interrelationships between the surrounding built environment and the metro system, while metro stations can be connected outside of the system. However, these inter-station connections have not been adequately examined in conventional TOD research, which typically focuses on the built environment and activities surrounding individual stations. To address this gap, our research introduces a new concept of “station pair,” wherein riders establish “non-metro connections (NMCs)” of discretionary activities between two metro trips. An empirical analysis of weekend smart card data from Wuhan, China, showed that NMCs are prevalent, with 17.4% of consecutive metro trips boarding at different stations from the previous alighting stations. A multiscale geographically weighted regression analysis revealed new insights that the intensities of NMCs are associated with the complementarity and competition of land use functions within the station pairs. By incorporating the concepts of “station pair” and NMCs, our study sheds new light on strategies to improve the metro-land use system.",
+  "analysis": {
+    "en": {
+      "title": "A New Perspective on Metro-Land Use Connection: Non-Metro Connections in Station Pairs",
+      "tldr": "Weekend smart-card data from Wuhan show that 17.4% of consecutive metro trips re-board at a different station than where riders alighted, and these 'non-metro connections' track how land uses around the two stations complement or compete.",
+      "background": "Transit-oriented development (TOD) research usually studies the built environment and activities around individual stations. Yet many riders alight at one station, carry out activities outside the metro, and then board at another station, linking stations through the city rather than through the network. These inter-station links have received little attention.",
+      "objective": "To introduce the concepts of the 'station pair' and 'non-metro connections' (NMCs) — discretionary activities between two metro trips that start and end at different stations — and to examine how their intensity relates to land use around the paired stations.",
+      "methodology": "The authors analysed weekend metro smart-card data from Wuhan, China, identifying consecutive trips where the boarding station differs from the previous alighting station. A multiscale geographically weighted regression (MGWR) related the intensity of NMCs to land-use characteristics of each station pair.",
+      "findings": [
+        "Non-metro connections are common: 17.4% of consecutive weekend metro trips boarded at a different station from the previous alighting station.",
+        "NMC intensity is associated with the complementarity and competition of land-use functions within station pairs.",
+        "The MGWR results indicate that these relationships vary across space."
+      ],
+      "contributions": [
+        "Shifts the TOD unit of analysis from single stations to station pairs connected outside the metro system.",
+        "Proposes the measurable concept of non-metro connections derived from routinely collected smart-card data.",
+        "Offers a basis for coordinating land use across neighbouring stations rather than planning each station area in isolation."
+      ],
+      "limitations": [
+        "Likely: weekend data only, so weekday commuting-related patterns are not captured.",
+        "Likely: smart-card records do not reveal the activities themselves or how riders travelled between stations, so NMCs are inferred.",
+        "Likely: a single-city case; transferability to metro systems with different network and land-use structures is untested."
+      ],
+      "commentary": "This is a fresh and practical idea: treating two stations as a linked pair captures how people actually use the city between metro trips — shopping on foot from one station to the next, for example. Because it relies only on smart-card data most metro operators already hold, the approach is easy to replicate. It would be valuable to see weekday comparisons and evidence on the walking or other modes that make up the out-of-system link.",
+      "keywords": [
+        "Transit-Oriented Development",
+        "Metro",
+        "Smart Card Data",
+        "Land Use",
+        "Station Pair",
+        "MGWR",
+        "Wuhan"
+      ]
+    },
+    "zh": {
+      "title": "地铁与土地利用关联的新视角：站点对中的非地铁连接",
+      "tldr": "武汉周末公交卡数据显示，17.4% 的连续地铁出行在与上次下车站不同的站点上车，这类“非地铁连接”与两站周边土地利用的互补和竞争关系相关。",
+      "background": "以公共交通为导向的开发（TOD）研究通常关注单个站点周边的建成环境和活动。然而，许多乘客在一个站点下车、在地铁系统外开展活动，再从另一个站点上车，从而在城市空间中而非地铁网络内把两个站点联系起来。这类站间联系此前很少受到关注。",
+      "objective": "提出“站点对”和“非地铁连接”（NMC，即两次地铁出行之间、起止于不同站点的弹性活动）的概念，并考察其强度与配对站点周边土地利用的关系。",
+      "methodology": "作者分析了中国武汉的周末地铁公交卡数据，识别出上车站与上一次下车站不同的连续出行，并采用多尺度地理加权回归（MGWR）将非地铁连接的强度与各站点对的土地利用特征相关联。",
+      "findings": [
+        "非地铁连接十分普遍：17.4% 的周末连续地铁出行在与上次下车站不同的站点上车。",
+        "非地铁连接的强度与站点对内土地利用功能的互补和竞争关系相关。",
+        "MGWR 结果表明这些关系存在空间差异。"
+      ],
+      "contributions": [
+        "将 TOD 的分析单元从单个站点扩展为在地铁系统外相互连接的站点对。",
+        "基于常规采集的公交卡数据，提出了可测量的“非地铁连接”概念。",
+        "为相邻站点之间协调土地利用、而非孤立规划各站点地区提供了依据。"
+      ],
+      "limitations": [
+        "可能：仅使用周末数据，未涵盖工作日通勤相关的模式。",
+        "可能：公交卡记录无法反映具体活动内容及乘客在两站之间的出行方式，非地铁连接属于推断结果。",
+        "可能：仅为单一城市案例，能否推广到网络和土地利用结构不同的地铁系统尚未检验。"
+      ],
+      "commentary": "这是一个新颖而实用的思路：把两个站点视为相互关联的站点对，能够刻画人们在两次地铁出行之间如何使用城市——例如从一站步行逛街到下一站。由于方法只依赖多数地铁运营方已有的公交卡数据，很容易复制。若能补充工作日对比，以及站间步行或其他方式的证据，将更有价值。",
+      "keywords": [
+        "TOD",
+        "地铁",
+        "公交卡数据",
+        "土地利用",
+        "站点对",
+        "多尺度地理加权回归",
+        "武汉"
+      ]
+    },
+    "zh-hant": {
+      "title": "捷運與土地使用關聯的新視角：站點對中的非捷運連結",
+      "tldr": "武漢週末票證資料顯示，17.4% 的連續捷運旅次在與前次下車站不同的車站上車，這類「非捷運連結」與兩站周邊土地使用的互補與競爭關係相關。",
+      "background": "大眾運輸導向發展（TOD）研究通常聚焦於單一車站周邊的建成環境與活動。然而，許多乘客在某站下車、於捷運系統外進行活動後，再從另一站上車，從而透過城市空間而非捷運路網將兩站連結起來。這類站間連結過去鮮少受到關注。",
+      "objective": "提出「站點對」與「非捷運連結」（NMC，即兩次捷運旅次之間、起訖於不同車站的彈性活動）的概念，並探討其強度與配對車站周邊土地使用的關係。",
+      "methodology": "作者分析中國武漢的週末捷運票證資料，辨識上車站與前次下車站不同的連續旅次，並以多尺度地理加權迴歸（MGWR）將非捷運連結強度與各站點對的土地使用特性相連結。",
+      "findings": [
+        "非捷運連結相當普遍：17.4% 的週末連續捷運旅次在與前次下車站不同的車站上車。",
+        "非捷運連結強度與站點對內土地使用機能的互補與競爭關係相關。",
+        "MGWR 結果顯示這些關係具有空間差異。"
+      ],
+      "contributions": [
+        "將 TOD 的分析單元由單一車站擴展為在捷運系統外相互連結的站點對。",
+        "以例行蒐集的票證資料，提出可量測的「非捷運連結」概念。",
+        "為相鄰車站間協調土地使用、而非個別規劃各車站地區提供依據。"
+      ],
+      "limitations": [
+        "可能：僅使用週末資料，未涵蓋平日通勤相關的型態。",
+        "可能：票證紀錄無法呈現實際活動內容及乘客在兩站之間的移動方式，非捷運連結屬推論結果。",
+        "可能：僅為單一城市案例，能否推論至路網與土地使用結構不同的捷運系統尚未驗證。"
+      ],
+      "commentary": "這是新穎且務實的想法：將兩個車站視為相互連結的站點對，能捕捉人們在兩次捷運旅次之間如何使用城市——例如從一站步行逛街到下一站。由於方法只需多數捷運營運單位既有的票證資料，相當容易複製。若能補充平日比較，以及站間步行或其他運具的證據，將更具價值。",
+      "keywords": [
+        "TOD",
+        "捷運",
+        "票證資料",
+        "土地使用",
+        "站點對",
+        "多尺度地理加權迴歸",
+        "武漢"
+      ]
+    },
+    "ja": {
+      "title": "地下鉄と土地利用の関係への新たな視点：駅ペアにおける地下鉄外の接続",
+      "tldr": "武漢の週末ICカードデータから、連続する地下鉄トリップの17.4%が前回の降車駅とは異なる駅で乗車しており、この「地下鉄外接続」は両駅周辺の土地利用の補完・競合関係と関連することが示された。",
+      "background": "公共交通指向型開発（TOD）の研究は、一般に個々の駅周辺の建造環境と活動に着目してきた。しかし多くの利用者は、ある駅で降りて地下鉄の外で活動した後、別の駅から乗車しており、駅同士は路線網ではなく都市空間を通じて結びついている。このような駅間の結びつきはほとんど検討されてこなかった。",
+      "objective": "「駅ペア」と「地下鉄外接続」（NMC：異なる駅で始終する2つの地下鉄トリップの間に行われる自由目的の活動）という概念を提示し、その強度とペアとなる駅周辺の土地利用との関係を検討すること。",
+      "methodology": "中国・武漢の週末の地下鉄ICカードデータを分析し、乗車駅が直前の降車駅と異なる連続トリップを抽出した。マルチスケール地理的加重回帰（MGWR）により、NMCの強度と各駅ペアの土地利用特性を関連づけた。",
+      "findings": [
+        "地下鉄外接続は一般的であり、週末の連続地下鉄トリップの17.4%が前回の降車駅とは異なる駅で乗車していた。",
+        "NMCの強度は、駅ペア内の土地利用機能の補完性と競合性に関連していた。",
+        "MGWRの結果は、これらの関係が空間的に異なることを示している。"
+      ],
+      "contributions": [
+        "TODの分析単位を、単一の駅から地下鉄外で結びつく駅ペアへと拡張した。",
+        "日常的に収集されるICカードデータから測定可能な「地下鉄外接続」の概念を提案した。",
+        "各駅勢圏を個別に計画するのではなく、隣接駅間で土地利用を調整するための根拠を示した。"
+      ],
+      "limitations": [
+        "推測：週末データのみであり、平日の通勤に関わるパターンは捉えられていない。",
+        "推測：ICカード記録からは活動内容や駅間の移動手段がわからないため、NMCは推定に基づく。",
+        "推測：単一都市の事例であり、路線網や土地利用構造の異なる地下鉄への適用可能性は未検証である。"
+      ],
+      "commentary": "2つの駅を結びついたペアとして扱うことで、地下鉄トリップの合間に人々が都市をどう使っているか（例えば、ある駅から次の駅まで歩いて買い物をするなど）を捉えられる、新鮮で実用的な発想である。多くの地下鉄事業者が既に保有するICカードデータのみで分析できるため、再現も容易である。平日との比較や、駅間の徒歩などの移動に関する裏づけが加われば、さらに価値が高まるだろう。",
+      "keywords": [
+        "TOD",
+        "地下鉄",
+        "ICカードデータ",
+        "土地利用",
+        "駅ペア",
+        "MGWR",
+        "武漢"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-03T07:05:28+00:00"
+}
