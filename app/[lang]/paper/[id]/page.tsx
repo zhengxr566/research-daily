@@ -1,0 +1,131 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { LANGS, type Lang } from "@/lib/types";
+import { analysisFor, getAllPapers, getPaper, getTopics } from "@/lib/data";
+import { alternates, SITE_URL } from "@/lib/site";
+import { formatDate, HREFLANG, t } from "@/lib/i18n";
+
+export const dynamicParams = false;
+export function generateStaticParams() {
+  const ids = getAllPapers().map((p) => p.id);
+  return LANGS.flatMap((lang) => ids.map((id) => ({ lang, id })));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ lang: string; id: string }> }): Promise<Metadata> {
+  const { lang: l, id } = await params; const lang = l as Lang;
+  const p = getPaper(id)!;
+  const a = analysisFor(p, lang);
+  return {
+    title: a?.title ?? p.title,
+    description: a?.tldr,
+    alternates: alternates(lang, `/paper/${id}/`),
+    openGraph: { type: "article", title: a?.title ?? p.title, description: a?.tldr },
+  };
+}
+
+export default async function PaperPage({ params }: { params: Promise<{ lang: string; id: string }> }) {
+  const { lang: l, id } = await params; const lang = l as Lang;
+  const p = getPaper(id)!;
+  const a = analysisFor(p, lang);
+  const d = t(lang);
+  const topics = getTopics().filter((tp) => p.topics.includes(tp.slug));
+  const link = p.doi ? `https://doi.org/${p.doi}` : p.url;
+
+  // schema.org structured data: lets search engines tie the summary to the original paper
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: a?.title ?? p.title,
+    inLanguage: HREFLANG[lang],
+    description: a?.tldr,
+    datePublished: p.digest_date,
+    url: `${SITE_URL}/${lang}/paper/${p.id}/`,
+    about: {
+      "@type": "ScholarlyArticle",
+      name: p.title,
+      author: p.authors.map((name) => ({ "@type": "Person", name })),
+      datePublished: p.published,
+      isPartOf: p.venue ? { "@type": "Periodical", name: p.venue } : undefined,
+      sameAs: link,
+      identifier: p.doi ?? undefined,
+    },
+  };
+
+  let n = 0;
+  const num = () => String(++n).padStart(2, "0");
+
+  return (
+    <main className="wrap narrow">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <header className="paper-head">
+        <ul className="tags" style={{ margin: 0 }}>
+          {topics.map((tp) => (
+            <li key={tp.slug}>
+              <Link className="tag topic" href={`/${lang}/${tp.slug}/`}>{tp.name[lang]}</Link>
+            </li>
+          ))}
+          <li>
+            <Link className="tag topic" href={`/${lang}/date/${p.digest_date}/`}>{formatDate(p.digest_date, lang)}</Link>
+          </li>
+        </ul>
+        <h1>{a?.title ?? p.title}</h1>
+        {a && a.title !== p.title && <p className="orig-title" style={{ fontSize: "1rem" }}>{p.title}</p>}
+        {p.demo && <div className="notice">{d.demoNotice}</div>}
+        {a && <p className="tldr">{a.tldr}</p>}
+        <div className="card-actions" style={{ marginTop: 0 }}>
+          <a className="btn" href={link} target="_blank" rel="noopener noreferrer">{d.readPaper} ↗</a>
+          {p.pdf_url && p.pdf_url !== link && !p.pdf_url.includes("doi.org/") && <a className="btn ghost" href={p.pdf_url} target="_blank" rel="noopener noreferrer">PDF ↗</a>}
+        </div>
+      </header>
+
+      <section className="analysis-section">
+        <h2><span className="num">{num()}</span>{d.sections.biblio}</h2>
+        <dl className="biblio">
+          <dt>{d.authors}</dt>
+          <dd>{p.authors.join(", ")}</dd>
+          {p.venue && (<><dt>{d.venue}</dt><dd>{p.venue}</dd></>)}
+          <dt>{d.published}</dt>
+          <dd>{formatDate(p.published, lang)}</dd>
+          {p.doi && (<><dt>DOI</dt><dd><a href={`https://doi.org/${p.doi}`} target="_blank" rel="noopener noreferrer">{p.doi}</a></dd></>)}
+          {typeof p.citations === "number" && (<><dt>{d.citations}</dt><dd>{p.citations}</dd></>)}
+          <dt>{d.source}</dt>
+          <dd>{p.source}{p.open_access ? " · Open Access" : ""}</dd>
+        </dl>
+      </section>
+
+      {a && (
+        <>
+          <Section n={num()} title={d.sections.background}><p>{a.background}</p></Section>
+          <Section n={num()} title={d.sections.objective}><p>{a.objective}</p></Section>
+          <Section n={num()} title={d.sections.methodology}><p>{a.methodology}</p></Section>
+          <Section n={num()} title={d.sections.findings}><List items={a.findings} /></Section>
+          <Section n={num()} title={d.sections.contributions}><List items={a.contributions} /></Section>
+          <Section n={num()} title={d.sections.limitations}><List items={a.limitations} /></Section>
+          <section className="analysis-section commentary">
+            <h2><span className="num">{num()}</span>{d.sections.commentary}</h2>
+            <p style={{ margin: 0 }}>{a.commentary}</p>
+          </section>
+          <ul className="tags">{a.keywords.map((k) => <li key={k} className="tag">{k}</li>)}</ul>
+        </>
+      )}
+
+      <p className="ai-notice">
+        {d.aiNotice}
+        {p.model && <> · {d.generatedBy}: {p.model}</>}
+      </p>
+    </main>
+  );
+}
+
+function Section({ n, title, children }: { n: string; title: string; children: React.ReactNode }) {
+  return (
+    <section className="analysis-section">
+      <h2><span className="num">{n}</span>{title}</h2>
+      {children}
+    </section>
+  );
+}
+
+function List({ items }: { items: string[] }) {
+  return <ul>{items.map((x, i) => <li key={i}>{x}</li>)}</ul>;
+}

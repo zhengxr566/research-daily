@@ -1,0 +1,22 @@
+import type { Metadata } from "next";
+import { LANGS, type Lang } from "@/lib/types";
+import { getDigestDates, getPapersByDate, getTopics } from "@/lib/data";
+import { alternates } from "@/lib/site";
+import { formatDate, t } from "@/lib/i18n";
+import Digest from "@/components/Digest";
+
+export const dynamicParams = false;
+export function generateStaticParams() {
+  const dates = getDigestDates();
+  return LANGS.flatMap((lang) => dates.map((date) => ({ lang, date })));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ lang: string; date: string }> }): Promise<Metadata> {
+  const { lang: l, date } = await params; const lang = l as Lang;
+  return { title: `${t(lang).digestFor} · ${formatDate(date, lang)}`, alternates: alternates(lang, `/date/${date}/`) };
+}
+
+export default async function DatePage({ params }: { params: Promise<{ lang: string; date: string }> }) {
+  const { lang: l, date } = await params; const lang = l as Lang;
+  return <Digest lang={lang} date={date} papers={getPapersByDate(date)} topics={getTopics()} />;
+}

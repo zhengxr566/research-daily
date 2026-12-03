@@ -1,0 +1,65 @@
+name: Daily digest
+
+on:
+  schedule:
+    - cron: "30 21 * * *"   # 21:30 UTC = 06:30 JST / 05:30 CST, ready before the morning
+    - cron: "0 23 * * 0"    # Sunday 23:00 UTC: weekly review
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Digest date (YYYY-MM-DD, default today UTC)"
+        required: false
+      weekly:
+        description: "Also run the weekly review"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      OPENALEX_EMAIL: ${{ secrets.OPENALEX_EMAIL }}
+      OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+      S2_API_KEY: ${{ secrets.S2_API_KEY }}
+      CROSSREF_MAILTO: ${{ secrets.CROSSREF_MAILTO }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+
+      - run: pip install -r pipeline/requirements.txt
+
+      - name: Daily papers
+        if: github.event.schedule != '0 23 * * 0'
+        run: |
+          # digest date = the next calendar day in East Asia (the run happens the evening before in UTC)
+          DATE="${{ inputs.date }}"
+          if [ -z "$DATE" ]; then DATE=$(date -u -d '+1 day' +%F); fi
+          python pipeline/run_daily.py --date "$DATE"
+
+      - name: Weekly review
+        if: github.event.schedule == '0 23 * * 0' || inputs.weekly
+        run: python pipeline/weekly.py
+
+      - name: Commit new content
+        run: |
+          git config user.name "research-daily-bot"
+          git config user.email "research-daily-bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "content: digest $(date -u +%F)"
+          git push
+        # Vercel (or Cloudflare Pages) rebuilds the static site automatically on push.

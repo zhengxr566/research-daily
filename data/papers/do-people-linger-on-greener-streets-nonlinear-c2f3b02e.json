@@ -1,0 +1,164 @@
+{
+  "id": "do-people-linger-on-greener-streets-nonlinear-c2f3b02e",
+  "title": "Do people linger on greener streets? Nonlinear associations between visible street greenery and pedestrian duration on Adelaide main streets",
+  "authors": [
+    "Linglue Xia",
+    "David J. Kroll",
+    "Ehsan Sharifi",
+    "Zeqing Li"
+  ],
+  "venue": "Cities",
+  "published": "2026-12-01",
+  "doi": "10.1016/j.cities.2026.107901",
+  "url": "https://doi.org/10.1016/j.cities.2026.107901",
+  "pdf_url": "https://doi.org/10.1016/j.cities.2026.107901",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7164888673"
+  },
+  "topics": [
+    "urban-planning",
+    "transportation"
+  ],
+  "digest_date": "2026-12-03",
+  "citations": 1,
+  "open_access": true,
+  "abstract_source": "A successful city is not simply one with more green space, but one in which environmental improvements support everyday public life. Yet it remains unclear whether visible street greenery is associated with how long pedestrians use mixed-use streets, and whether this relationship is nonlinear. This study analysed 138,873 pedestrian records from 100 approximately 20 m street segments on four Adelaide main streets across three seasons. The same segments were measured for Green View Index (GVI) in each season, producing 300 segment-season GVI observations matched to pedestrian records by segment and season. Continuous observed segment duration was analysed using a multilevel log-normal accelerated failure time model, with random intercepts for observation session and street segment, street as a fixed effect, and GVI modelled with a four-knot restricted cubic spline. Temporal and 5D built-environment conditions were adjusted for. Estimated duration at 20% GVI was 11% longer than at 10% GVI (TR = 1.11, 95% CI 1.05–1.17). The association increased from low to moderate GVI and began to plateau in the low-20% range. Results were broadly consistent across sensitivity analyses, although the upper-range curve was less stable; December 2025 Google Street View GVI produced a weaker association. These findings move urban greening research beyond how green streets are toward how greenery relates to actual public-space use. They suggest prioritising very low-greenery streets rather than applying a uniform GVI target, and evaluating GVI alongside canopy and ecosystem-service measures. These findings should be interpreted as robust associations rather than causal effects.",
+  "analysis": {
+    "en": {
+      "title": "Do people linger on greener streets? Nonlinear associations between visible street greenery and pedestrian duration on Adelaide main streets",
+      "tldr": "Using nearly 139,000 pedestrian records on four Adelaide main streets, the study finds that people stay longer on segments with more visible greenery, with gains levelling off once the Green View Index reaches the low-20% range.",
+      "background": "Urban greening research has mostly measured how green streets are, not whether greenery relates to how people actually use public space. It is also unclear whether any link between visible street greenery and the time pedestrians spend on mixed-use streets is linear or tapers off.",
+      "objective": "To test whether visible street greenery, measured as the Green View Index (GVI), is associated with how long pedestrians stay on main-street segments, and whether that association is nonlinear.",
+      "methodology": "The authors analysed 138,873 pedestrian records from 100 street segments of about 20 m on four Adelaide main streets, observed in three seasons. GVI was measured for each segment in each season (300 segment-season observations) and matched to the pedestrian records. Observed segment duration was modelled with a multilevel log-normal accelerated failure time model, with random intercepts for observation session and segment, street as a fixed effect, GVI as a four-knot restricted cubic spline, and adjustment for temporal and '5D' built-environment conditions.",
+      "findings": [
+        "Estimated pedestrian duration at 20% GVI was 11% longer than at 10% GVI (time ratio 1.11, 95% CI 1.05–1.17).",
+        "The association rose from low to moderate GVI and began to plateau in the low-20% range.",
+        "Results were broadly consistent across sensitivity analyses, though the upper part of the curve was less stable.",
+        "GVI derived from December 2025 Google Street View imagery produced a weaker association."
+      ],
+      "contributions": [
+        "Shifts the question from how green streets are to how greenery relates to observed use of public space.",
+        "Provides threshold evidence suggesting that greening the least-green streets may yield more than applying a uniform GVI target.",
+        "Uses season-specific GVI matched to large-scale observed pedestrian data, rather than a single snapshot of greenery."
+      ],
+      "limitations": [
+        "The authors state the results are robust associations, not causal effects.",
+        "The upper range of the greenery–duration curve was less stable across analyses.",
+        "The estimate depends on the imagery source: Google Street View GVI gave a weaker association.",
+        "Likely: four main streets in one city limit how far the thresholds can be generalised to other climates and street types."
+      ],
+      "commentary": "This is a practically useful paper for street designers: rather than chasing ever-higher greenery scores, it points to diminishing returns above roughly 20% GVI and to the largest gains on the barest streets. The careful multilevel survival modelling and candid reporting of the weaker Street View result make the evidence more trustworthy. A natural next step is a before–after study around actual greening projects to move closer to causal claims.",
+      "keywords": [
+        "Green View Index",
+        "Street Greenery",
+        "Pedestrian Behaviour",
+        "Public Space Use",
+        "Survival Analysis",
+        "Adelaide"
+      ]
+    },
+    "zh": {
+      "title": "人们会在更绿的街道上停留更久吗？阿德莱德主街可见街道绿化与行人停留时长的非线性关联",
+      "tldr": "研究利用阿德莱德四条主街近 13.9 万条行人记录发现，可见绿化越多的路段行人停留越久，但绿视率达到 20% 出头后增益趋于平缓。",
+      "background": "城市绿化研究大多关注街道“有多绿”，而较少关注绿化是否与人们实际使用公共空间的方式相关。此外，可见街道绿化与行人在混合功能街道上停留时长之间的关系是线性的还是会逐渐趋缓，目前尚不清楚。",
+      "objective": "检验以绿视率（GVI）衡量的可见街道绿化是否与行人在主街路段的停留时长相关，以及这种关联是否为非线性。",
+      "methodology": "作者分析了阿德莱德四条主街上 100 个约 20 米长路段、跨三个季节的 138,873 条行人记录。每个路段在每个季节都测量了绿视率（共 300 个路段-季节观测），并与行人记录匹配。停留时长采用多层对数正态加速失效时间模型分析：观测时段和路段设随机截距，街道作为固定效应，绿视率采用四节点限制性立方样条，并控制时间因素和“5D”建成环境条件。",
+      "findings": [
+        "绿视率为 20% 时的估计停留时长比 10% 时长 11%（时间比 1.11，95% 置信区间 1.05–1.17）。",
+        "关联强度从低绿视率到中等绿视率逐渐上升，并在 20% 出头的区间开始趋于平稳。",
+        "各项敏感性分析结果大体一致，但曲线高值段的稳定性较弱。",
+        "使用 2025 年 12 月谷歌街景图像计算的绿视率得到的关联较弱。"
+      ],
+      "contributions": [
+        "将研究问题从“街道有多绿”转向“绿化与公共空间的实际使用有何关系”。",
+        "提供了阈值证据，表明优先绿化绿量最低的街道可能比统一的绿视率目标更有效。",
+        "采用分季节测量的绿视率并与大规模实地观测的行人数据匹配，而非单一时点的绿化快照。"
+      ],
+      "limitations": [
+        "作者明确指出，结果应理解为稳健的关联，而非因果效应。",
+        "绿化—停留时长曲线的高值段在不同分析中稳定性较差。",
+        "估计结果受图像来源影响：基于谷歌街景的绿视率得到的关联较弱。",
+        "可能：仅涉及单一城市的四条主街，阈值能否推广到其他气候和街道类型有限。"
+      ],
+      "commentary": "这篇论文对街道设计者很有实用价值：与其追求越来越高的绿化指标，不如注意到绿视率超过约 20% 后的边际收益递减，以及在最“光秃”的街道上收益最大。严谨的多层生存分析模型，以及对谷歌街景结果较弱的坦诚报告，使证据更加可信。下一步自然是围绕真实绿化项目开展前后对比研究，以更接近因果结论。",
+      "keywords": [
+        "绿视率",
+        "街道绿化",
+        "行人行为",
+        "公共空间使用",
+        "生存分析",
+        "阿德莱德"
+      ]
+    },
+    "zh-hant": {
+      "title": "人們會在更綠的街道上停留更久嗎？阿得雷德主街可見街道綠化與行人停留時間的非線性關聯",
+      "tldr": "研究利用阿得雷德四條主街近 13.9 萬筆行人紀錄發現，可見綠化愈多的路段行人停留愈久，但綠視率達到 20% 出頭後增益趨於平緩。",
+      "background": "都市綠化研究多半關注街道「有多綠」，較少探討綠化是否與人們實際使用公共空間的方式相關。此外，可見街道綠化與行人在混合使用街道上停留時間之間的關係是線性的，還是會逐漸趨緩，目前仍不清楚。",
+      "objective": "檢驗以綠視率（GVI）衡量的可見街道綠化，是否與行人在主街路段的停留時間相關，以及此關聯是否為非線性。",
+      "methodology": "作者分析阿得雷德四條主街上 100 個約 20 公尺長路段、橫跨三個季節的 138,873 筆行人紀錄。每個路段在每季皆測量綠視率（共 300 筆路段—季節觀測），並與行人紀錄配對。停留時間以多層次對數常態加速失敗時間模型分析：觀測時段與路段設隨機截距，街道為固定效果，綠視率以四節點限制性三次樣條建模，並控制時間因素與「5D」建成環境條件。",
+      "findings": [
+        "綠視率 20% 時的估計停留時間比 10% 時長 11%（時間比 1.11，95% 信賴區間 1.05–1.17）。",
+        "關聯強度由低綠視率至中等綠視率逐漸上升，並在 20% 出頭的區間開始趨於平穩。",
+        "各項敏感度分析結果大致一致，但曲線高值段的穩定性較弱。",
+        "以 2025 年 12 月 Google 街景影像計算的綠視率所得關聯較弱。"
+      ],
+      "contributions": [
+        "將研究問題從「街道有多綠」轉向「綠化與公共空間的實際使用有何關係」。",
+        "提供門檻證據，顯示優先綠化綠量最低的街道，可能比採用統一的綠視率目標更有成效。",
+        "採用分季節量測的綠視率，並與大規模實地觀察的行人資料配對，而非單一時點的綠化快照。"
+      ],
+      "limitations": [
+        "作者明確指出，結果應解讀為穩健的關聯，而非因果效果。",
+        "綠化—停留時間曲線的高值段在不同分析中穩定性較差。",
+        "估計結果受影像來源影響：以 Google 街景計算的綠視率所得關聯較弱。",
+        "可能：僅涵蓋單一城市的四條主街，門檻值能否推論至其他氣候與街道類型有限。"
+      ],
+      "commentary": "這篇論文對街道設計者相當實用：與其追求愈來愈高的綠化指標，不如留意綠視率超過約 20% 後的邊際效益遞減，以及在最「光禿」的街道上效益最大。嚴謹的多層次存活分析模型，以及對 Google 街景結果較弱的坦白揭露，使證據更具可信度。下一步可針對實際綠化計畫進行前後比較研究，以更接近因果推論。",
+      "keywords": [
+        "綠視率",
+        "街道綠化",
+        "行人行為",
+        "公共空間使用",
+        "存活分析",
+        "阿得雷德"
+      ]
+    },
+    "ja": {
+      "title": "人はより緑豊かな街路に長く滞在するのか？アデレードのメインストリートにおける可視街路緑量と歩行者滞在時間の非線形関係",
+      "tldr": "アデレードの4本のメインストリートにおける約13.9万件の歩行者記録を分析した結果、可視緑量の多い区間ほど歩行者の滞在時間が長く、緑視率が20%台前半に達すると効果が頭打ちになることが示された。",
+      "background": "都市緑化研究の多くは街路が「どれだけ緑か」を測定してきたが、緑が人々の公共空間の実際の利用と関連するかは十分に検討されていない。また、可視街路緑量と複合用途街路における歩行者の滞在時間との関係が線形なのか、次第に逓減するのかも明らかでない。",
+      "objective": "緑視率（GVI）で測定した可視街路緑量が、メインストリート区間における歩行者の滞在時間と関連するか、またその関係が非線形であるかを検証すること。",
+      "methodology": "アデレードの4本のメインストリート上の約20 mの100区間について、3季節にわたる138,873件の歩行者記録を分析した。各区間・各季節で緑視率を測定し（計300の区間・季節観測）、歩行者記録と対応づけた。滞在時間は多層対数正規加速故障時間モデルで分析し、観測セッションと区間にランダム切片、街路を固定効果とし、緑視率は4ノットの制限付き3次スプラインでモデル化した。時間的条件と「5D」の建造環境条件を調整している。",
+      "findings": [
+        "緑視率20%における推定滞在時間は、10%の場合より11%長かった（時間比1.11、95%信頼区間1.05–1.17）。",
+        "関連は低い緑視率から中程度にかけて強まり、20%台前半で頭打ちになり始めた。",
+        "感度分析の結果はおおむね一貫していたが、曲線の高値域は安定性が低かった。",
+        "2025年12月のGoogleストリートビュー画像から算出した緑視率では、関連が弱くなった。"
+      ],
+      "contributions": [
+        "問いを「街路がどれだけ緑か」から「緑が公共空間の実際の利用とどう関係するか」へと転換した。",
+        "一律の緑視率目標を課すよりも、緑の最も少ない街路を優先すべきことを示唆する閾値の知見を提示した。",
+        "単一時点の緑量ではなく、季節ごとの緑視率を大規模な歩行者観測データと対応づけて分析した。"
+      ],
+      "limitations": [
+        "著者らは、結果は因果効果ではなく頑健な関連として解釈すべきだと明記している。",
+        "緑量と滞在時間の曲線の高値域は、分析間で安定性が低かった。",
+        "推定結果は画像ソースに依存し、Googleストリートビューによる緑視率では関連が弱かった。",
+        "推測：単一都市の4本のメインストリートに限られるため、他の気候や街路類型への閾値の一般化には限界がある。"
+      ],
+      "commentary": "街路設計者にとって実用性の高い論文である。緑量指標をひたすら高めるのではなく、緑視率約20%を超えると収穫逓減となること、そして最も緑の乏しい街路で効果が最大となることを示している。丁寧な多層生存時間モデルと、ストリートビューでの弱い結果を率直に報告している点が、知見の信頼性を高めている。今後は、実際の緑化事業の前後比較により因果的な主張に近づくことが期待される。",
+      "keywords": [
+        "緑視率",
+        "街路緑化",
+        "歩行者行動",
+        "公共空間利用",
+        "生存時間分析",
+        "アデレード"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-03T06:49:49+00:00",
+  "featured": true
+}

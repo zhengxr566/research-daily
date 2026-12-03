@@ -1,0 +1,172 @@
+{
+  "id": "what-share-of-daily-local-car-trips-e145f1c4",
+  "title": "What share of daily local car trips is potentially suitable for low-cost, short-range electric vehicles? A scenario-based screening framework integrating demographics, infrastructure, and trip purpose",
+  "authors": [
+    "Zhao Wang",
+    "Chenxi Wang",
+    "Ye Liu",
+    "Wen‐Long Shang",
+    "Ondrej Havran",
+    "Dingsong Cui",
+    "Dongyao Jia",
+    "Chengcheng Xu",
+    "David Paul Watling",
+    "Haibo Chen"
+  ],
+  "venue": "Transportation Research Part A: Policy and Practice",
+  "published": "2026-12-01",
+  "doi": "10.1016/j.tra.2026.105345",
+  "url": "https://doi.org/10.1016/j.tra.2026.105345",
+  "pdf_url": "https://doi.org/10.1016/j.tra.2026.105345",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7158818872"
+  },
+  "topics": [
+    "transportation"
+  ],
+  "digest_date": "2026-12-03",
+  "citations": 0,
+  "open_access": true,
+  "abstract_source": "Transport decarbonisation requires spatial assessment of where EV adoption is feasible, not merely whether nominal range is sufficient, but whether demographic readiness, infrastructure provision, and trip characteristics are jointly satisfied. Low-cost, short-range (frugal) EVs represent an affordability-oriented segment that may address equity gaps left by premium EVs, yet their spatial viability has not been systematically assessed at trip level. This study integrates census-based adoption propensity, purpose-specific suitability, network-routed distances and charging provision into a trip-level feasibility-screening framework. In the reference scenario, the framework assesses approximately 8 million retained synthetic local car-person trips per day across Scotland. Demographic and range screening with purpose weighting retains 38.6% of baseline demand as potentially suitable before charging constraints are considered. Charging-related constraints account for 23.9% of baseline demand: 14.2% are excluded because the required charging access is unavailable, while a further 9.7% have the required access but are constrained by charging capacity. This leaves an access-qualified theoretical share of 24.4% of baseline demand, with 14.7% meeting assumed average-day charging-capacity requirements. Across separate sensitivity tests, theoretical shares range from 12.6% to 32.6%, while capacity-sufficient shares range from 7.6% to 19.6%. Substitution rates vary across 12 trip purposes, with Commuting and Education achieving the highest substitution rates (31.0% and 29.6%), while Commuting and shopping generate the largest absolute volumes of replaceable trips. The results identify spatial and purpose-specific opportunities for frugal-EV deployment under the stated scenarios; they do not predict realised adoption. The proposed analytical methodology is transferable to any region/country with census-level demographic data and origin–destination records, although the trip-purpose feasibility rankings and shares reported here are calibrated to Scotland and require recalibration before generalising to other contexts.",
+  "analysis": {
+    "en": {
+      "title": "What share of daily local car trips is potentially suitable for low-cost, short-range electric vehicles? A scenario-based screening framework integrating demographics, infrastructure, and trip purpose",
+      "tldr": "A trip-level screening of about 8 million daily local car trips in Scotland estimates that 24.4% could in theory switch to low-cost, short-range EVs given charging access, and 14.7% once average-day charging capacity is also required.",
+      "background": "Decarbonising transport requires knowing where electric-vehicle adoption is actually feasible, not just whether battery range is sufficient. Low-cost, short-range ('frugal') EVs could close equity gaps left by premium EVs, but their spatial viability had not been assessed systematically at the level of individual trips.",
+      "objective": "To build a framework that screens which daily local car trips could be served by frugal EVs, jointly considering demographic readiness, trip purpose, network distances and charging provision.",
+      "methodology": "The framework combines census-based adoption propensity, purpose-specific suitability weights, network-routed trip distances and charging provision into trip-level feasibility screening. In the reference scenario it is applied to roughly 8 million synthetic local car-person trips per day across Scotland, with sensitivity tests varying the scenario assumptions.",
+      "findings": [
+        "Demographic and range screening with purpose weighting retains 38.6% of baseline demand as potentially suitable, before charging is considered.",
+        "Charging constraints remove 23.9% of baseline demand: 14.2% lack the required charging access and 9.7% have access but face insufficient charging capacity.",
+        "This leaves a theoretical share of 24.4% with charging access, and 14.7% that also meets average-day charging-capacity requirements.",
+        "Across sensitivity tests, theoretical shares range from 12.6% to 32.6% and capacity-sufficient shares from 7.6% to 19.6%.",
+        "Commuting (31.0%) and education (29.6%) trips have the highest substitution rates, while commuting and shopping account for the largest absolute volumes of replaceable trips."
+      ],
+      "contributions": [
+        "Offers a trip-level screening framework that jointly accounts for demographics, trip purpose, routed distance and charging, rather than range alone.",
+        "Separates charging access from charging capacity, showing that capacity is a distinct and substantial constraint.",
+        "Identifies spatial and purpose-specific opportunities to target frugal-EV deployment, with a method the authors describe as transferable to regions with census data and origin–destination records."
+      ],
+      "limitations": [
+        "The authors stress that the shares describe potential under stated scenarios and do not predict realised adoption.",
+        "Trip-purpose rankings and shares are calibrated to Scotland and need recalibration before being applied elsewhere.",
+        "Results are sensitive to assumptions: theoretical shares span 12.6%–32.6% across sensitivity tests.",
+        "Likely: the analysis relies on synthetic trips, so its accuracy depends on how well the synthetic population reproduces real travel."
+      ],
+      "commentary": "The paper is valuable because it reframes EV feasibility as a trip-level, place-specific question and puts numbers on how much charging capacity—not just access—limits substitution. The wide sensitivity ranges are an honest reminder that these are planning screens, not forecasts. For transport authorities, the purpose-level results suggest commuting and education trips as natural starting points for affordable-EV and charging programmes.",
+      "keywords": [
+        "Frugal Electric Vehicles",
+        "Transport Decarbonisation",
+        "Charging Infrastructure",
+        "Trip Purpose",
+        "Transport Equity",
+        "Scotland"
+      ]
+    },
+    "zh": {
+      "title": "日常本地汽车出行中有多大比例可能适合低成本短续航电动汽车？一个整合人口特征、基础设施与出行目的的情景筛选框架",
+      "tldr": "研究对苏格兰每日约 800 万次本地汽车出行进行出行层面筛选，估计在具备充电条件时理论上有 24.4% 可改由低成本短续航电动汽车完成，若同时满足日均充电容量要求则为 14.7%。",
+      "background": "交通脱碳需要了解电动汽车在哪些地方真正可行，而不仅是续航里程是否足够。低成本、短续航的“节俭型”电动汽车可能弥补高端电动汽车留下的公平性缺口，但其空间可行性此前尚未在单次出行层面得到系统评估。",
+      "objective": "构建一个筛选框架，综合考虑人口准备度、出行目的、路网距离和充电设施，判断哪些日常本地汽车出行可由节俭型电动汽车承担。",
+      "methodology": "该框架将基于人口普查的采用倾向、分出行目的的适用性权重、基于路网计算的出行距离以及充电设施供给整合为出行层面的可行性筛选。在基准情景中，框架应用于苏格兰每日约 800 万次合成的本地汽车个人出行，并通过敏感性测试改变情景假设。",
+      "findings": [
+        "在考虑充电之前，经人口与续航筛选并按出行目的加权后，38.6% 的基准需求被认为可能适合。",
+        "充电约束剔除了 23.9% 的基准需求：14.2% 缺乏所需的充电条件，另有 9.7% 具备充电条件但受限于充电容量。",
+        "最终，具备充电条件的理论比例为 24.4%，同时满足日均充电容量要求的比例为 14.7%。",
+        "各项敏感性测试中，理论比例介于 12.6% 至 32.6%，满足容量要求的比例介于 7.6% 至 19.6%。",
+        "通勤（31.0%）和上学（29.6%）出行的替代率最高，而通勤和购物出行可替代的绝对数量最大。"
+      ],
+      "contributions": [
+        "提出出行层面的筛选框架，同时考虑人口特征、出行目的、路网距离和充电条件，而不仅仅是续航。",
+        "区分了充电可达性与充电容量，表明容量本身是一个独立且显著的约束。",
+        "识别出部署节俭型电动汽车的空间和出行目的机会；作者称该方法可迁移到具备人口普查数据和 OD 记录的其他地区。"
+      ],
+      "limitations": [
+        "作者强调，这些比例描述的是设定情景下的潜力，并不预测实际采用情况。",
+        "出行目的排序和比例均基于苏格兰校准，推广到其他地区前需要重新校准。",
+        "结果对假设较为敏感：不同敏感性测试下理论比例在 12.6%–32.6% 之间。",
+        "可能：分析依赖合成出行数据，其准确性取决于合成人口对真实出行的还原程度。"
+      ],
+      "commentary": "这篇论文的价值在于把电动汽车可行性重新界定为出行层面、因地而异的问题，并量化了充电容量（而不仅是充电可达性）对替代潜力的限制。较宽的敏感性区间也坦诚地提醒读者：这些是规划筛选工具，而非预测。对交通管理部门而言，按出行目的的结果表明，通勤和上学出行是推行平价电动汽车和充电计划的自然切入点。",
+      "keywords": [
+        "节俭型电动汽车",
+        "交通脱碳",
+        "充电基础设施",
+        "出行目的",
+        "交通公平",
+        "苏格兰"
+      ]
+    },
+    "zh-hant": {
+      "title": "日常在地汽車旅次中有多少比例可能適合低成本短續航電動車？整合人口特性、基礎設施與旅次目的之情境篩選架構",
+      "tldr": "研究針對蘇格蘭每日約 800 萬次在地汽車旅次進行旅次層級篩選，估計在具備充電條件時，理論上有 24.4% 可改以低成本短續航電動車完成；若同時須滿足日均充電容量要求，則為 14.7%。",
+      "background": "運輸減碳需要掌握電動車在哪些地方真正可行，而不僅是續航里程是否足夠。低成本、短續航的「節儉型」電動車可能彌補高階電動車留下的公平缺口，但其空間可行性過去尚未在個別旅次層級獲得系統性評估。",
+      "objective": "建立一套篩選架構，綜合考量人口準備度、旅次目的、路網距離與充電設施，判斷哪些日常在地汽車旅次可由節儉型電動車承擔。",
+      "methodology": "此架構將基於人口普查的採用傾向、依旅次目的區分的適用性權重、依路網計算的旅次距離及充電設施供給，整合為旅次層級的可行性篩選。在基準情境中，架構套用於蘇格蘭每日約 800 萬次合成的在地汽車個人旅次，並以敏感度測試變動情境假設。",
+      "findings": [
+        "在考量充電之前，經人口與續航篩選並依旅次目的加權後，38.6% 的基準需求被視為可能適合。",
+        "充電限制排除了 23.9% 的基準需求：14.2% 缺乏所需的充電條件，另有 9.7% 具備充電條件但受限於充電容量。",
+        "最終，具備充電條件的理論比例為 24.4%，同時符合日均充電容量要求者為 14.7%。",
+        "各項敏感度測試中，理論比例介於 12.6% 至 32.6%，符合容量要求的比例介於 7.6% 至 19.6%。",
+        "通勤（31.0%）與上學（29.6%）旅次的替代率最高，而通勤與購物旅次可替代的絕對數量最多。"
+      ],
+      "contributions": [
+        "提出旅次層級的篩選架構，同時考量人口特性、旅次目的、路網距離與充電條件，而非僅看續航。",
+        "區分充電可及性與充電容量，顯示容量本身是獨立且顯著的限制。",
+        "找出部署節儉型電動車的空間與旅次目的機會；作者表示此方法可移轉至具備人口普查資料與 OD 紀錄的其他地區。"
+      ],
+      "limitations": [
+        "作者強調，這些比例描述的是既定情境下的潛力，並不預測實際採用情形。",
+        "旅次目的排序與比例皆以蘇格蘭校準，套用至其他地區前需重新校準。",
+        "結果對假設相當敏感：不同敏感度測試下理論比例介於 12.6%–32.6%。",
+        "可能：分析仰賴合成旅次資料，其準確度取決於合成人口重現實際旅運行為的程度。"
+      ],
+      "commentary": "這篇論文的價值在於將電動車可行性重新界定為旅次層級、因地而異的問題，並量化充電容量（而不僅是充電可及性）對替代潛力的限制。較寬的敏感度區間也坦白提醒讀者：這些是規劃篩選工具，而非預測。對運輸主管機關而言，依旅次目的的結果顯示，通勤與上學旅次是推動平價電動車與充電計畫的合理起點。",
+      "keywords": [
+        "節儉型電動車",
+        "運輸減碳",
+        "充電基礎設施",
+        "旅次目的",
+        "運輸公平",
+        "蘇格蘭"
+      ]
+    },
+    "ja": {
+      "title": "日常の近距離自動車トリップのうち、低価格・短航続距離の電気自動車に適しうる割合はどれほどか？人口属性・インフラ・トリップ目的を統合したシナリオベースのスクリーニング枠組み",
+      "tldr": "スコットランドの1日約800万件の近距離自動車トリップをトリップ単位でスクリーニングした結果、充電アクセスがあれば理論上24.4%が低価格・短航続距離EVに転換可能であり、平均日の充電容量要件も満たすのは14.7%と推計された。",
+      "background": "交通の脱炭素化には、航続距離が十分かどうかだけでなく、EV導入がどこで実際に可能かを把握する必要がある。低価格・短航続距離の「フルーガルEV」は高価格EVが取り残す公平性の課題に対応しうるが、その空間的な実現可能性はトリップ単位で体系的に評価されてこなかった。",
+      "objective": "人口属性上の準備度、トリップ目的、ネットワーク距離、充電インフラを同時に考慮し、どの日常的な近距離自動車トリップをフルーガルEVで代替できるかを判定する枠組みを構築すること。",
+      "methodology": "国勢調査に基づく導入傾向、目的別の適合性の重み、ネットワーク上の経路距離、充電インフラの供給をトリップ単位の実現可能性スクリーニングに統合した。基準シナリオでは、スコットランド全域の1日約800万件の合成された近距離自動車個人トリップに適用し、シナリオの仮定を変えた感度分析も行った。",
+      "findings": [
+        "充電を考慮する前の段階で、人口属性と航続距離によるスクリーニングと目的別の重み付けにより、基準需要の38.6%が適合可能とされた。",
+        "充電制約により基準需要の23.9%が除外された。内訳は、必要な充電アクセスがない14.2%と、アクセスはあるが充電容量が不足する9.7%である。",
+        "その結果、充電アクセスを満たす理論的割合は24.4%、平均日の充電容量要件も満たす割合は14.7%となった。",
+        "感度分析では、理論的割合は12.6%〜32.6%、容量を満たす割合は7.6%〜19.6%の範囲であった。",
+        "代替率が最も高いのは通勤（31.0%）と通学（29.6%）であり、代替可能なトリップの絶対量が最も多いのは通勤と買物であった。"
+      ],
+      "contributions": [
+        "航続距離のみでなく、人口属性、トリップ目的、経路距離、充電を同時に考慮するトリップ単位のスクリーニング枠組みを提示した。",
+        "充電アクセスと充電容量を区別し、容量がそれ自体として大きな制約であることを示した。",
+        "フルーガルEV導入の空間的・目的別の機会を特定した。著者らは、国勢調査データとOD記録がある地域へ手法を移転可能としている。"
+      ],
+      "limitations": [
+        "著者らは、示された割合は設定したシナリオ下での潜在性であり、実際の導入を予測するものではないと強調している。",
+        "トリップ目的の順位と割合はスコットランドに合わせて較正されており、他地域へ適用する前に再較正が必要である。",
+        "結果は仮定に敏感であり、感度分析での理論的割合は12.6%〜32.6%と幅がある。",
+        "推測：合成トリップに依拠しているため、精度は合成人口が実際の移動をどれだけ再現できているかに左右される。"
+      ],
+      "commentary": "EVの実現可能性をトリップ単位かつ地域固有の問題として捉え直し、充電アクセスだけでなく充電容量がどれほど代替を制約するかを定量化した点に価値がある。感度分析の幅の広さは、これらが予測ではなく計画のためのスクリーニングであることを率直に示している。交通当局にとっては、目的別の結果から、通勤・通学トリップが低価格EVと充電施策の自然な出発点となることが示唆される。",
+      "keywords": [
+        "フルーガルEV",
+        "交通の脱炭素化",
+        "充電インフラ",
+        "トリップ目的",
+        "交通の公平性",
+        "スコットランド"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-03T06:49:49+00:00"
+}

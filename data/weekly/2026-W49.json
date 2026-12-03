@@ -1,0 +1,45 @@
+{
+  "week": "2026-W49",
+  "start": "2026-11-27",
+  "end": "2026-12-03",
+  "demo": true,
+  "paper_ids": ["demo-od-flows-transit", "demo-llm-urban-spatial-analysis-review", "demo-street-greenery-walking", "demo-geoai-land-cover"],
+  "review": {
+    "en": {
+      "headline": "From eye-level greenery to foundation models: AI meets the street",
+      "overview": "This (demo) week's papers share a common thread: new data sources and AI methods are moving urban analysis closer to how people actually experience cities — what pedestrians see, where they travel, and which small green features exist on the ground.",
+      "trends": [
+        { "title": "Eye-level and fine-grained measurement", "body": "Street-view greenery [Street Greenery and Walking Duration] and fine-grained land cover [Vision Foundation Model for Land Cover] both replace coarse overhead indicators with human-scale ones." },
+        { "title": "LLMs as orchestrators, not reasoners", "body": "The review [LLMs for Urban Spatial Analysis] finds LLMs mostly drive existing GIS tools — a useful framing for planning-support design." }
+      ],
+      "outlook": "Watch for longitudinal designs that test whether greening and transit interventions change behaviour, rather than cross-sectional associations."
+    },
+    "zh": {
+      "headline": "从人眼视角的绿化到基础模型：AI 走上街头",
+      "overview": "本周（示例）论文有一条共同主线：新数据源与 AI 方法正让城市分析更贴近人们对城市的真实体验——行人看到什么、去往何处，以及地面上存在哪些细小的绿色要素。",
+      "trends": [
+        { "title": "人眼视角与精细化测度", "body": "街景绿化研究［街道绿化与步行时长］与精细土地覆盖研究［视觉基础模型与土地覆盖］都以人本尺度指标替代粗糙的俯视指标。" },
+        { "title": "LLM 是调度者，而非推理者", "body": "综述［LLM 与城市空间分析］发现 LLM 主要用于驱动现有 GIS 工具，这为规划支持系统设计提供了有用的视角。" }
+      ],
+      "outlook": "值得关注的是检验绿化与公交干预能否真正改变行为的纵向研究，而非横截面关联。"
+    },
+    "zh-hant": {
+      "headline": "從人眼視角的綠化到基礎模型：AI 走上街頭",
+      "overview": "本週（示例）論文有一條共同主軸：新資料來源與 AI 方法正讓都市分析更貼近人們對城市的真實體驗——行人看見什麼、前往何處，以及地面上存在哪些細小的綠色要素。",
+      "trends": [
+        { "title": "人眼視角與精細化量測", "body": "街景綠化研究［街道綠化與步行時間］與精細土地覆蓋研究［視覺基礎模型與土地覆蓋］皆以人本尺度指標取代粗略的俯視指標。" },
+        { "title": "LLM 是調度者，而非推理者", "body": "回顧研究［LLM 與都市空間分析］發現 LLM 多用於驅動既有 GIS 工具，為計畫支援系統設計提供實用觀點。" }
+      ],
+      "outlook": "值得關注的是檢驗綠化與運輸介入能否實際改變行為的縱貫研究，而非橫斷面關聯。"
+    },
+    "ja": {
+      "headline": "目線の緑から基盤モデルまで：AI が街路へ",
+      "overview": "今週（デモ）の論文には共通の流れがある。新しいデータと AI 手法により、都市分析が人々の実際の都市体験——歩行者が何を見て、どこへ移動し、地上にどのような小さな緑があるか——に近づいている。",
+      "trends": [
+        { "title": "目線レベル・高精細な計測", "body": "街路緑化研究［街路緑化と歩行時間］と詳細土地被覆研究［視覚基盤モデルと土地被覆］は、いずれも粗い俯瞰指標を人間スケールの指標に置き換えている。" },
+        { "title": "LLM は推論者ではなく調整役", "body": "レビュー［都市空間分析における LLM］は、LLM が主に既存 GIS ツールを操作する役割を担っていることを示し、計画支援システム設計に有用な視点を与える。" }
+      ],
+      "outlook": "横断的な関連ではなく、緑化や公共交通の施策が実際に行動を変えるかを検証する縦断的研究に注目したい。"
+    }
+  }
+}

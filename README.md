@@ -1,0 +1,85 @@
+# Research Daily · 多语言 AI 学术论文日报
+
+每天自动追踪研究领域的新论文 → AI 提取核心内容 → 生成 English / 简体中文 / 繁體中文 / 日本語 四语解读 → 分类整理 → 发布为静态网站。
+
+## 架构
+
+```
+GitHub Actions（每天 21:30 UTC = 东亚早上）
+  └─ pipeline/run_daily.py
+       ① 采集   sources.py        OpenAlex + arXiv，Crossref / Semantic Scholar 补充元数据与引用数
+       ② 筛选   select_papers.py  日期窗口 · DOI/arXiv/标题三重去重 · 关键词相关性 · 每领域配额
+       ③ 分析   analyze.py        Claude 用英文生成一份结构化解读（含 AI 相关性评分，跑题论文自动丢弃）
+       ④ 翻译   analyze.py        同一份解读忠实翻译成 zh / zh-hant / ja（四种语言内容完全一致）
+       ⑤ 写入   data/papers/*.json → git commit & push
+  └─ pipeline/weekly.py（每周日）  本周趋势综述，四语
+Vercel / Cloudflare Pages 监听 push → next build（静态导出）→ 上线
+```
+
+数据直接存为仓库里的 JSON 文件，Git 历史就是论文数据库的版本记录，零运维、零数据库费用。论文量上万后，可把 `lib/data.ts` 换成 Supabase/PostgreSQL 查询，页面代码不用动。
+
+## 网站结构（每种语言独立 URL，带 hreflang，利于 SEO）
+
+| 路径 | 内容 |
+|---|---|
+| `/zh/` | 今日速递（精选 + 今日论文） |
+| `/zh/urban-planning/` 等 | 领域页（`data/topics.json` 里的每个 slug） |
+| `/zh/paper/<id>/` | 论文详情：文献信息、背景、目的、方法、发现、贡献、**局限性**、**AI 解读**，附 schema.org 结构化数据 |
+| `/zh/date/2026-12-03/`、`/zh/archive/` | 历史存档 |
+| `/zh/search/` | 论文检索（标题/关键词/作者，按领域筛选） |
+| `/zh/keywords/` | 关键词追踪（保存在浏览器，未来可升级为 Premium 账号功能） |
+| `/zh/weekly/` | 每周综述 |
+| `/sitemap.xml`、`/robots.txt` | 自动生成，含所有语言版本 |
+
+## 本地运行
+
+```powershell
+npm install
+npm run dev            # http://localhost:3000
+```
+
+```powershell
+pip install -r pipeline/requirements.txt
+python pipeline/run_daily.py --dry-run       # 只抓取+排序，不调用 AI、不写文件（免费）
+```
+
+```powershell
+$env:ANTHROPIC_API_KEY="sk-ant-..."; python pipeline/run_daily.py --max 3
+```
+
+### 免 API 的手动模式（在 Claude Code 对话里生成解读）
+
+```powershell
+python pipeline/run_daily.py --export work/candidates.json
+```
+
+让 Claude 读取 `work/candidates.json`，挑选论文并按相同字段写出 `work/analyses.json`（四种语言），然后导入：
+
+```powershell
+python pipeline/import_manual.py work/candidates.json work/analyses.json --featured <论文id>
+```
+
+导入时会校验字段和领域 slug，生成的文件与自动流水线完全一致。
+
+## 上线步骤
+
+1. 推到 GitHub 仓库。
+2. 仓库 Settings → Secrets → Actions 添加 `ANTHROPIC_API_KEY`（必填），`OPENALEX_EMAIL`、`OPENALEX_API_KEY`、`S2_API_KEY`、`CROSSREF_MAILTO`（可选，提高限额）。
+3. Vercel 导入仓库（框架自动识别 Next.js），设置环境变量 `NEXT_PUBLIC_SITE_URL=https://你的域名`。
+4. **删除示例数据**：`data/papers/demo-*.json` 和 `data/weekly/2026-W49.json`（页面上标有"示例内容"）。
+5. Actions 页面手动触发一次 "Daily digest" 验证，之后每天自动运行。
+
+## 调整领域与数量
+
+全部在 [data/topics.json](data/topics.json)：`openalex_queries`（检索词）、`arxiv_query`、`keywords`（相关性打分）、`max_per_topic` / `max_per_day`、`primary`（精选论文优先来自该领域）。新增领域只需加一项，网站自动生成对应页面。
+
+## 成本（粗略估算）
+
+默认模型 `claude-opus-5-5`（可用环境变量 `RD_MODEL` 更换）。每篇约 1 次分析（effort=high）+ 1 次翻译（effort=low），约 $0.1–0.2/篇；每天 12 篇约 $1.5–2.5，每月约 $50–70。降本选项：改用 Message Batches API（半价，适合每日定时任务），或减少 `max_per_day`。
+
+## 内容质量保障
+
+- 分析只依据标题、摘要和元数据；摘要没写的内容会明确说"摘要未说明"，推断的局限性标注"可能："。
+- 原文摘要保存在 `abstract_source` 字段，便于核对 AI 摘要。
+- 每页标注 AI 生成声明、生成模型，并链接 DOI 原文。
+- 被安全分类器拒绝的请求会自动转交备用模型（`fallbacks: "default"`）；失败的论文跳过，不影响当天其他论文。

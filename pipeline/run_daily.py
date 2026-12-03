@@ -1,0 +1,173 @@
+"""Daily pipeline: collect → filter/dedupe → AI analysis → translate → write data/papers/*.json
+
+Usage:
+    python pipeline/run_daily.py                 # today's digest
+    python pipeline/run_daily.py --date 2026-12-03
+    python pipeline/run_daily.py --dry-run       # fetch + rank only, no LLM calls, no writes
+    python pipeline/run_daily.py --topics urban-planning --max 5
+
+The website is rebuilt from the JSON files, so a scheduled run (GitHub Actions) that commits
+new files is all that's needed for fully unattended daily publishing.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from envfile import load_env  # noqa: E402
+
+load_env()
+from sources import enrich_crossref, enrich_semantic_scholar, fetch_arxiv, fetch_openalex  # noqa: E402
+from select_papers import MIN_RELEVANCE, all_keys, dedupe, paper_id, relevance, score  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+PAPERS = DATA / "papers"
+
+
+def load_config() -> dict:
+    return json.loads((DATA / "topics.json").read_text(encoding="utf-8"))
+
+
+def seen_keys() -> set[str]:
+    keys: set[str] = set()
+    for f in PAPERS.glob("*.json"):
+        p = json.loads(f.read_text(encoding="utf-8"))
+        keys |= all_keys({"title": p["title"], "doi": p.get("doi"), "source_ids": p.get("source_ids", {})})
+    return keys
+
+
+def collect(topic: dict, since: date, until: date, n: int) -> list[dict]:
+    cands: list[dict] = []
+    for q in topic.get("openalex_queries", []):
+        try:
+            got = fetch_openalex(q, since, until, per_page=min(n, 50))
+            print(f"  OpenAlex '{q}': {len(got)}")
+            cands += got
+        except Exception as e:  # one failing source must not stop the day
+            print(f"  ! OpenAlex '{q}' failed: {e}")
+    if topic.get("arxiv_query"):
+        try:
+            got = fetch_arxiv(topic["arxiv_query"], since, max_results=n)
+            print(f"  arXiv: {len(got)}")
+            cands += got
+        except Exception as e:
+            print(f"  ! arXiv failed: {e}")
+    for c in cands:
+        c["_topics"] = {topic["slug"]}
+    return cands
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--date", default=datetime.now(timezone.utc).date().isoformat())
+    ap.add_argument("--topics", nargs="*", help="topic slugs (default: all)")
+    ap.add_argument("--max", type=int, help="override max papers per day")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--export", metavar="PATH", help="write ranked candidates to PATH instead of calling the API")
+    args = ap.parse_args()
+
+    cfg = load_config()
+    s = cfg["settings"]
+    digest_date = date.fromisoformat(args.date)
+    since = digest_date - timedelta(days=s["lookback_days"])
+    topics = [t for t in cfg["topics"] if not args.topics or t["slug"] in args.topics]
+    slugs = [t["slug"] for t in cfg["topics"]]
+    max_day = args.max or s["max_per_day"]
+
+    # ① collect
+    raw: list[dict] = []
+    for t in topics:
+        print(f"[collect] {t['slug']}")
+        raw += collect(t, since, digest_date, s["candidates_per_source"])
+
+    # ② filter + dedupe (against today's batch and everything already published)
+    PAPERS.mkdir(parents=True, exist_ok=True)
+    cands = dedupe(raw, seen_keys())
+    print(f"[select] {len(raw)} raw → {len(cands)} new unique")
+
+    picked: list[dict] = []
+    for t in topics:  # per-topic quota keeps the digest balanced
+        pool = [c for c in cands if t["slug"] in c["_topics"] and c not in picked and relevance(c, t["keywords"]) >= MIN_RELEVANCE]
+        pool.sort(key=lambda c: score(c, t["keywords"]), reverse=True)
+        # take a few extra: the LLM may reject some as off-topic
+        picked += pool[: s["max_per_topic"] + 2]
+    picked = picked[: max_day + 4]
+    for c in picked:
+        print(f"  ✓ {c['title'][:90]}")
+
+    if args.dry_run:
+        print("[dry-run] stopping before AI analysis")
+        return
+
+    if args.export:
+        # manual mode: dump candidates so the analysis can be written outside the API
+        # (e.g. in a Claude Code session), then load them with import_manual.py
+        out = []
+        for c in picked:
+            enrich_crossref(c)
+            enrich_semantic_scholar(c)
+            out.append({**{k: v for k, v in c.items() if k != "_topics"}, "_topics": sorted(c["_topics"]), "id": paper_id(c), "digest_date": digest_date.isoformat()})
+        Path(args.export).write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"[export] {len(out)} candidates → {args.export}")
+        return
+
+    from analyze import MODEL, analyze, translate  # imported late so --dry-run needs no API key
+
+    written = []
+    for i, c in enumerate(picked):
+        enrich_crossref(c)
+        enrich_semantic_scholar(c)
+        print(f"[analyze {i + 1}/{len(picked)}] {c['title'][:70]}")
+        try:
+            res = analyze(c, slugs)
+            if res["relevance"] < 3 or not res["topics"]:
+                print(f"  - off-topic (relevance {res['relevance']}), skipped")
+                continue
+            main_topic = res["topics"][0]
+            if len(written) >= max_day or sum(main_topic in p["topics"] for p in written) >= s["max_per_topic"]:
+                print("  - quota reached, skipped")
+                continue
+            tr = translate(res["en"])
+        except Exception as e:
+            print(f"  ! skipped: {e}")
+            continue
+        pid = paper_id(c)
+        paper = {
+            "id": pid,
+            "title": c["title"],
+            "authors": c["authors"],
+            "venue": c.get("venue"),
+            "published": c.get("published") or digest_date.isoformat(),
+            "doi": c.get("doi"),
+            "url": c.get("url"),
+            "pdf_url": c.get("pdf_url"),
+            "source": c["source"],
+            "source_ids": c.get("source_ids", {}),
+            "topics": res["topics"] or sorted(c["_topics"]),
+            "digest_date": digest_date.isoformat(),
+            "citations": c.get("citations"),
+            "open_access": c.get("open_access"),
+            "abstract_source": c["abstract"],  # kept for auditing the summary against its source
+            "analysis": {"en": res["en"], **tr},
+            "model": MODEL,
+            "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        }
+        written.append(paper)
+
+    if written:
+        # feature the highest-scoring paper from the primary topic
+        primary = next((t for t in cfg["topics"] if t.get("primary")), cfg["topics"][0])
+        best = max(written, key=lambda p: (primary["slug"] in p["topics"], score({"title": p["title"], "abstract": p["abstract_source"], "citations": p["citations"], "open_access": p["open_access"], "venue": p["venue"]}, primary["keywords"])))
+        best["featured"] = True
+    for p in written:
+        (PAPERS / f"{p['id']}.json").write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"[done] wrote {len(written)} papers for {digest_date}")
+
+
+if __name__ == "__main__":
+    main()

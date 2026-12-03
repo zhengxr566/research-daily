@@ -1,0 +1,104 @@
+{
+  "id": "demo-street-greenery-walking",
+  "demo": true,
+  "title": "Street Greenery and Walking Duration: Evidence from Street-View Imagery",
+  "authors": ["D. Example", "E. Sample"],
+  "venue": "Example Landscape and Urban Studies",
+  "published": "2026-11-30",
+  "doi": null,
+  "url": "https://example.org/demo-paper-2",
+  "pdf_url": null,
+  "source": "Demo",
+  "source_ids": {},
+  "topics": ["urban-planning", "transportation"],
+  "digest_date": "2026-12-02",
+  "citations": null,
+  "open_access": true,
+  "model": "demo content (hand-written)",
+  "analysis": {
+    "en": {
+      "title": "Street Greenery and Walking Duration: Evidence from Street-View Imagery",
+      "tldr": "Combining street-view greenery measures with walking records, this example study finds a nonlinear link: more visible greenery is associated with longer walks up to a threshold.",
+      "background": "Street-level greenery is thought to encourage walking, but most studies assume a linear relationship and rely on overhead measures such as NDVI that do not reflect what pedestrians actually see.",
+      "objective": "To examine whether eye-level street greenery is associated with walking duration, and whether the association is nonlinear.",
+      "methodology": "Green view index derived from street-view images via semantic segmentation, linked to walking trip records and modelled with gradient-boosted trees and partial-dependence analysis. (Demo example.)",
+      "findings": [
+        "Visible greenery is positively associated with walking duration.",
+        "The association plateaus beyond a moderate greenery level, suggesting diminishing returns."
+      ],
+      "contributions": [
+        "Uses eye-level rather than overhead greenery measures.",
+        "Provides threshold evidence that can inform street-greening targets."
+      ],
+      "limitations": [
+        "Likely: cross-sectional design limits causal interpretation.",
+        "Likely: findings from one city may not transfer to other climates."
+      ],
+      "commentary": "Threshold effects are exactly what designers need to set practical targets. A natural next step would be a longitudinal or quasi-experimental design around actual street-greening projects.",
+      "keywords": ["Street Greenery", "Walkability", "Street View", "Green View Index", "Machine Learning"]
+    },
+    "zh": {
+      "title": "街道绿化与步行时长：基于街景图像的证据",
+      "tldr": "本示例研究结合街景绿视率与步行记录，发现两者呈非线性关系：可见绿化越多，步行时间越长，但超过某一阈值后效果趋于平稳。",
+      "background": "街道层面的绿化被认为能促进步行，但多数研究假设线性关系，并依赖 NDVI 等俯视指标，难以反映行人实际看到的景观。",
+      "objective": "检验人眼视角的街道绿化是否与步行时长相关，以及这种关系是否为非线性。",
+      "methodology": "通过语义分割从街景图像中提取绿视率，关联步行出行记录，并采用梯度提升树与偏依赖分析建模。（示例内容。）",
+      "findings": [
+        "可见绿化与步行时长呈正相关。",
+        "绿化水平超过中等程度后关联趋于平稳，表明存在边际效益递减。"
+      ],
+      "contributions": [
+        "采用人眼视角而非俯视视角的绿化指标。",
+        "提供阈值证据，可为街道绿化目标设定提供参考。"
+      ],
+      "limitations": [
+        "可能：横截面设计限制了因果推断。",
+        "可能：单一城市的结论未必适用于其他气候区。"
+      ],
+      "commentary": "阈值效应正是设计者设定实际目标所需要的证据。下一步可围绕真实的街道绿化项目开展纵向或准实验研究。",
+      "keywords": ["街道绿化", "步行性", "街景", "绿视率", "机器学习"]
+    },
+    "zh-hant": {
+      "title": "街道綠化與步行時間：來自街景影像的證據",
+      "tldr": "本示例研究結合街景綠視率與步行紀錄，發現兩者呈非線性關係：可見綠化愈多，步行時間愈長，但超過某一門檻後效果趨緩。",
+      "background": "街道層級的綠化被認為能促進步行，但多數研究假設線性關係，且仰賴 NDVI 等俯視指標，無法反映行人實際所見。",
+      "objective": "檢驗人眼視角的街道綠化是否與步行時間相關，以及此關係是否為非線性。",
+      "methodology": "以語意分割從街景影像萃取綠視率，連結步行旅次紀錄，並以梯度提升樹與部分依賴分析建模。（示例內容。）",
+      "findings": [
+        "可見綠化與步行時間呈正相關。",
+        "綠化程度超過中等水準後關聯趨緩，顯示邊際效益遞減。"
+      ],
+      "contributions": [
+        "採用人眼視角而非俯視視角的綠化指標。",
+        "提供門檻證據，可作為街道綠化目標設定之參考。"
+      ],
+      "limitations": [
+        "可能：橫斷面設計限制因果推論。",
+        "可能：單一城市的結果未必適用於其他氣候區。"
+      ],
+      "commentary": "門檻效應正是設計者訂定實際目標所需的證據。後續可針對實際街道綠化計畫進行縱貫或準實驗研究。",
+      "keywords": ["街道綠化", "步行性", "街景", "綠視率", "機器學習"]
+    },
+    "ja": {
+      "title": "街路緑化と歩行時間：ストリートビュー画像による検証",
+      "tldr": "ストリートビューから算出した緑視率と歩行記録を組み合わせた本例示研究では、可視緑量が多いほど歩行時間が長くなるが、一定水準を超えると頭打ちになる非線形の関係が示された。",
+      "background": "街路の緑は歩行を促すと考えられているが、多くの研究は線形関係を仮定し、NDVI など歩行者の視界を反映しない俯瞰的指標に依拠している。",
+      "objective": "目線の高さの街路緑化が歩行時間と関連するか、またその関係が非線形であるかを検証すること。",
+      "methodology": "セマンティックセグメンテーションによりストリートビュー画像から緑視率を算出し、歩行トリップ記録と結合した上で、勾配ブースティング木と部分依存分析によりモデル化した。（デモ用の例。）",
+      "findings": [
+        "可視緑量は歩行時間と正の関連を示した。",
+        "中程度の緑量を超えると関連は頭打ちとなり、収穫逓減が示唆された。"
+      ],
+      "contributions": [
+        "俯瞰ではなく目線レベルの緑量指標を用いた。",
+        "街路緑化の目標設定に資する閾値の知見を提示した。"
+      ],
+      "limitations": [
+        "推測：横断的デザインのため因果的解釈には限界がある。",
+        "推測：単一都市の結果が他の気候帯に適用できるとは限らない。"
+      ],
+      "commentary": "閾値効果は、設計者が実践的な目標を設定する上でまさに必要な知見である。今後は実際の街路緑化事業を対象とした縦断的・準実験的研究が期待される。",
+      "keywords": ["街路緑化", "ウォーカビリティ", "ストリートビュー", "緑視率", "機械学習"]
+    }
+  }
+}

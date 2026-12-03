@@ -1,0 +1,68 @@
+{
+  "id": "demo-od-flows-transit",
+  "demo": true,
+  "title": "Origin–Destination Flows and Transit Accessibility Gaps in a Polycentric Metropolis",
+  "authors": ["J. Example", "K. Sample"],
+  "venue": "Example Transport Geography Letters",
+  "published": "2026-11-28",
+  "doi": null,
+  "url": "https://example.org/demo-paper-4",
+  "pdf_url": null,
+  "source": "Demo",
+  "source_ids": {},
+  "topics": ["transportation", "geospatial"],
+  "digest_date": "2026-12-01",
+  "citations": null,
+  "open_access": false,
+  "model": "demo content (hand-written)",
+  "analysis": {
+    "en": {
+      "title": "Origin–Destination Flows and Transit Accessibility Gaps in a Polycentric Metropolis",
+      "tldr": "This example study compares observed origin–destination flows with transit accessibility to identify corridors where demand outpaces public transport supply.",
+      "background": "Polycentric cities generate dispersed travel patterns that radial transit networks often serve poorly.",
+      "objective": "To locate mismatches between travel demand and transit accessibility.",
+      "methodology": "OD matrices from mobile-phone data compared against GTFS-based travel-time accessibility; mismatch hotspots detected with spatial statistics. (Demo example.)",
+      "findings": ["Orbital corridors between sub-centres show the largest gaps.", "Gaps concentrate in rapidly growing peripheral districts."],
+      "contributions": ["Offers a reproducible demand–supply mismatch indicator for transit planning."],
+      "limitations": ["Likely: mobile-phone data may under-represent some population groups."],
+      "commentary": "A practical, policy-ready framing: the mismatch indicator could be adopted directly by transit agencies prioritising new orbital routes.",
+      "keywords": ["OD Analysis", "Public Transit", "Accessibility", "Polycentric City", "GTFS"]
+    },
+    "zh": {
+      "title": "多中心都市区的 OD 流与公交可达性缺口",
+      "tldr": "本示例研究将实际 OD 流与公交可达性进行对比，识别出出行需求超过公共交通供给的走廊。",
+      "background": "多中心城市产生分散的出行模式，而放射状公交网络往往难以有效服务。",
+      "objective": "识别出行需求与公交可达性之间的错配。",
+      "methodology": "将手机信令数据得到的 OD 矩阵与基于 GTFS 的出行时间可达性进行比较，并用空间统计方法识别错配热点。（示例内容。）",
+      "findings": ["次中心之间的环向走廊缺口最大。", "缺口集中在快速增长的外围地区。"],
+      "contributions": ["提出可复现的公交供需错配指标，服务于公交规划。"],
+      "limitations": ["可能：手机信令数据可能低估部分人群。"],
+      "commentary": "研究框架实用、贴近政策：该错配指标可直接被公交部门用于确定新环线的优先级。",
+      "keywords": ["OD 分析", "公共交通", "可达性", "多中心城市", "GTFS"]
+    },
+    "zh-hant": {
+      "title": "多核心都會區的 OD 流量與大眾運輸可及性缺口",
+      "tldr": "本示例研究比較實際 OD 流量與大眾運輸可及性，找出旅運需求超過運輸供給的廊帶。",
+      "background": "多核心城市產生分散的旅運型態，而放射狀運輸路網往往難以有效服務。",
+      "objective": "找出旅運需求與大眾運輸可及性之間的落差。",
+      "methodology": "以手機信令資料建立 OD 矩陣，與基於 GTFS 的旅行時間可及性比較，並以空間統計辨識落差熱點。（示例內容。）",
+      "findings": ["次核心之間的環狀廊帶缺口最大。", "缺口集中於快速成長的外圍地區。"],
+      "contributions": ["提出可重現的大眾運輸供需落差指標，供運輸規劃使用。"],
+      "limitations": ["可能：手機信令資料可能低估部分族群。"],
+      "commentary": "研究框架務實且貼近政策：此落差指標可直接供運輸機關排定新環狀路線的優先順序。",
+      "keywords": ["OD 分析", "大眾運輸", "可及性", "多核心城市", "GTFS"]
+    },
+    "ja": {
+      "title": "多核型大都市圏における OD フローと公共交通アクセシビリティのギャップ",
+      "tldr": "実際の OD フローと公共交通アクセシビリティを比較し、需要が供給を上回る回廊を特定した例示研究である。",
+      "background": "多核型都市では移動が分散し、放射状の公共交通網では十分に対応できないことが多い。",
+      "objective": "移動需要と公共交通アクセシビリティのミスマッチを特定すること。",
+      "methodology": "携帯電話データから得た OD 行列を GTFS に基づく所要時間アクセシビリティと比較し、空間統計によりミスマッチのホットスポットを検出した。（デモ用の例。）",
+      "findings": ["副都心間の環状回廊でギャップが最も大きい。", "ギャップは急成長する郊外地区に集中している。"],
+      "contributions": ["公共交通計画に使える再現可能な需給ミスマッチ指標を提示した。"],
+      "limitations": ["推測：携帯電話データでは一部の属性が過小に代表される可能性がある。"],
+      "commentary": "政策に直結する実用的な枠組みであり、ミスマッチ指標は交通事業者が新たな環状路線の優先順位を決める際にそのまま活用できる。",
+      "keywords": ["OD 分析", "公共交通", "アクセシビリティ", "多核型都市", "GTFS"]
+    }
+  }
+}
