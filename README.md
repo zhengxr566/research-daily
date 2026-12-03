@@ -33,18 +33,22 @@ Vercel / Cloudflare Pages 监听 push → next build（静态导出）→ 上线
 
 ## 本地运行
 
+**一键启动：双击 `start.bat`。** 首次运行会自动安装网站依赖（`npm install`）、创建 Python 虚拟环境 `.venv` 并安装流水线依赖，然后启动网站并自动打开 http://localhost:3000 。关闭窗口即停止。
+
+手动方式：
+
 ```powershell
-npm install
 npm run dev            # http://localhost:3000
 ```
 
+流水线使用虚拟环境里的 Python：
+
 ```powershell
-pip install -r pipeline/requirements.txt
-python pipeline/run_daily.py --dry-run       # 只抓取+排序，不调用 AI、不写文件（免费）
+.\.venv\Scripts\python.exe pipeline/run_daily.py --dry-run       # 只抓取+排序，不调用 AI、不写文件（免费）
 ```
 
 ```powershell
-$env:ANTHROPIC_API_KEY="sk-ant-..."; python pipeline/run_daily.py --max 3
+.\.venv\Scripts\python.exe pipeline/run_daily.py --max 3         # 需在 .env 中填写 ANTHROPIC_API_KEY
 ```
 
 ### 免 API 的手动模式（在 Claude Code 对话里生成解读）
