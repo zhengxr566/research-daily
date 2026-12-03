@@ -2,6 +2,10 @@
 
 每天自动追踪研究领域的新论文 → AI 提取核心内容 → 生成 English / 简体中文 / 繁體中文 / 日本語 四语解读 → 分类整理 → 发布为静态网站。
 
+> **当前状态：手动模式。** `.github/workflows/daily.yml` 的定时触发已注释掉（未配置 `ANTHROPIC_API_KEY`）。每日内容在 Claude Code 会话中按“手动模式”生成并推送，Vercel 自动上线。恢复自动运行：在 GitHub 仓库 Secrets 添加 `ANTHROPIC_API_KEY`，再取消注释 `schedule:` 那几行。
+
+线上地址：https://research-daily-xi.vercel.app
+
 ## 架构
 
 ```

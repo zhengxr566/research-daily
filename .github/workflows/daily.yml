@@ -1,9 +1,11 @@
 name: Daily digest
 
 on:
-  schedule:
-    - cron: "30 21 * * *"   # 21:30 UTC = 06:30 JST / 05:30 CST, ready before the morning
-    - cron: "0 23 * * 0"    # Sunday 23:00 UTC: weekly review
+  # Schedule paused: running in manual mode (analyses written in a Claude Code session, see README).
+  # To resume automatic runs, add the ANTHROPIC_API_KEY secret and uncomment these lines.
+  # schedule:
+  #   - cron: "30 21 * * *"   # 21:30 UTC = 06:30 JST / 05:30 CST, ready before the morning
+  #   - cron: "0 23 * * 0"    # Sunday 23:00 UTC: weekly review
   workflow_dispatch:
     inputs:
       date:
