@@ -1,8 +1,8 @@
 {
   "settings": {
     "lookback_days": 3,
-    "max_per_topic": 10,
-    "max_per_day": 40,
+    "max_per_topic": 5,
+    "max_per_day": 20,
     "rank_by": "journal_impact",
     "spare_per_topic": 4,
     "candidates_per_source": 60

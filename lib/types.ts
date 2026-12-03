@@ -33,6 +33,8 @@ export interface Paper {
   open_access?: boolean;
   journal_impact?: number | null; // OpenAlex 2-yr mean citedness of the venue
   journal_h_index?: number | null;
+  reviewed_by?: string; // set when a human editor has checked the analysis against the paper
+  editor_note?: Partial<Record<Lang, string>>; // optional short note written by the editor
   analysis: Partial<Record<Lang, Analysis>>;
   model?: string;
   generated_at?: string;

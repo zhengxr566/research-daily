@@ -61,6 +61,38 @@ export function analysisFor(p: Paper, lang: Lang): Analysis | undefined {
   return p.analysis[lang] ?? p.analysis.en;
 }
 
+/**
+ * Related papers for internal linking: shared English keywords weigh most, then shared
+ * topics and the same journal. Demo papers only ever link to other demo papers.
+ */
+export function relatedPapers(p: Paper, n = 5): Paper[] {
+  const kw = new Set((p.analysis.en?.keywords ?? []).map((k) => k.toLowerCase()));
+  return getAllPapers()
+    .filter((q) => q.id !== p.id && !!q.demo === !!p.demo)
+    .map((q) => {
+      const sharedKw = (q.analysis.en?.keywords ?? []).filter((k) => kw.has(k.toLowerCase())).length;
+      const sharedTopics = q.topics.filter((x) => p.topics.includes(x)).length;
+      const sameVenue = p.venue && q.venue === p.venue ? 1 : 0;
+      return { q, s: sharedKw * 3 + sharedTopics * 2 + sameVenue };
+    })
+    .filter((x) => x.s > 0)
+    .sort((a, b) => b.s - a.s || b.q.digest_date.localeCompare(a.q.digest_date))
+    .slice(0, n)
+    .map((x) => x.q);
+}
+
+/** Site-level settings editors fill in (data/site.json). */
+export interface SiteConfig {
+  editor: { name: string; url: string; bio: Partial<Record<Lang, string>> };
+  contact: string;
+}
+
+export function getSiteConfig(): SiteConfig {
+  const f = path.join(DATA, "site.json");
+  const raw = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : {};
+  return { editor: { name: "", url: "", bio: {}, ...(raw.editor ?? {}) }, contact: raw.contact ?? "" };
+}
+
 /** Compact record shipped to the browser for search / keyword tracking. */
 export interface IndexEntry {
   id: string;

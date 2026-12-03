@@ -2,7 +2,11 @@
 
     python pipeline/run_daily.py --export work/candidates.json     # step 1: fetch + rank
     # write work/analyses.json: {"<candidate id>": {"topics": [...], "en": {...}, "zh": {...}, "zh-hant": {...}, "ja": {...}}}
-    python pipeline/import_manual.py work/candidates.json work/analyses.json --featured <id>
+    python pipeline/import_manual.py work/candidates.json work/analyses.json --featured <id> [--reviewed-by "Name"]
+
+Optional per paper in analyses.json: "reviewed_by": "Name" (overrides --reviewed-by) and
+"editor_note": {"en": "...", "zh": "..."} -- only set reviewed_by after actually checking the
+analysis against the paper; the site shows it as a human-review mark.
 
 Each analysis must follow the same fields as analyze.ANALYSIS_SCHEMA, so manual and
 automatic papers are indistinguishable to the website.
@@ -27,6 +31,7 @@ def main() -> None:
     ap.add_argument("analyses")
     ap.add_argument("--featured", help="candidate id to feature")
     ap.add_argument("--model", default="claude (manual, Claude Code session)")
+    ap.add_argument("--reviewed-by", help="editor who checked these analyses against the papers")
     args = ap.parse_args()
 
     cands = {c["id"]: c for c in json.loads(Path(args.candidates).read_text(encoding="utf-8"))}
@@ -75,6 +80,12 @@ def main() -> None:
         }
         if pid == args.featured:
             paper["featured"] = True
+        reviewer = a.get("reviewed_by") or args.reviewed_by
+        if reviewer:
+            paper["reviewed_by"] = reviewer
+        note = {k: v for k, v in (a.get("editor_note") or {}).items() if k in LANGS and v}
+        if note:
+            paper["editor_note"] = note
         (PAPERS / f"{pid}.json").write_text(json.dumps(paper, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"wrote data/papers/{pid}.json")
 

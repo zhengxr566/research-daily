@@ -7,7 +7,8 @@ import WeeklyView from "@/components/WeeklyView";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang: l } = await params; const lang = l as Lang;
-  return { title: t(lang).nav.weekly, alternates: alternates(lang, "/weekly/") };
+  const latest = getWeeklyReviews()[0];
+  return { title: t(lang).nav.weekly, alternates: alternates(lang, "/weekly/"), robots: !latest || latest.demo ? { index: false, follow: true } : undefined };
 }
 
 export default async function WeeklyIndex({ params }: { params: Promise<{ lang: string }> }) {

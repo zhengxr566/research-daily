@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { LANGS, type Lang } from "@/lib/types";
-import { analysisFor, getAllPapers, getPaper, getTopics } from "@/lib/data";
-import { alternates, SITE_URL } from "@/lib/site";
+import { analysisFor, getAllPapers, getPaper, getTopics, relatedPapers } from "@/lib/data";
+import { alternates, OG_IMAGE, SITE_URL } from "@/lib/site";
 import { formatDate, HREFLANG, t } from "@/lib/i18n";
 
 export const dynamicParams = false;
@@ -19,7 +19,9 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     title: a?.title ?? p.title,
     description: a?.tldr,
     alternates: alternates(lang, `/paper/${id}/`),
-    openGraph: { type: "article", title: a?.title ?? p.title, description: a?.tldr },
+    openGraph: { type: "article", title: a?.title ?? p.title, description: a?.tldr, images: [OG_IMAGE], publishedTime: p.digest_date },
+    // demo content must never be indexed as if it were a real paper
+    robots: p.demo ? { index: false, follow: true } : undefined,
   };
 }
 
@@ -28,6 +30,8 @@ export default async function PaperPage({ params }: { params: Promise<{ lang: st
   const p = getPaper(id)!;
   const a = analysisFor(p, lang);
   const d = t(lang);
+  const related = relatedPapers(p, 5);
+  const editorNote = p.editor_note?.[lang] ?? p.editor_note?.en;
   const topics = getTopics().filter((tp) => p.topics.includes(tp.slug));
   const link = p.doi ? `https://doi.org/${p.doi}` : p.url;
 
@@ -115,13 +119,33 @@ export default async function PaperPage({ params }: { params: Promise<{ lang: st
             <h2><span className="num">{num()}</span>{d.sections.commentary}</h2>
             <p style={{ margin: 0 }}>{a.commentary}</p>
           </section>
+          {editorNote && (
+            <section className="analysis-section card">
+              <h2>{d.editorNote}{p.reviewed_by && <span className="meta" style={{ fontSize: "0.85rem" }}> · {p.reviewed_by}</span>}</h2>
+              <p style={{ margin: 0 }}>{editorNote}</p>
+            </section>
+          )}
           <ul className="tags">{a.keywords.map((k) => <li key={k} className="tag">{k}</li>)}</ul>
         </>
       )}
 
+      {related.length > 0 && (
+        <section className="analysis-section">
+          <div className="section-label">{d.related}</div>
+          {related.map((q) => (
+            <Link key={q.id} className="list-row" href={`/${lang}/paper/${q.id}/`}>
+              <span className="title">{analysisFor(q, lang)?.title ?? q.title}</span>
+              <span className="meta" style={{ whiteSpace: "nowrap" }}>{(q.venue ?? q.source).split(":")[0].slice(0, 32)}</span>
+            </Link>
+          ))}
+        </section>
+      )}
+
       <p className="ai-notice">
+        {p.reviewed_by ? <>✓ {d.reviewedBy} {p.reviewed_by} · </> : !p.demo && <>{d.notReviewed} · </>}
         {d.aiNotice}
         {p.model && <> · {d.generatedBy}: {p.model}</>}
+        {" · "}<Link href={`/${lang}/about/`}>{d.about}</Link>
       </p>
     </main>
   );

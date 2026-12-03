@@ -15,7 +15,12 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string; week: string }> }): Promise<Metadata> {
   const { lang: l, week } = await params; const lang = l as Lang;
-  return { title: `${t(lang).nav.weekly} · ${week}`, alternates: alternates(lang, `/weekly/${week}/`) };
+  const review = getWeeklyReviews().find((w) => w.week === week);
+  return {
+    title: `${t(lang).nav.weekly} · ${week}`,
+    alternates: alternates(lang, `/weekly/${week}/`),
+    robots: !review || review.demo ? { index: false, follow: true } : undefined,
+  };
 }
 
 export default async function WeekPage({ params }: { params: Promise<{ lang: string; week: string }> }) {

@@ -13,7 +13,12 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string; date: string }> }): Promise<Metadata> {
   const { lang: l, date } = await params; const lang = l as Lang;
-  return { title: `${t(lang).digestFor} · ${formatDate(date, lang)}`, alternates: alternates(lang, `/date/${date}/`) };
+  const allDemo = getPapersByDate(date).every((p) => p.demo);
+  return {
+    title: `${t(lang).digestFor} · ${formatDate(date, lang)}`,
+    alternates: alternates(lang, `/date/${date}/`),
+    robots: allDemo ? { index: false, follow: true } : undefined,
+  };
 }
 
 export default async function DatePage({ params }: { params: Promise<{ lang: string; date: string }> }) {

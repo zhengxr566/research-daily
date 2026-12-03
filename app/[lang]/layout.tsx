@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { LANGS, type Lang } from "@/lib/types";
 import { HREFLANG, t } from "@/lib/i18n";
-import { isLang, SITE_URL } from "@/lib/site";
+import { isLang, OG_IMAGE, SITE_URL } from "@/lib/site";
 import Header from "@/components/Header";
 
 export const dynamicParams = false;
@@ -18,7 +18,9 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     metadataBase: new URL(SITE_URL),
     title: { default: `${d.siteName} — ${d.todaysDigest}`, template: `%s · ${d.siteName}` },
     description: d.tagline,
-    openGraph: { siteName: d.siteName, type: "website" },
+    openGraph: { siteName: d.siteName, type: "website", images: [OG_IMAGE] },
+    twitter: { card: "summary_large_image", images: [OG_IMAGE.url] },
+    alternates: { types: { "application/rss+xml": `${SITE_URL}/${lang}/feed.xml` } },
   };
 }
 
@@ -34,6 +36,11 @@ export default async function LangLayout({ children, params }: { children: React
         <footer className="site-footer">
           <div className="wrap">
             <span>{d.siteName} · {d.footer}</span>
+            <span>
+              <a href={`/${lang}/about/`}>{d.about}</a>
+              {" · "}
+              <a href={`/${lang}/feed.xml`}>{d.rss}</a>
+            </span>
             <span>{d.aiNotice}</span>
           </div>
         </footer>
