@@ -1,0 +1,156 @@
+{
+  "id": "rgb-ir-bispectral-dataset-for-estimating-tire-8123aa6d",
+  "title": "RGB-IR bispectral dataset for estimating tire-road friction coefficient in severe winter",
+  "authors": [
+    "Mingwu Li",
+    "Yunfei Yin",
+    "Wantong Li",
+    "Wanying Zhu",
+    "Abaho G. Gershome",
+    "Zejiao Dong"
+  ],
+  "venue": "Scientific Data",
+  "published": "2026-12-02",
+  "doi": "10.1038/s41597-026-08779-8",
+  "url": "https://doi.org/10.1038/s41597-026-08779-8",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "transportation"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 10.32,
+  "journal_h_index": 238,
+  "abstract_source": "Accurate tire-road friction coefficient (TRFC) estimation is important for the safety and control of autonomous driving systems. Winter weather can reduce TRFC and thereby affect vehicular perception and stability. To help address the limited availability of multi-modal data for vision-based road surface analysis in winter, a dual-spectral dataset is presented, comprising synchronized visible-light (RGB) and thermal infrared (IR) imagery. Acquired via a vehicle-mounted sensor platform in Harbin, China, the dataset contains 196,084 temporally and spatially aligned image pairs covering diverse winter road conditions. Each image pair is annotated with one of eight road surface categories, and each category is associated with a measured TRFC reference, providing a category-level mapping between visual surface states and friction properties for vehicle dynamics and control studies. Benchmark models are provided for uni-modal and bi-modal use. Under a session-disjoint evaluation protocol, the benchmarks compare classification accuracy, class-balanced performance, and computational cost across RGB-only, IR-only, and dual-modal fusion configurations.",
+  "analysis": {
+    "en": {
+      "title": "RGB-IR bispectral dataset for estimating tire-road friction coefficient in severe winter",
+      "tldr": "A new dataset of 196,084 aligned visible-light and thermal-infrared road image pairs from Harbin, labelled with eight winter surface types and measured friction values, supports vision-based estimation of tire–road friction for autonomous driving.",
+      "background": "The tire–road friction coefficient (TRFC) is important for the safety and control of autonomous vehicles, and winter weather can lower it sharply. Multi-modal data for vision-based analysis of winter road surfaces are scarce.",
+      "objective": "To provide a public dual-spectral (RGB and thermal infrared) dataset linking visual winter road states to friction properties, with benchmark models for researchers.",
+      "methodology": "A vehicle-mounted sensor platform in Harbin, China captured synchronised RGB and thermal IR images. Each temporally and spatially aligned image pair was annotated with one of eight road-surface categories, and each category was linked to a measured TRFC reference value. Benchmark models were trained for RGB-only, IR-only and fused inputs and evaluated with a session-disjoint protocol.",
+      "findings": [
+        "The dataset contains 196,084 aligned RGB–IR image pairs covering diverse winter road conditions.",
+        "Eight road-surface categories are each associated with a measured friction reference, giving a category-level map from visual state to friction.",
+        "Benchmarks compare classification accuracy, class-balanced performance and computational cost across RGB-only, IR-only and fused configurations (the abstract does not report the scores)."
+      ],
+      "contributions": [
+        "Fills a data gap with a large, multi-modal winter road-surface dataset.",
+        "Links surface categories to measured friction values, making the data usable for vehicle dynamics and control studies.",
+        "Uses a session-disjoint evaluation protocol, which gives a more realistic test than random splits."
+      ],
+      "limitations": [
+        "Friction is assigned per category, not measured for each image, so within-category variation in friction is not captured.",
+        "Likely: data come from one city (Harbin) and one sensor platform; transfer to other climates, road materials and cameras is untested.",
+        "The abstract does not give benchmark accuracy figures, so how much IR adds over RGB cannot be judged from it."
+      ],
+      "commentary": "Winter friction is a real weak spot for automated driving, and a dataset of this size with thermal imagery is a useful resource. The category-level friction mapping is a pragmatic simplification; users building continuous friction estimators should keep in mind that the labels are classes with reference values, not per-frame measurements.",
+      "keywords": [
+        "Tire-Road Friction",
+        "Thermal Infrared",
+        "Winter Road Conditions",
+        "Dataset",
+        "Autonomous Driving",
+        "Multimodal Fusion"
+      ]
+    },
+    "zh": {
+      "title": "用于严寒冬季轮胎-路面摩擦系数估计的 RGB-红外双光谱数据集",
+      "tldr": "研究发布了一个来自哈尔滨的数据集，包含 196,084 对对齐的可见光与热红外路面图像，标注了八类冬季路面并对应实测摩擦系数，可支持自动驾驶中基于视觉的轮胎-路面摩擦估计。",
+      "background": "轮胎-路面摩擦系数（TRFC）对自动驾驶车辆的安全与控制十分重要，而冬季天气会使其大幅降低。目前用于冬季路面视觉分析的多模态数据十分稀缺。",
+      "objective": "提供一个将冬季路面视觉状态与摩擦特性关联起来的公开双光谱（RGB 与热红外）数据集，并为研究者提供基准模型。",
+      "methodology": "在中国哈尔滨，利用车载传感平台同步采集 RGB 与热红外图像。每对时空对齐的图像被标注为八类路面之一，每一类别对应一个实测的 TRFC 参考值。研究训练了仅 RGB、仅红外和融合输入三种基准模型，并采用按采集批次划分（session-disjoint）的评估方案。",
+      "findings": [
+        "数据集包含 196,084 对对齐的 RGB-红外图像，覆盖多种冬季路面状况。",
+        "八类路面各自对应一个实测摩擦参考值，形成从视觉状态到摩擦系数的类别级映射。",
+        "基准测试比较了仅 RGB、仅红外和融合配置在分类准确率、类别均衡性能和计算成本上的差异（摘要未报告具体数值）。"
+      ],
+      "contributions": [
+        "以大规模多模态冬季路面数据集填补了数据空白。",
+        "将路面类别与实测摩擦值关联，使数据可用于车辆动力学与控制研究。",
+        "采用按采集批次划分的评估方案，比随机划分更贴近实际。"
+      ],
+      "limitations": [
+        "摩擦系数按类别赋值，而非逐张图像实测，因此无法反映同一类别内的摩擦差异。",
+        "推测：数据来自单一城市（哈尔滨）和单一传感平台，向其他气候、路面材料和相机的迁移尚未验证。",
+        "摘要未给出基准准确率，因此无法据此判断红外相比 RGB 的增益。"
+      ],
+      "commentary": "冬季摩擦是自动驾驶的现实短板，这样规模且包含热红外图像的数据集是有价值的资源。类别级摩擦映射是一种务实的简化；构建连续摩擦估计模型的研究者应注意，标签是带参考值的类别，而非逐帧实测值。",
+      "keywords": [
+        "轮胎-路面摩擦",
+        "热红外",
+        "冬季路况",
+        "数据集",
+        "自动驾驶",
+        "多模态融合"
+      ]
+    },
+    "zh-hant": {
+      "title": "用於嚴寒冬季輪胎-路面摩擦係數估計的 RGB-紅外線雙光譜資料集",
+      "tldr": "研究發布一個來自哈爾濱的資料集，包含 196,084 對對齊的可見光與熱紅外線路面影像，標註八類冬季路面並對應實測摩擦係數，可支援自動駕駛中基於視覺的輪胎-路面摩擦估計。",
+      "background": "輪胎-路面摩擦係數（TRFC）對自動駕駛車輛的安全與控制十分重要，而冬季天候會使其大幅降低。目前用於冬季路面視覺分析的多模態資料相當稀少。",
+      "objective": "提供一個將冬季路面視覺狀態與摩擦特性連結起來的公開雙光譜（RGB 與熱紅外線）資料集，並為研究者提供基準模型。",
+      "methodology": "在中國哈爾濱，以車載感測平台同步擷取 RGB 與熱紅外線影像。每對時空對齊的影像被標註為八類路面之一，每一類別對應一個實測的 TRFC 參考值。研究訓練了僅 RGB、僅紅外線與融合輸入三種基準模型，並採用依擷取批次劃分（session-disjoint）的評估方式。",
+      "findings": [
+        "資料集包含 196,084 對對齊的 RGB-紅外線影像，涵蓋多種冬季路面狀況。",
+        "八類路面各自對應一個實測摩擦參考值，形成從視覺狀態到摩擦係數的類別層級對應。",
+        "基準測試比較了僅 RGB、僅紅外線與融合配置在分類準確率、類別平衡表現與運算成本上的差異（摘要未報告具體數值）。"
+      ],
+      "contributions": [
+        "以大規模多模態冬季路面資料集填補資料空缺。",
+        "將路面類別與實測摩擦值連結，使資料可用於車輛動力學與控制研究。",
+        "採用依擷取批次劃分的評估方式，比隨機劃分更貼近實際。"
+      ],
+      "limitations": [
+        "摩擦係數依類別指定，而非逐張影像實測，因此無法反映同一類別內的摩擦差異。",
+        "推測：資料來自單一城市（哈爾濱）與單一感測平台，推廣至其他氣候、路面材料與相機的效果尚未驗證。",
+        "摘要未提供基準準確率，因此無法據此判斷紅外線相較 RGB 的增益。"
+      ],
+      "commentary": "冬季摩擦是自動駕駛的現實弱點，這種規模且包含熱紅外線影像的資料集是有價值的資源。類別層級的摩擦對應是務實的簡化；建構連續摩擦估計模型的研究者應留意，標籤是帶參考值的類別，而非逐幀實測值。",
+      "keywords": [
+        "輪胎-路面摩擦",
+        "熱紅外線",
+        "冬季路況",
+        "資料集",
+        "自動駕駛",
+        "多模態融合"
+      ]
+    },
+    "ja": {
+      "title": "厳冬期のタイヤ・路面摩擦係数推定のための RGB-IR 二波長データセット",
+      "tldr": "ハルビンで取得した可視光と熱赤外の路面画像 196,084 ペアからなるデータセットを公開した。冬季の 8 種類の路面状態ラベルと実測摩擦値を対応づけ、自動運転における画像ベースのタイヤ・路面摩擦推定を支援する。",
+      "background": "タイヤ・路面摩擦係数（TRFC）は自動運転車の安全性と制御にとって重要であり、冬季の気象条件はこれを大きく低下させる。冬季路面を画像で分析するためのマルチモーダルデータは不足している。",
+      "objective": "冬季路面の視覚的状態と摩擦特性を結びつける公開の二波長（RGB と熱赤外）データセットと、研究者向けのベンチマークモデルを提供すること。",
+      "methodology": "中国・ハルビンで車載センサプラットフォームにより RGB 画像と熱赤外画像を同期取得した。時間的・空間的に位置合わせした各画像ペアに 8 種類の路面カテゴリーのいずれかを付与し、各カテゴリーに実測の TRFC 参照値を対応づけた。RGB のみ、IR のみ、融合入力の 3 種のベンチマークモデルを学習し、取得セッション単位で分割した評価プロトコルで検証した。",
+      "findings": [
+        "データセットは、多様な冬季路面状態を含む 196,084 の位置合わせ済み RGB-IR 画像ペアから構成される。",
+        "8 種類の路面カテゴリーにはそれぞれ実測の摩擦参照値が対応し、視覚的状態から摩擦へのカテゴリー単位の対応関係を与える。",
+        "ベンチマークでは RGB のみ、IR のみ、融合の各構成について分類精度、クラス均衡性能、計算コストを比較した（具体的な数値は抄録に示されていない）。"
+      ],
+      "contributions": [
+        "大規模なマルチモーダル冬季路面データセットにより、データの空白を埋めた。",
+        "路面カテゴリーを実測摩擦値と結びつけ、車両運動・制御研究に利用可能にした。",
+        "セッション単位で分割する評価プロトコルを採用し、ランダム分割よりも現実的な検証を可能にした。"
+      ],
+      "limitations": [
+        "摩擦値はカテゴリーごとに付与されており画像ごとの実測ではないため、同一カテゴリー内の摩擦のばらつきは捉えられない。",
+        "推定：データは単一都市（ハルビン）・単一のセンサプラットフォームによるもので、他の気候、路面材料、カメラへの適用性は未検証である。",
+        "ベンチマーク精度が抄録に示されておらず、RGB に対する IR の上乗せ効果は判断できない。"
+      ],
+      "commentary": "冬季の摩擦は自動運転の現実的な弱点であり、熱赤外画像を含むこの規模のデータセットは有用な資源である。カテゴリー単位の摩擦対応は実用的な簡略化であり、連続的な摩擦推定モデルを構築する研究者は、ラベルが参照値つきのクラスであってフレームごとの実測値ではない点に留意すべきである。",
+      "keywords": [
+        "タイヤ・路面摩擦",
+        "熱赤外",
+        "冬季路面",
+        "データセット",
+        "自動運転",
+        "マルチモーダル融合"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T00:10:17+00:00"
+}

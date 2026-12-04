@@ -1,0 +1,162 @@
+{
+  "id": "long-term-cruise-traffic-seasonality-and-estimated-af17f7a4",
+  "title": "Long-Term Cruise Traffic, Seasonality and Estimated Hotelling CO2 Emissions: A Case Study of Gruž Port, Dubrovnik",
+  "authors": [
+    "Jelena Žanić Mikuličić",
+    "Tatjana Stanivuk",
+    "Anamarija Batinović Vrbat",
+    "Matko Maleš"
+  ],
+  "venue": "Systems",
+  "published": "2026-12-03",
+  "doi": "10.3390/systems14121558",
+  "url": "https://doi.org/10.3390/systems14121558",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "transportation"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.42,
+  "journal_h_index": 94,
+  "abstract_source": "This study examines cruise traffic, seasonality and estimated hotelling CO2 emissions in Gruž Port, Dubrovnik, from 2010 to 2025. The dataset comprises 6580 port calls by 275 vessels, 9,836,847 passengers and 121,690.95 ship-hours. Emissions were estimated using vessel-specific technical data, propulsion-dependent load assumptions and port-stay durations. Seasonal concentration was analysed using the Herfindahl–Hirschman Index, with sensitivity tests for exceptionally long stays and model parameters. Estimated emissions totalled 257,037.30 t CO2. Diesel electric vessels accounted for 75.2% of this total but only 30.2% of ship-hours. From 2019 to 2025, ship-hours decreased by 16.0%, while estimated emissions rose by 7.85%, largely reflecting changes in fleet composition. Annual seasonal concentration did not differ significantly between 2017–2019 and 2023–2025. The apparent decrease in ship-hour seasonality was strongly influenced by unusually long stays. Those exceeding 72 h represented 16.7% of total ship-hours but 6.8% of estimated emissions. Emission estimates were most sensitive to assumed engine load factors. Under a hypothetical shore power scenario replacing 25% of eligible onboard electricity demand, net CO2 emissions would be 19.48% lower than the reference estimate. These findings highlight the importance of considering traffic, port-stay duration and fleet composition together.",
+  "analysis": {
+    "en": {
+      "title": "Long-Term Cruise Traffic, Seasonality and Estimated Hotelling CO2 Emissions: A Case Study of Gruž Port, Dubrovnik",
+      "tldr": "Analysing 6,580 cruise calls at Dubrovnik's Gruž Port from 2010 to 2025, the study estimates 257,037 t of hotelling CO2 and finds that diesel-electric ships produced 75.2% of it while accounting for only 30.2% of ship-hours.",
+      "background": "Cruise ships emit CO2 while 'hotelling' at berth, running onboard systems in port. In heavily visited destinations such as Dubrovnik, cruise traffic is also highly seasonal, which concentrates these impacts in time.",
+      "objective": "To examine long-term cruise traffic, its seasonality and the estimated hotelling CO2 emissions at Gruž Port, Dubrovnik, between 2010 and 2025.",
+      "methodology": "The dataset covers 6,580 port calls by 275 vessels, 9,836,847 passengers and 121,690.95 ship-hours. Emissions were estimated from vessel-specific technical data, propulsion-dependent load assumptions and port-stay durations. Seasonal concentration was measured with the Herfindahl–Hirschman Index, with sensitivity tests for exceptionally long stays and model parameters, plus a hypothetical shore-power scenario.",
+      "findings": [
+        "Estimated hotelling emissions totalled 257,037.30 t CO2 over 2010–2025.",
+        "Diesel-electric vessels produced 75.2% of emissions but only 30.2% of ship-hours.",
+        "From 2019 to 2025, ship-hours fell by 16.0% while estimated emissions rose by 7.85%, largely due to changes in fleet composition.",
+        "Seasonal concentration did not differ significantly between 2017–2019 and 2023–2025; the apparent drop in ship-hour seasonality was driven mainly by unusually long stays.",
+        "Supplying 25% of eligible onboard electricity demand from shore power would cut net CO2 by 19.48% relative to the reference estimate."
+      ],
+      "contributions": [
+        "Provides a 16-year, vessel-level emissions record for a major Mediterranean cruise port.",
+        "Shows that fewer ship-hours do not imply lower emissions when the fleet mix shifts toward higher-emitting vessels.",
+        "Quantifies a shore-power scenario that ports and policymakers can use as a reference."
+      ],
+      "limitations": [
+        "Emissions are estimated, not measured, and the results were most sensitive to assumed engine load factors (as the authors report).",
+        "The shore-power result is a hypothetical scenario and does not account for the emissions of the grid electricity supplied.",
+        "Likely: findings for a single port may not transfer to ports with different fleets, berth layouts or seasonal patterns."
+      ],
+      "commentary": "The headline lesson is that fleet composition can outweigh traffic volume: Dubrovnik saw fewer ship-hours but more estimated emissions. That is a useful corrective to policies that cap cruise calls without considering which ships call. The heavy dependence on engine load assumptions means the absolute tonnage should be treated as indicative, while the relative comparisons are more robust.",
+      "keywords": [
+        "Cruise Shipping",
+        "Port Emissions",
+        "Hotelling",
+        "CO2",
+        "Seasonality",
+        "Shore Power"
+      ]
+    },
+    "zh": {
+      "title": "邮轮交通的长期变化、季节性与停泊期 CO2 排放估算：以杜布罗夫尼克格鲁日港为例",
+      "tldr": "研究分析了 2010—2025 年杜布罗夫尼克格鲁日港的 6,580 次邮轮靠港，估算停泊期 CO2 排放为 257,037 吨，发现柴电动力船只占船舶停泊时长的 30.2%，却贡献了 75.2% 的排放。",
+      "background": "邮轮在泊位停靠期间运行船上系统，即“停泊”（hotelling）时会排放 CO2。在杜布罗夫尼克这样游客密集的目的地，邮轮交通还具有很强的季节性，使这些影响在时间上高度集中。",
+      "objective": "考察 2010—2025 年杜布罗夫尼克格鲁日港的邮轮交通长期变化、季节性以及停泊期 CO2 排放估算。",
+      "methodology": "数据集涵盖 275 艘船舶的 6,580 次靠港、9,836,847 名乘客和 121,690.95 船舶小时。排放根据船舶具体技术参数、与动力类型相关的负荷假设和停港时长进行估算。季节集中度采用赫芬达尔-赫希曼指数（HHI）衡量，并针对超长停靠和模型参数开展敏感性检验，另设岸电情景分析。",
+      "findings": [
+        "2010—2025 年停泊期排放估算总量为 257,037.30 吨 CO2。",
+        "柴电动力船舶贡献了 75.2% 的排放，但仅占 30.2% 的船舶小时。",
+        "2019—2025 年，船舶小时下降 16.0%，而估算排放上升 7.85%，主要源于船队构成的变化。",
+        "2017—2019 年与 2023—2025 年的季节集中度无显著差异；船舶小时季节性的表观下降主要由异常长时间停靠造成。",
+        "若以岸电满足 25% 的可替代船上用电需求，净 CO2 排放将比基准估算降低 19.48%。"
+      ],
+      "contributions": [
+        "提供了一个地中海主要邮轮港口长达 16 年、精确到船舶层面的排放记录。",
+        "表明当船队构成向高排放船舶倾斜时，船舶小时减少并不意味着排放下降。",
+        "量化了岸电情景，可供港口与政策制定者参考。"
+      ],
+      "limitations": [
+        "排放为估算值而非实测值，且结果对假定的发动机负荷系数最为敏感（作者亦有说明）。",
+        "岸电结果属于假设情景，未计入所供电网电力本身的排放。",
+        "推测：单一港口的结论未必适用于船队、泊位布局或季节模式不同的其他港口。"
+      ],
+      "commentary": "核心启示是船队构成的影响可能超过交通量：杜布罗夫尼克的船舶小时减少了，估算排放却增加了。这对仅限制邮轮靠港次数、却不考虑靠港船舶类型的政策是有益的纠正。由于结果高度依赖发动机负荷假设，绝对排放量宜视为参考，而相对比较更为可靠。",
+      "keywords": [
+        "邮轮运输",
+        "港口排放",
+        "停泊排放",
+        "二氧化碳",
+        "季节性",
+        "岸电"
+      ]
+    },
+    "zh-hant": {
+      "title": "郵輪交通的長期變化、季節性與停泊期 CO2 排放估算：以杜布羅夫尼克格魯日港為例",
+      "tldr": "研究分析 2010—2025 年杜布羅夫尼克格魯日港的 6,580 次郵輪靠港，估算停泊期 CO2 排放為 257,037 公噸，發現柴電動力船舶僅占船舶停泊時數的 30.2%，卻貢獻了 75.2% 的排放。",
+      "background": "郵輪在泊位停靠期間運轉船上系統，即「停泊」（hotelling）時會排放 CO2。在杜布羅夫尼克這類遊客密集的目的地，郵輪交通也具有高度季節性，使這些影響在時間上高度集中。",
+      "objective": "檢視 2010—2025 年杜布羅夫尼克格魯日港的郵輪交通長期變化、季節性以及停泊期 CO2 排放估算。",
+      "methodology": "資料集涵蓋 275 艘船舶的 6,580 次靠港、9,836,847 名旅客與 121,690.95 船舶小時。排放依據船舶個別技術資料、與動力型式相關的負載假設及停港時間進行估算。季節集中度以賀芬達-赫希曼指數（HHI）衡量，並針對超長停靠與模型參數進行敏感性檢驗，另設岸電情境分析。",
+      "findings": [
+        "2010—2025 年停泊期排放估算總量為 257,037.30 公噸 CO2。",
+        "柴電動力船舶貢獻了 75.2% 的排放，但僅占 30.2% 的船舶小時。",
+        "2019—2025 年，船舶小時下降 16.0%，而估算排放上升 7.85%，主要源於船隊組成的變化。",
+        "2017—2019 年與 2023—2025 年的季節集中度無顯著差異；船舶小時季節性的表面下降主要由異常長時間停靠所致。",
+        "若以岸電供應 25% 的可替代船上用電需求，淨 CO2 排放將比基準估算降低 19.48%。"
+      ],
+      "contributions": [
+        "提供地中海主要郵輪港口長達 16 年、細至船舶層級的排放紀錄。",
+        "顯示當船隊組成轉向高排放船舶時，船舶小時減少並不代表排放下降。",
+        "量化岸電情境，可供港口與政策制定者參考。"
+      ],
+      "limitations": [
+        "排放為估算值而非實測值，且結果對假定的引擎負載係數最為敏感（作者亦有說明）。",
+        "岸電結果屬於假設情境，未計入所供應電網電力本身的排放。",
+        "推測：單一港口的結論未必適用於船隊、泊位配置或季節型態不同的其他港口。"
+      ],
+      "commentary": "核心啟示是船隊組成的影響可能超過交通量：杜布羅夫尼克的船舶小時減少了，估算排放卻增加了。這對僅限制郵輪靠港次數、卻不考量靠港船型的政策是有益的修正。由於結果高度依賴引擎負載假設，絕對排放量宜視為參考，而相對比較較為可靠。",
+      "keywords": [
+        "郵輪運輸",
+        "港口排放",
+        "停泊排放",
+        "二氧化碳",
+        "季節性",
+        "岸電"
+      ]
+    },
+    "ja": {
+      "title": "クルーズ船交通の長期動向、季節性、停泊時 CO2 排出量の推計：ドゥブロヴニク・グルーズ港の事例",
+      "tldr": "ドゥブロヴニクのグルーズ港における 2010〜2025 年の 6,580 回のクルーズ船寄港を分析し、停泊時 CO2 排出量を 257,037 t と推計した。ディーゼル電気推進船は停泊時間の 30.2% にすぎないが、排出量の 75.2% を占めていた。",
+      "background": "クルーズ船は岸壁に停泊して船内設備を稼働させる「ホテリング」の間にも CO2 を排出する。ドゥブロヴニクのように観光客が集中する目的地では、クルーズ船の寄港は季節性も強く、その影響が時期的に集中する。",
+      "objective": "ドゥブロヴニク・グルーズ港における 2010〜2025 年のクルーズ船交通の長期動向、季節性、停泊時 CO2 排出量の推計値を検討すること。",
+      "methodology": "データセットは 275 隻による 6,580 回の寄港、乗客 9,836,847 人、121,690.95 隻時間を対象とする。排出量は、船舶ごとの技術データ、推進方式に応じた負荷の仮定、停泊時間から推計した。季節的集中度はハーフィンダール・ハーシュマン指数で分析し、異常に長い停泊やモデルパラメータについて感度分析を行い、陸上電力供給のシナリオも検討した。",
+      "findings": [
+        "2010〜2025 年の停泊時排出量の推計値は合計 257,037.30 t-CO2 であった。",
+        "ディーゼル電気推進船は排出量の 75.2% を占めたが、隻時間に占める割合は 30.2% にとどまった。",
+        "2019〜2025 年に隻時間は 16.0% 減少した一方、推計排出量は 7.85% 増加しており、主に船隊構成の変化を反映している。",
+        "年間の季節的集中度は 2017〜2019 年と 2023〜2025 年で有意差がなく、隻時間の季節性が低下したように見えるのは主に異常に長い停泊の影響であった。",
+        "対象となる船内電力需要の 25% を陸上電力で賄う仮想シナリオでは、正味 CO2 排出量は基準推計より 19.48% 低くなる。"
+      ],
+      "contributions": [
+        "地中海の主要クルーズ港について、16 年間にわたる船舶単位の排出記録を提供した。",
+        "船隊構成が高排出船にシフトすると、隻時間が減っても排出量は減らないことを示した。",
+        "港湾や政策担当者が参照できる陸上電力シナリオの効果を定量化した。"
+      ],
+      "limitations": [
+        "排出量は実測ではなく推計であり、結果は仮定したエンジン負荷率に最も敏感であった（著者も報告）。",
+        "陸上電力の結果は仮想シナリオであり、供給される系統電力自体の排出は考慮されていない。",
+        "推定：単一港の知見は、船隊、岸壁配置、季節パターンが異なる他の港にはそのまま当てはまらない可能性がある。"
+      ],
+      "commentary": "最大の教訓は、船隊構成の影響が交通量を上回りうることである。ドゥブロヴニクでは隻時間が減ったにもかかわらず推計排出量は増えた。これは、どの船が寄港するかを考慮せずに寄港回数だけを制限する政策への有益な修正となる。結果がエンジン負荷の仮定に大きく依存するため、排出量の絶対値は目安として扱い、相対比較の方がより頑健であると考えるべきである。",
+      "keywords": [
+        "クルーズ船",
+        "港湾排出",
+        "停泊時排出",
+        "CO2",
+        "季節性",
+        "陸上電力"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T00:10:17+00:00"
+}

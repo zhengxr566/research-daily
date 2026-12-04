@@ -1,0 +1,158 @@
+{
+  "id": "sensitivity-aware-identification-of-urban-origin-destination-1256a11d",
+  "title": "Sensitivity-Aware Identification of Urban Origin–Destination Hotspots from Multimodal Smartphone GPS Data: Evidence from Quito",
+  "authors": [
+    "Juan José Molina-Campoverde",
+    "Jhonny Pumacuro-Paneluisa"
+  ],
+  "venue": "Smart Cities",
+  "published": "2026-12-02",
+  "doi": "10.3390/smartcities9120210",
+  "url": "https://doi.org/10.3390/smartcities9120210",
+  "pdf_url": "https://doi.org/10.3390/smartcities9120210",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7242209508"
+  },
+  "topics": [
+    "transportation"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 14.31,
+  "journal_h_index": 86,
+  "abstract_source": "Smartphone GPS data enable high-resolution analysis of urban mobility, but hotspot identification is sensitive to clustering parameters and sample composition. This study presents a geospatial workflow for characterizing origin–destination patterns in the Metropolitan District of Quito. From a frozen sample of 529 GPS trip files, 488 trips satisfied duplication, temporal-continuity, coordinate-validity, and spatial-assignment criteria. Endpoints were assigned to 37 Traffic Analysis Zones to construct a 37 × 37 OD matrix, while DBSCAN was applied independently to projected origins and destinations. The matrix contained 405 interzonal and 83 intrazonal trips. Sensitivity analysis evaluated 184 combinations of neighborhood radius and MinPts. The selected configuration (ε = 250 m; MinPts = 5) identified 18 origin and 17 destination hotspots, with 54.30% and 56.56% of endpoints classified as noise. Stability was assessed using neighboring radii, 200 repeated 80% trip subsamples, leave-one-mode-out analysis, and leave-one-month-out analysis. The largest hotspots were consistently recovered, whereas several small clusters were unstable. Removing conventional bus trips produced the greatest reduction in spatial similarity. The results represent recurrent concentrations within a university-based convenience sample rather than population-level travel demand and provide a reproducible basis for selecting candidate locations for subsequent mobility-data collection.",
+  "analysis": {
+    "en": {
+      "title": "Sensitivity-Aware Identification of Urban Origin–Destination Hotspots from Multimodal Smartphone GPS Data: Evidence from Quito",
+      "tldr": "Using 488 smartphone GPS trips in Quito, the study builds a 37-zone OD matrix and DBSCAN hotspots, then tests 184 parameter settings and several resampling checks, finding that the largest hotspots are stable while many small clusters are not.",
+      "background": "Smartphone GPS data allow detailed analysis of urban mobility, but the hotspots found by clustering methods can change substantially with parameter choices and with who is in the sample.",
+      "objective": "To develop a reproducible geospatial workflow for identifying origin–destination patterns and hotspots in the Metropolitan District of Quito, and to assess how robust those hotspots are.",
+      "methodology": "From 529 GPS trip files, 488 trips passed checks for duplication, temporal continuity, coordinate validity and spatial assignment. Trip endpoints were assigned to 37 Traffic Analysis Zones to form a 37 × 37 OD matrix, and DBSCAN was applied separately to origins and destinations. A sensitivity analysis covered 184 combinations of neighbourhood radius and MinPts. Stability was tested with neighbouring radii, 200 repeated 80% subsamples, leave-one-mode-out and leave-one-month-out analyses.",
+      "findings": [
+        "The OD matrix contained 405 interzonal and 83 intrazonal trips.",
+        "The chosen setting (ε = 250 m, MinPts = 5) identified 18 origin and 17 destination hotspots, with 54.30% and 56.56% of endpoints classed as noise.",
+        "The largest hotspots were recovered consistently across checks, while several small clusters were unstable.",
+        "Removing conventional bus trips caused the largest drop in spatial similarity."
+      ],
+      "contributions": [
+        "Provides a transparent, sensitivity-tested workflow for OD hotspot detection from smartphone GPS data.",
+        "Demonstrates practical stability checks (subsampling, leave-one-mode-out, leave-one-month-out) that other studies can reuse.",
+        "Highlights the role of bus trips in shaping the observed spatial pattern in Quito."
+      ],
+      "limitations": [
+        "The data are a university-based convenience sample, so results describe recurrent concentrations in that sample, not population-level travel demand (as the authors state).",
+        "The sample is small (488 trips), and more than half of the endpoints were classed as noise.",
+        "Likely: hotspot locations may reflect campus-related travel more than citywide patterns."
+      ],
+      "commentary": "The paper's value lies less in Quito's specific hotspots than in its honest treatment of uncertainty: reporting which clusters survive resampling is good practice that many GPS clustering studies skip. The authors are careful to frame the results as a basis for choosing future data-collection sites, which is the right reading of a small convenience sample.",
+      "keywords": [
+        "Origin-Destination",
+        "Smartphone GPS",
+        "DBSCAN",
+        "Hotspot Detection",
+        "Sensitivity Analysis",
+        "Quito"
+      ]
+    },
+    "zh": {
+      "title": "基于多方式智能手机 GPS 数据、考虑敏感性的城市起讫点热点识别：来自基多的证据",
+      "tldr": "研究利用基多的 488 条智能手机 GPS 出行，构建 37 个交通小区的 OD 矩阵并用 DBSCAN 识别热点，再通过 184 种参数组合和多种重抽样检验发现：最大的热点稳定，而许多小簇并不稳定。",
+      "background": "智能手机 GPS 数据可用于精细分析城市出行，但聚类方法识别出的热点会随参数选择和样本构成发生明显变化。",
+      "objective": "建立一套可复现的地理空间分析流程，用于识别厄瓜多尔基多大都市区的起讫点（OD）模式和热点，并评估这些热点的稳健性。",
+      "methodology": "从 529 个 GPS 出行文件中，488 条出行通过了重复、时间连续性、坐标有效性和空间分配等检验。出行端点被分配到 37 个交通分析小区，构成 37×37 的 OD 矩阵，并分别对起点和终点进行 DBSCAN 聚类。敏感性分析涵盖 184 种邻域半径与 MinPts 组合；稳定性检验包括相邻半径、200 次 80% 重复子抽样、逐一剔除交通方式以及逐一剔除月份的分析。",
+      "findings": [
+        "OD 矩阵包含 405 条小区间出行和 83 条小区内出行。",
+        "选定参数（ε = 250 米，MinPts = 5）识别出 18 个起点热点和 17 个终点热点，分别有 54.30% 和 56.56% 的端点被归为噪声。",
+        "最大的热点在各项检验中均能稳定识别，而若干小簇不稳定。",
+        "剔除常规公交出行导致空间相似度下降最大。"
+      ],
+      "contributions": [
+        "提供一套透明、经过敏感性检验的智能手机 GPS 数据 OD 热点识别流程。",
+        "展示了可供其他研究复用的实用稳定性检验方法（子抽样、逐一剔除方式、逐一剔除月份）。",
+        "揭示了公交出行在塑造基多观测空间格局中的作用。"
+      ],
+      "limitations": [
+        "数据来自以大学为基础的便利样本，结果反映的是该样本中的重复集中现象，而非全体居民的出行需求（作者亦如此说明）。",
+        "样本量小（488 条出行），且一半以上端点被归为噪声。",
+        "推测：热点位置可能更多反映与校园相关的出行，而非全市格局。"
+      ],
+      "commentary": "本文的价值不在于基多具体的热点位置，而在于对不确定性的坦诚处理：报告哪些簇在重抽样后依然存在，是许多 GPS 聚类研究所忽略的良好做法。作者谨慎地将结果定位为未来数据采集选址的依据，这也是解读小规模便利样本的正确方式。",
+      "keywords": [
+        "起讫点",
+        "智能手机 GPS",
+        "DBSCAN",
+        "热点识别",
+        "敏感性分析",
+        "基多"
+      ]
+    },
+    "zh-hant": {
+      "title": "基於多運具智慧型手機 GPS 資料、考量敏感性的城市起迄點熱點辨識：來自基多的證據",
+      "tldr": "研究利用基多的 488 筆智慧型手機 GPS 旅次，建立 37 個交通分區的 OD 矩陣並以 DBSCAN 辨識熱點，再透過 184 種參數組合與多種重抽樣檢驗發現：最大的熱點穩定，而許多小群集並不穩定。",
+      "background": "智慧型手機 GPS 資料可用於細緻分析城市移動，但分群方法辨識出的熱點會隨參數選擇與樣本組成而明顯改變。",
+      "objective": "建立一套可重現的地理空間分析流程，用以辨識厄瓜多基多大都會區的起迄點（OD）型態與熱點，並評估這些熱點的穩健性。",
+      "methodology": "在 529 個 GPS 旅次檔案中，有 488 筆旅次通過重複、時間連續性、座標有效性與空間分派等檢核。旅次端點被分派至 37 個交通分析分區，形成 37×37 的 OD 矩陣，並分別對起點與終點進行 DBSCAN 分群。敏感性分析涵蓋 184 種鄰域半徑與 MinPts 組合；穩定性檢驗包括相鄰半徑、200 次 80% 重複子抽樣、逐一剔除運具以及逐一剔除月份的分析。",
+      "findings": [
+        "OD 矩陣包含 405 筆分區間旅次與 83 筆分區內旅次。",
+        "選定參數（ε = 250 公尺，MinPts = 5）辨識出 18 個起點熱點與 17 個終點熱點，分別有 54.30% 與 56.56% 的端點被歸為雜訊。",
+        "最大的熱點在各項檢驗中皆能穩定辨識，而若干小群集並不穩定。",
+        "剔除一般公車旅次造成空間相似度下降最多。"
+      ],
+      "contributions": [
+        "提供一套透明且經過敏感性檢驗的智慧型手機 GPS 資料 OD 熱點辨識流程。",
+        "展示可供其他研究沿用的實用穩定性檢驗方法（子抽樣、逐一剔除運具、逐一剔除月份）。",
+        "指出公車旅次在形塑基多觀測空間型態上的作用。"
+      ],
+      "limitations": [
+        "資料來自以大學為基礎的便利樣本，結果反映的是該樣本中的重複集中現象，而非全體居民的旅運需求（作者亦如此說明）。",
+        "樣本量小（488 筆旅次），且超過一半的端點被歸為雜訊。",
+        "推測：熱點位置可能較多反映與校園相關的旅次，而非全市型態。"
+      ],
+      "commentary": "本文的價值不在於基多具體的熱點位置，而在於對不確定性的坦誠處理：報告哪些群集在重抽樣後依然存在，是許多 GPS 分群研究忽略的良好做法。作者審慎地將結果定位為未來資料蒐集選址的依據，這也是解讀小規模便利樣本的正確方式。",
+      "keywords": [
+        "起迄點",
+        "智慧型手機 GPS",
+        "DBSCAN",
+        "熱點辨識",
+        "敏感性分析",
+        "基多"
+      ]
+    },
+    "ja": {
+      "title": "多手段スマートフォン GPS データを用いた感度を考慮した都市 OD ホットスポットの特定：キトにおける実証",
+      "tldr": "キトのスマートフォン GPS による 488 トリップから 37 ゾーンの OD 行列と DBSCAN によるホットスポットを作成し、184 通りのパラメータ設定と複数のリサンプリング検証を行った結果、最大規模のホットスポットは安定している一方、多くの小規模クラスターは不安定であることが示された。",
+      "background": "スマートフォン GPS データは都市交通の詳細な分析を可能にするが、クラスタリング手法で得られるホットスポットは、パラメータの選択やサンプル構成によって大きく変わりうる。",
+      "objective": "エクアドル・キト首都圏における OD パターンとホットスポットを特定する再現可能な地理空間分析ワークフローを構築し、ホットスポットの頑健性を評価すること。",
+      "methodology": "529 件の GPS トリップファイルのうち、重複、時間的連続性、座標の妥当性、空間割当の各基準を満たした 488 トリップを用いた。トリップ端点を 37 の交通分析ゾーンに割り当てて 37×37 の OD 行列を作成し、起点と終点それぞれに DBSCAN を適用した。感度分析では近傍半径と MinPts の 184 通りの組合せを評価した。安定性は、近接する半径、80% サブサンプルの 200 回反復、交通手段を一つずつ除く分析、月を一つずつ除く分析により検証した。",
+      "findings": [
+        "OD 行列にはゾーン間トリップ 405 件、ゾーン内トリップ 83 件が含まれた。",
+        "選択した設定（ε = 250 m、MinPts = 5）では起点ホットスポット 18 か所、終点ホットスポット 17 か所が特定され、端点のそれぞれ 54.30%、56.56% がノイズに分類された。",
+        "最大規模のホットスポットは各検証で一貫して再現された一方、いくつかの小規模クラスターは不安定であった。",
+        "従来型バスのトリップを除外したときに空間的類似度が最も大きく低下した。"
+      ],
+      "contributions": [
+        "スマートフォン GPS データから OD ホットスポットを検出する、透明性が高く感度検証済みのワークフローを提示した。",
+        "他の研究でも再利用できる実用的な安定性検証（サブサンプリング、手段除外、月除外）を示した。",
+        "キトで観測された空間パターンの形成におけるバストリップの役割を明らかにした。"
+      ],
+      "limitations": [
+        "データは大学を基盤とする便宜的サンプルであり、結果は母集団全体の交通需要ではなく、そのサンプル内で繰り返し見られる集中を表すにとどまる（著者も明記）。",
+        "サンプルが小さく（488 トリップ）、端点の半数以上がノイズに分類された。",
+        "推定：ホットスポットの位置は都市全体のパターンよりも、キャンパス関連の移動を強く反映している可能性がある。"
+      ],
+      "commentary": "本論文の価値は、キトの個々のホットスポットの位置よりも、不確実性を誠実に扱っている点にある。どのクラスターがリサンプリング後も残るかを報告することは、多くの GPS クラスタリング研究が省略している良い実践である。著者は結果を今後のデータ収集地点を選ぶための基礎として慎重に位置づけており、小規模な便宜的サンプルの解釈として適切である。",
+      "keywords": [
+        "OD",
+        "スマートフォン GPS",
+        "DBSCAN",
+        "ホットスポット検出",
+        "感度分析",
+        "キト"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T00:10:17+00:00"
+}

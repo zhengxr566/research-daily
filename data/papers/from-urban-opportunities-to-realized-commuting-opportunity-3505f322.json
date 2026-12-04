@@ -1,0 +1,159 @@
+{
+  "id": "from-urban-opportunities-to-realized-commuting-opportunity-3505f322",
+  "title": "From urban opportunities to realized commuting: Opportunity-normalized residence-workplace matching across cities and employment-centered fields",
+  "authors": [
+    "Mingzhi Xiao",
+    "Yuki Takayama"
+  ],
+  "venue": "Journal of Transport Geography",
+  "published": "2026-12-01",
+  "doi": "10.1016/j.jtrangeo.2026.104919",
+  "url": "https://doi.org/10.1016/j.jtrangeo.2026.104919",
+  "pdf_url": "https://doi.org/10.1016/j.jtrangeo.2026.104919",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7164061629",
+    "s2": "296829645"
+  },
+  "topics": [
+    "transportation"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.62,
+  "journal_h_index": 222,
+  "abstract_source": "Cities provide residential and employment opportunities, but their spatial distribution does not determine which commuting connections are realized. Building on geographical opportunity normalization, this study constructs a mass-weighted distance distribution of potential residence-workplace pairings and compares it with observed commuting. Using 2021 Census Output Area origin-destination data, we analyze nine British urban systems to examine opportunity-normalized distance attenuation, cross-city differences, and sensitivity to employment-centered analytical support. All nine cities exhibit negative attenuation over their formal fitted-distance ranges, although the magnitude and shape of the profiles vary across cities. These differences must be interpreted alongside city-specific opportunity geometry and fitted-distance support. In London, all 12 destination-defined employment fields retain negative attenuation, although several central fields have similar estimated slopes. Analyses in Birmingham and Manchester also retain negative attenuation under employment-centered supports, with greater variation among identified centers in Birmingham than in Manchester. Sensitivity checks preserve negative attenuation under the tested alternative boundaries, near-distance supports, opportunity baselines, spatial-composition perturbations, and fitted-distance specifications. The numerical slopes are more sensitive to fitted support in some cities, particularly London and Bristol. The framework provides a comparative description of realized residence-workplace matching relative to spatial opportunities. Its fitted slope is a support-dependent summary, not an individual preference, a causal transport-cost effect, or a ranking of urban performance.",
+  "analysis": {
+    "en": {
+      "title": "From urban opportunities to realized commuting: Opportunity-normalized residence-workplace matching across cities and employment-centered fields",
+      "tldr": "Comparing observed commuting with the distances implied by where homes and jobs are located, across nine British urban systems, the study finds negative distance attenuation in every city, though its strength and shape vary and depend on the fitted distance range.",
+      "background": "Cities offer residential and employment opportunities, but their spatial layout alone does not determine which home–work connections people actually make. Raw commuting distance distributions mix the effect of distance with the geometry of available opportunities.",
+      "objective": "To describe how realised residence–workplace matching relates to the spatial distribution of opportunities, compare this across British cities, and test its sensitivity to employment-centred analysis.",
+      "methodology": "Building on geographical opportunity normalisation, the authors construct a mass-weighted distance distribution of all potential residence–workplace pairings and compare it with observed commuting from 2021 Census Output Area origin–destination data for nine British urban systems. They estimate opportunity-normalised distance attenuation, examine 12 employment fields in London and employment centres in Birmingham and Manchester, and run sensitivity checks on boundaries, near-distance support, opportunity baselines, spatial composition and fitted-distance specifications.",
+      "findings": [
+        "All nine cities show negative attenuation (realised commuting falls off with distance relative to opportunities) over their fitted-distance ranges, but the magnitude and shape differ between cities.",
+        "In London, all 12 destination-defined employment fields retain negative attenuation, though several central fields have similar slopes.",
+        "Birmingham and Manchester also retain negative attenuation under employment-centred supports, with more variation among centres in Birmingham.",
+        "Negative attenuation persists across all sensitivity checks, but the numerical slopes are more sensitive to the fitted range in some cities, especially London and Bristol."
+      ],
+      "contributions": [
+        "Offers a comparative framework that separates realised commuting from the geometry of opportunities.",
+        "Applies it consistently across nine urban systems and to employment-centred sub-fields.",
+        "Is explicit about interpretation: the slope is a support-dependent summary, not an individual preference, a causal transport-cost effect or a ranking of cities."
+      ],
+      "limitations": [
+        "As the authors note, the slopes are descriptive and depend on the fitted-distance support, so they cannot be read as behavioural parameters.",
+        "The analysis uses a single cross-section (2021 Census), a year that was affected by the COVID-19 pandemic.",
+        "Likely: commuting mode and travel time are not modelled, so differences between cities in transport networks are folded into the distance profiles."
+      ],
+      "commentary": "This is a careful, methodologically modest paper that is unusually clear about what its numbers do and do not mean, which is valuable in a field where distance-decay parameters are often over-interpreted. The 2021 Census timing matters: commuting patterns that year were shaped by the pandemic, so the comparison across cities may not reflect typical conditions.",
+      "keywords": [
+        "Commuting",
+        "Distance Decay",
+        "Residence-Workplace Matching",
+        "Census Origin-Destination Data",
+        "Employment Centres",
+        "Great Britain"
+      ]
+    },
+    "zh": {
+      "title": "从城市机会到实际通勤：跨城市与就业中心区域的机会标准化职住匹配",
+      "tldr": "研究在英国九个城市体系中，将实际通勤与住宅和就业岗位空间分布所隐含的距离进行比较，发现所有城市都存在负向的距离衰减，但其强度和形态各异，并取决于拟合的距离范围。",
+      "background": "城市提供居住和就业机会，但其空间布局本身并不能决定人们实际形成哪些职住联系。原始通勤距离分布混合了距离的影响与可用机会的空间几何形态。",
+      "objective": "描述实际职住匹配与机会空间分布之间的关系，在英国各城市间进行比较，并检验其对以就业中心为基础的分析的敏感性。",
+      "methodology": "作者基于地理机会标准化方法，构建所有潜在职住配对的质量加权距离分布，并与英国九个城市体系 2021 年人口普查输出区（Output Area）的起讫点通勤数据进行比较。研究估计了机会标准化的距离衰减，考察了伦敦 12 个以目的地界定的就业区域以及伯明翰和曼彻斯特的就业中心，并针对边界、近距离支撑、机会基准、空间构成和拟合距离设定开展了敏感性检验。",
+      "findings": [
+        "九个城市在各自的拟合距离范围内均呈现负向衰减（相对于机会，实际通勤随距离增加而减少），但衰减幅度和形态因城市而异。",
+        "在伦敦，全部 12 个以目的地界定的就业区域均保持负向衰减，但若干中心区域的斜率相近。",
+        "伯明翰和曼彻斯特在以就业中心为支撑的分析中同样保持负向衰减，其中伯明翰各中心之间的差异更大。",
+        "负向衰减在所有敏感性检验中都得以保持，但在部分城市（尤其是伦敦和布里斯托），斜率数值对拟合范围更为敏感。"
+      ],
+      "contributions": [
+        "提出一个将实际通勤与机会空间几何形态区分开来的比较框架。",
+        "在九个城市体系及以就业中心界定的子区域中一致地应用该框架。",
+        "明确了解释边界：斜率是依赖于拟合支撑的描述性概括，而非个体偏好、交通成本的因果效应或城市排名。"
+      ],
+      "limitations": [
+        "正如作者所指出的，斜率是描述性的且依赖于拟合距离支撑，不能解读为行为参数。",
+        "分析仅使用单一截面数据（2021 年人口普查），而该年份受到新冠疫情影响。",
+        "推测：研究未对通勤方式和出行时间建模，因此各城市交通网络的差异被并入了距离曲线之中。"
+      ],
+      "commentary": "这是一篇严谨而在方法上克制的论文，难得地清楚说明了其数值能说明什么、不能说明什么——在距离衰减参数常被过度解读的领域，这一点尤为可贵。2021 年人口普查的时间点值得注意：当年的通勤模式受疫情影响，跨城市比较未必反映常态。",
+      "keywords": [
+        "通勤",
+        "距离衰减",
+        "职住匹配",
+        "人口普查起讫点数据",
+        "就业中心",
+        "英国"
+      ]
+    },
+    "zh-hant": {
+      "title": "從城市機會到實際通勤：跨城市與就業中心區域的機會標準化職住配對",
+      "tldr": "研究在英國九個城市體系中，將實際通勤與住宅及就業機會空間分布所隱含的距離相比較，發現所有城市都存在負向的距離衰減，但其強度與形態各異，且取決於擬合的距離範圍。",
+      "background": "城市提供居住與就業機會，但其空間配置本身並不決定人們實際形成哪些職住連結。原始通勤距離分布混合了距離的影響與可用機會的空間幾何形態。",
+      "objective": "描述實際職住配對與機會空間分布之間的關係，在英國各城市間進行比較，並檢驗其對以就業中心為基礎之分析的敏感性。",
+      "methodology": "作者以地理機會標準化方法為基礎，建構所有潛在職住配對的質量加權距離分布，並與英國九個城市體系 2021 年人口普查輸出區（Output Area）的起迄點通勤資料相比較。研究估計機會標準化的距離衰減，檢視倫敦 12 個以目的地界定的就業區域以及伯明罕與曼徹斯特的就業中心，並針對邊界、近距離支撐、機會基準、空間組成與擬合距離設定進行敏感性檢驗。",
+      "findings": [
+        "九個城市在各自的擬合距離範圍內皆呈現負向衰減（相對於機會，實際通勤隨距離增加而減少），但衰減幅度與形態因城市而異。",
+        "在倫敦，全部 12 個以目的地界定的就業區域皆維持負向衰減，但若干中心區域的斜率相近。",
+        "伯明罕與曼徹斯特在以就業中心為支撐的分析中同樣維持負向衰減，其中伯明罕各中心之間的差異較大。",
+        "負向衰減在所有敏感性檢驗中皆得以維持，但在部分城市（尤其是倫敦與布里斯托），斜率數值對擬合範圍較為敏感。"
+      ],
+      "contributions": [
+        "提出一個將實際通勤與機會空間幾何形態區分開來的比較架構。",
+        "在九個城市體系及以就業中心界定的子區域中一致地應用此架構。",
+        "清楚界定解釋範圍：斜率是依賴擬合支撐的描述性摘要，而非個人偏好、交通成本的因果效果或城市排名。"
+      ],
+      "limitations": [
+        "如作者所指出，斜率屬描述性質且依賴擬合距離支撐，不能解讀為行為參數。",
+        "分析僅使用單一橫斷面資料（2021 年人口普查），而該年度受到新冠疫情影響。",
+        "推測：研究未對通勤運具與旅行時間建模，因此各城市交通路網的差異被併入距離曲線之中。"
+      ],
+      "commentary": "這是一篇嚴謹且方法上節制的論文，難得清楚說明其數值能說明什麼、不能說明什麼——在距離衰減參數常被過度解讀的領域，這點尤為可貴。2021 年人口普查的時間點值得留意：當年的通勤型態受疫情影響，跨城市比較未必反映常態。",
+      "keywords": [
+        "通勤",
+        "距離衰減",
+        "職住配對",
+        "人口普查起迄點資料",
+        "就業中心",
+        "英國"
+      ]
+    },
+    "ja": {
+      "title": "都市の機会から実現された通勤へ：都市間および雇用中心圏における機会正規化した職住マッチング",
+      "tldr": "英国の 9 都市圏を対象に、住宅と雇用機会の空間分布から想定される距離と実際の通勤を比較した結果、すべての都市で負の距離減衰が見られたが、その強さと形状は都市によって異なり、当てはめた距離範囲にも依存することが示された。",
+      "background": "都市は居住と雇用の機会を提供するが、その空間配置だけでは実際にどの職住の結びつきが生まれるかは決まらない。通勤距離の生の分布には、距離の影響と利用可能な機会の空間的な配置の影響が混在している。",
+      "objective": "実現された職住マッチングと機会の空間分布との関係を記述し、英国の都市間で比較するとともに、雇用中心に基づく分析への感度を検証すること。",
+      "methodology": "地理的な機会正規化の考え方に基づき、潜在的なすべての職住ペアの質量加重距離分布を構築し、英国 9 都市圏の 2021 年国勢調査アウトプットエリア単位の OD 通勤データと比較した。機会正規化した距離減衰を推定し、ロンドンの目的地で定義した 12 の雇用圏と、バーミンガムおよびマンチェスターの雇用中心を分析した。さらに、境界、近距離のサポート、機会のベースライン、空間構成、当てはめ距離の設定について感度分析を行った。",
+      "findings": [
+        "9 都市すべてで、当てはめた距離範囲において負の減衰（機会に対して実際の通勤が距離とともに減少）が見られたが、その大きさと形状は都市によって異なった。",
+        "ロンドンでは目的地で定義した 12 の雇用圏すべてで負の減衰が維持されたが、中心部のいくつかの雇用圏では推定された傾きが近い値であった。",
+        "バーミンガムとマンチェスターでも雇用中心に基づくサポートの下で負の減衰が維持され、雇用中心間のばらつきはバーミンガムの方が大きかった。",
+        "負の減衰はすべての感度分析で維持されたが、一部の都市、特にロンドンとブリストルでは、傾きの値が当てはめ範囲に対してより敏感であった。"
+      ],
+      "contributions": [
+        "実現された通勤を機会の空間的配置から切り分けて比較する枠組みを提示した。",
+        "その枠組みを 9 都市圏と雇用中心で定義した部分圏域に一貫して適用した。",
+        "解釈の範囲を明確にし、傾きはサポートに依存する記述的な要約であって、個人の選好、交通費用の因果効果、都市の順位づけではないとした。"
+      ],
+      "limitations": [
+        "著者も指摘するとおり、傾きは記述的で当てはめ距離のサポートに依存するため、行動パラメータとして解釈することはできない。",
+        "分析は単一時点のデータ（2021 年国勢調査）に基づいており、この年は新型コロナウイルス感染症の影響を受けている。",
+        "推定：通勤手段や所要時間はモデル化されていないため、都市間の交通ネットワークの違いが距離プロファイルに織り込まれている。"
+      ],
+      "commentary": "数値が何を意味し何を意味しないかを珍しく明確に述べた、慎重で方法論的に抑制の効いた論文であり、距離減衰パラメータが過大解釈されがちな分野では価値が高い。2021 年国勢調査という時点には注意が必要で、同年の通勤パターンはパンデミックの影響を受けていたため、都市間比較が平常時の状況を反映していない可能性がある。",
+      "keywords": [
+        "通勤",
+        "距離減衰",
+        "職住マッチング",
+        "国勢調査 OD データ",
+        "雇用中心",
+        "英国"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T00:10:17+00:00"
+}

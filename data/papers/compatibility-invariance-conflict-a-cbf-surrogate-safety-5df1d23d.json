@@ -1,0 +1,158 @@
+{
+  "id": "compatibility-invariance-conflict-a-cbf-surrogate-safety-5df1d23d",
+  "title": "Compatibility-Invariance Conflict: a CBF surrogate safety measure for vehicle trajectories",
+  "authors": [
+    "Zixu Hao",
+    "Meng Zhang",
+    "Xiaoyu Zheng",
+    "Fanyun Meng",
+    "Ling Han"
+  ],
+  "venue": "Communications in Transportation Research",
+  "published": "2026-12-01",
+  "doi": "10.26599/commtr.2026.9640077",
+  "url": "https://doi.org/10.26599/commtr.2026.9640077",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {
+    "s2": "296844126"
+  },
+  "topics": [
+    "transportation"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 0,
+  "open_access": false,
+  "journal_impact": 14.57,
+  "journal_h_index": 50,
+  "abstract_source": "The severity of a vehicle interaction depends on how close the vehicles are and how much scope remains for evasive action. Limited braking or steering authority can make an interaction critical even before the vehicles come close. This study introduces Compatibility-Invariance Conflict (CIC), a surrogate safety measure based on control barrier functions. CIC converts the optimized safety relaxation into a continuous score that describes how serious the crash is during the vehicle interaction. In distinguishing crashes from near-crashes, the bicycle formulation achieves a ROC-AUC of 0.794 and the point-mass formulation 0.741. Reconstructed crash cases show how the score changes alongside braking and lateral control demand before impact. CIC thus adds a physical interpretation of evasive capability to conflict assessment, alongside the proximity and collision-time information provided by existing indicators.",
+  "analysis": {
+    "en": {
+      "title": "Compatibility-Invariance Conflict: a CBF surrogate safety measure for vehicle trajectories",
+      "tldr": "A new surrogate safety measure built on control barrier functions scores how much evasive braking and steering capacity remains in a vehicle interaction, separating crashes from near-crashes with a ROC-AUC of up to 0.794.",
+      "background": "Surrogate safety measures let researchers assess road safety from vehicle trajectories without waiting for crashes. Existing indicators mainly describe proximity and time to collision, yet an interaction can become critical earlier when the vehicles' braking or steering authority is limited.",
+      "objective": "To develop a surrogate safety measure that reflects the remaining scope for evasive action, not just how close vehicles are, and to test whether it distinguishes crashes from near-crashes.",
+      "methodology": "The authors propose Compatibility-Invariance Conflict (CIC), based on control barrier functions (CBF). An optimisation computes the safety relaxation needed to keep the interaction safe under control limits, and CIC converts this relaxation into a continuous severity score. Two vehicle formulations are compared, a bicycle model and a point-mass model, and the score is examined on reconstructed crash cases. The abstract does not name the trajectory dataset.",
+      "findings": [
+        "In distinguishing crashes from near-crashes, the bicycle formulation reached a ROC-AUC of 0.794 and the point-mass formulation 0.741.",
+        "On reconstructed crash cases, the CIC score rose together with braking and lateral control demand in the lead-up to impact.",
+        "CIC captures the physical limits on evasive capability, which proximity- and time-based indicators do not express directly."
+      ],
+      "contributions": [
+        "Introduces a CBF-based surrogate safety measure with a physical interpretation in terms of evasive capability.",
+        "Shows that a richer vehicle model (bicycle) separates crashes from near-crashes better than a point-mass model.",
+        "Positions CIC as a complement to existing proximity and time-to-collision indicators rather than a replacement."
+      ],
+      "limitations": [
+        "A ROC-AUC of 0.794 indicates useful but far from perfect discrimination between crashes and near-crashes.",
+        "Likely: the score depends on assumed vehicle control limits, which vary with vehicle type, tyres and road surface.",
+        "The abstract does not report which dataset was used or how CIC compares numerically with established indicators such as TTC."
+      ],
+      "commentary": "Framing conflict severity as 'how much control authority is left' is a sensible step beyond distance and timing, and it fits naturally with how automated vehicles reason about safety. The key question for practitioners is how much CIC adds over standard indicators on the same data; the abstract reports its own AUC but not a head-to-head comparison, so the full paper is needed to judge the gain.",
+      "keywords": [
+        "Surrogate Safety Measure",
+        "Control Barrier Function",
+        "Traffic Conflict",
+        "Vehicle Trajectories",
+        "Crash Severity",
+        "Evasive Action"
+      ]
+    },
+    "zh": {
+      "title": "相容不变冲突：一种基于控制障碍函数的车辆轨迹替代安全指标",
+      "tldr": "研究提出一种基于控制障碍函数的新型替代安全指标，用于衡量车辆交互中剩余的制动与转向避险能力，区分碰撞与险情的 ROC-AUC 最高可达 0.794。",
+      "background": "替代安全指标使研究者无需等待事故发生，即可通过车辆轨迹评估道路安全。现有指标主要描述车辆间的距离和碰撞时间，但当车辆的制动或转向能力受限时，交互可能在更早阶段就已变得危险。",
+      "objective": "构建一种能够反映剩余避险空间、而不仅仅是车辆接近程度的替代安全指标，并检验其能否区分碰撞与险情。",
+      "methodology": "作者提出基于控制障碍函数（CBF）的“相容不变冲突”（CIC）指标：通过优化计算在控制能力约束下维持交互安全所需的安全松弛量，再将其转换为连续的严重程度评分。研究比较了自行车模型和质点模型两种车辆表述，并在重建的碰撞案例上考察评分变化。摘要未说明所用的轨迹数据集。",
+      "findings": [
+        "在区分碰撞与险情时，自行车模型的 ROC-AUC 为 0.794，质点模型为 0.741。",
+        "在重建的碰撞案例中，CIC 评分在撞击前随制动和横向控制需求同步上升。",
+        "CIC 刻画了避险能力的物理限制，而这是基于距离和时间的指标无法直接表达的。"
+      ],
+      "contributions": [
+        "提出一种基于控制障碍函数、能以避险能力进行物理解释的替代安全指标。",
+        "表明更精细的车辆模型（自行车模型）比质点模型更能区分碰撞与险情。",
+        "将 CIC 定位为现有距离与碰撞时间指标的补充，而非替代。"
+      ],
+      "limitations": [
+        "ROC-AUC 为 0.794 说明区分能力有用，但远非完美。",
+        "推测：评分依赖于假定的车辆控制能力上限，而该上限随车型、轮胎和路面条件而变化。",
+        "摘要未说明所用数据集，也未给出 CIC 与 TTC 等常用指标的数值比较。"
+      ],
+      "commentary": "将冲突严重程度理解为“还剩多少控制余量”，是对距离和时间指标的合理拓展，也与自动驾驶车辆的安全推理方式天然契合。对实践者而言，关键在于 CIC 在同一数据上比常规指标多提供了多少信息；摘要只报告了自身的 AUC，没有直接对比，因此需要阅读全文才能判断其增益。",
+      "keywords": [
+        "替代安全指标",
+        "控制障碍函数",
+        "交通冲突",
+        "车辆轨迹",
+        "碰撞严重程度",
+        "避险行为"
+      ]
+    },
+    "zh-hant": {
+      "title": "相容不變衝突：一種基於控制障礙函數的車輛軌跡替代安全指標",
+      "tldr": "研究提出一種基於控制障礙函數的新型替代安全指標，用以衡量車輛互動中剩餘的煞車與轉向避險能力，區分碰撞與險情的 ROC-AUC 最高可達 0.794。",
+      "background": "替代安全指標讓研究者無須等待事故發生，即可透過車輛軌跡評估道路安全。現有指標主要描述車輛間的距離與碰撞時間，但當車輛的煞車或轉向能力受限時，互動可能在更早階段就已變得危險。",
+      "objective": "建構一種能反映剩餘避險空間、而不僅是車輛接近程度的替代安全指標，並檢驗其能否區分碰撞與險情。",
+      "methodology": "作者提出基於控制障礙函數（CBF）的「相容不變衝突」（CIC）指標：透過最佳化計算在控制能力限制下維持互動安全所需的安全鬆弛量，再將其轉換為連續的嚴重程度分數。研究比較了自行車模型與質點模型兩種車輛表述，並在重建的碰撞案例上檢視分數變化。摘要未說明所用的軌跡資料集。",
+      "findings": [
+        "在區分碰撞與險情時，自行車模型的 ROC-AUC 為 0.794，質點模型為 0.741。",
+        "在重建的碰撞案例中，CIC 分數在撞擊前隨煞車與橫向控制需求同步上升。",
+        "CIC 刻畫了避險能力的物理限制，這是基於距離與時間的指標無法直接表達的。"
+      ],
+      "contributions": [
+        "提出一種基於控制障礙函數、能以避險能力進行物理解釋的替代安全指標。",
+        "顯示較精細的車輛模型（自行車模型）比質點模型更能區分碰撞與險情。",
+        "將 CIC 定位為現有距離與碰撞時間指標的補充，而非取代。"
+      ],
+      "limitations": [
+        "ROC-AUC 為 0.794 表示區分能力有用，但遠非完美。",
+        "推測：分數取決於假定的車輛控制能力上限，而該上限隨車型、輪胎與路面條件而變化。",
+        "摘要未說明所用資料集，也未提供 CIC 與 TTC 等常用指標的數值比較。"
+      ],
+      "commentary": "將衝突嚴重程度理解為「還剩多少控制餘裕」，是對距離與時間指標的合理延伸，也與自動駕駛車輛的安全推理方式自然契合。對實務者而言，關鍵在於 CIC 在同一資料上比常規指標多提供了多少資訊；摘要僅報告自身的 AUC，沒有直接比較，因此需要閱讀全文才能判斷其效益。",
+      "keywords": [
+        "替代安全指標",
+        "控制障礙函數",
+        "交通衝突",
+        "車輛軌跡",
+        "碰撞嚴重程度",
+        "避險行為"
+      ]
+    },
+    "ja": {
+      "title": "Compatibility-Invariance Conflict：制御バリア関数に基づく車両軌跡の代替安全指標",
+      "tldr": "制御バリア関数に基づく新たな代替安全指標を提案し、車両間の相互作用において残された制動・操舵による回避余力を評価した結果、衝突とニアミスを ROC-AUC 最大 0.794 で識別できることを示した。",
+      "background": "代替安全指標を用いれば、事故の発生を待たずに車両軌跡から道路の安全性を評価できる。既存の指標は主に車間距離や衝突余裕時間を表すが、車両の制動・操舵能力が限られている場合、より早い段階で相互作用が危険な状態になりうる。",
+      "objective": "車両同士の近さだけでなく、回避行動の余地がどれだけ残っているかを反映する代替安全指標を開発し、衝突とニアミスを識別できるかを検証すること。",
+      "methodology": "制御バリア関数（CBF）に基づく Compatibility-Invariance Conflict（CIC）を提案した。制御能力の制約下で安全を保つために必要な安全緩和量を最適化により求め、それを連続的な深刻度スコアに変換する。車両の表現として自転車モデルと質点モデルを比較し、再構成した衝突事例でスコアの推移を検討した。使用した軌跡データセットは抄録に記載されていない。",
+      "findings": [
+        "衝突とニアミスの識別において、自転車モデルは ROC-AUC 0.794、質点モデルは 0.741 を達成した。",
+        "再構成した衝突事例では、衝突に至るまでの間、CIC スコアが制動および横方向の制御要求とともに上昇した。",
+        "CIC は、距離や時間に基づく指標では直接表せない回避能力の物理的限界を捉える。"
+      ],
+      "contributions": [
+        "回避能力という物理的解釈をもつ、CBF に基づく代替安全指標を提案した。",
+        "より詳細な車両モデル（自転車モデル）のほうが質点モデルよりも衝突とニアミスをよく識別することを示した。",
+        "CIC を既存の距離・衝突余裕時間指標の代替ではなく補完として位置づけた。"
+      ],
+      "limitations": [
+        "ROC-AUC 0.794 は有用ではあるが、完全とはほど遠い識別性能である。",
+        "推定：スコアは仮定した車両の制御能力の上限に依存し、その上限は車種、タイヤ、路面状態によって異なる。",
+        "使用データセットや、TTC などの既存指標との数値的な比較は抄録に示されていない。"
+      ],
+      "commentary": "衝突の深刻度を「どれだけ制御の余力が残っているか」として捉える発想は、距離や時間に基づく指標からの妥当な発展であり、自動運転車の安全判断の考え方とも自然に整合する。実務者にとっての要点は、同じデータで CIC が既存指標に比べてどれだけ情報を上乗せするかである。抄録は自らの AUC のみを示し直接比較はないため、その効果の判断には本文の確認が必要である。",
+      "keywords": [
+        "代替安全指標",
+        "制御バリア関数",
+        "交通コンフリクト",
+        "車両軌跡",
+        "衝突深刻度",
+        "回避行動"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T00:10:17+00:00",
+  "featured": true
+}

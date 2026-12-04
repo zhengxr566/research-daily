@@ -89,6 +89,12 @@ def collect(topic: dict, since: date, until: date, n: int) -> list[dict]:
 
 
 def main() -> None:
+    # Windows consoles default to cp932/gbk; never crash on a check mark or CJK title
+    for s in (sys.stdout, sys.stderr):
+        try:
+            s.reconfigure(encoding="utf-8", errors="replace")
+        except AttributeError:
+            pass
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=datetime.now(timezone.utc).date().isoformat())
     ap.add_argument("--topics", nargs="*", help="topic slugs (default: all)")
