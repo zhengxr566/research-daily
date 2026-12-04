@@ -1,0 +1,159 @@
+{
+  "id": "revealing-residents-subjective-well-being-lag-under-279bcbfa",
+  "title": "Revealing residents’ subjective well-being lag under spatially heterogeneous contexts: a workflow integrating social media, street-view imagery, and locally weighted ridge regression",
+  "authors": [
+    "Yu Zhu",
+    "Fengmin Su",
+    "Tianshun Gu",
+    "Qiaoting Fu",
+    "Shijie Sun"
+  ],
+  "venue": "Humanities and Social Sciences Communications",
+  "published": "2026-12-01",
+  "doi": "10.1057/s41599-026-10068-z",
+  "url": "https://doi.org/10.1057/s41599-026-10068-z",
+  "pdf_url": "https://www.nature.com/articles/s41599-026-10068-z_reference.pdf",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7241960585",
+    "s2": "296835020"
+  },
+  "topics": [
+    "geospatial",
+    "urban-planning"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 10.1,
+  "journal_h_index": 149,
+  "abstract_source": "In the context of rapid urbanization in developing countries, the issue of whether quality of life (QoL) and subjective well-being (SWB) improve in tandem is often neglected, leading to potential welfare inequalities. This paper introduces a “spatial coordination” perspective, treating SWB and QoL as a dual-variable spatial system requiring simultaneous assessment. Using 2,002 communities in Beijing’s central urban area as a case study, we analyze the spatial structure and mechanisms of this relationship. Methodologically, we construct a SWB proxy from geotagged Weibo sentiment, integrating semantic features from street-view imagery (SVI), POI, and morphological data to build a six-dimensional QoL system. A relative development model is used to identify “SWB lag” communities, which are further clustered into three spatial scenes based on SVI semantics. The key factors and their non-linear thresholds within these scenarios are identified through Locally Weighted Ridge Regression (LWRR). Results show significant SWB–QoL misalignment, with “SWB lag” forming a clustered distribution, especially in an “extreme SWB lag ring” located 10–20 km from the city center, indicating a systemic experiential gap in the suburban transition zone. Mechanistically, the efficiency of “QoL converting to SWB” varies significantly across spatial scenes: high-density communities are more affected by green spaces and recreational facilities, transitional areas communities are sensitive to the provision of service facilities and mixed land uses, while outer-edge communities rely on accessibility and moderate urbanization. This study proposes an integrated analysis process for the coordinated development of QoL and SWB, offering insights for fine-tuned welfare governance in developing countries.",
+  "analysis": {
+    "en": {
+      "title": "Revealing residents’ subjective well-being lag under spatially heterogeneous contexts: a workflow integrating social media, street-view imagery, and locally weighted ridge regression",
+      "tldr": "Across 2,002 communities in central Beijing, residents' well-being (from geotagged Weibo sentiment) often lags behind measured quality of life, with an 'extreme lag ring' 10–20 km from the centre, and the factors that convert quality of life into well-being differ by neighbourhood type.",
+      "background": "In rapidly urbanising developing countries, it is often assumed that quality of life (QoL) and subjective well-being (SWB) rise together. When they do not, welfare inequalities can go unnoticed.",
+      "objective": "To treat SWB and QoL as a coupled spatial system, identify communities where SWB lags behind QoL, and find the factors and thresholds that govern how QoL translates into SWB in different spatial contexts.",
+      "methodology": "Using 2,002 communities in Beijing's central urban area, the authors built an SWB proxy from geotagged Weibo sentiment and a six-dimensional QoL system from street-view imagery semantics, points of interest and urban morphology. A relative development model identified 'SWB lag' communities, which were clustered into three spatial scenes by street-view semantics. Locally Weighted Ridge Regression (LWRR) identified key factors and non-linear thresholds within each scene.",
+      "findings": [
+        "SWB and QoL are significantly misaligned, and SWB-lag communities are spatially clustered.",
+        "An 'extreme SWB lag ring' lies 10–20 km from the city centre, pointing to an experiential gap in the suburban transition zone.",
+        "The efficiency of converting QoL into SWB varies by scene: high-density communities are more affected by green space and recreational facilities, transitional-area communities by service facilities and mixed land use, and outer-edge communities by accessibility and moderate urbanisation."
+      ],
+      "contributions": [
+        "Introduces a 'spatial coordination' perspective that evaluates SWB and QoL together rather than separately.",
+        "Combines social media, street-view imagery, POI and morphology data in one reproducible workflow.",
+        "Identifies scene-specific, non-linear thresholds that can inform targeted neighbourhood interventions."
+      ],
+      "limitations": [
+        "Likely: Weibo sentiment is a proxy for well-being and over-represents younger, active social media users.",
+        "Likely: geotagged posts reflect where people post, which may differ from where they live.",
+        "The study covers one city and is cross-sectional, so the factors identified are associations rather than causes."
+      ],
+      "commentary": "The suburban 'lag ring' is a striking and policy-relevant pattern: areas that look adequate on objective indicators may still feel worse to live in. The method is data-rich, but its conclusions depend heavily on how well Weibo sentiment captures residents' well-being; validation against survey data would make the findings much stronger.",
+      "keywords": [
+        "Subjective Well-Being",
+        "Quality of Life",
+        "Street-View Imagery",
+        "Social Media",
+        "Locally Weighted Ridge Regression",
+        "Beijing"
+      ]
+    },
+    "zh": {
+      "title": "揭示空间异质情境下居民主观幸福感的滞后：融合社交媒体、街景图像与局部加权岭回归的分析流程",
+      "tldr": "研究覆盖北京中心城区 2,002 个社区，发现居民主观幸福感（基于带地理标签的微博情感）常常滞后于客观生活质量，在距市中心 10—20 公里处形成“极端滞后环带”，且生活质量转化为幸福感的关键因素因社区类型而异。",
+      "background": "在快速城市化的发展中国家，人们往往默认生活质量（QoL）与主观幸福感（SWB）同步提升。若两者不同步，福利不平等可能被忽视。",
+      "objective": "将主观幸福感与生活质量视为一个耦合的空间系统，识别幸福感滞后于生活质量的社区，并找出不同空间情境下生活质量转化为幸福感的关键因素及其阈值。",
+      "methodology": "以北京中心城区 2,002 个社区为研究对象，作者利用带地理标签的微博情感构建幸福感代理指标，并结合街景图像语义、POI 和城市形态数据构建六维生活质量体系。通过相对发展模型识别“幸福感滞后”社区，再依据街景语义将其聚类为三类空间场景，最后采用局部加权岭回归（LWRR）识别各场景中的关键因素及非线性阈值。",
+      "findings": [
+        "主观幸福感与生活质量存在显著错位，幸福感滞后社区呈空间集聚分布。",
+        "在距市中心 10—20 公里处存在“极端幸福感滞后环带”，表明城郊过渡地带存在系统性的体验落差。",
+        "生活质量转化为幸福感的效率因场景而异：高密度社区更受绿地和休闲设施影响，过渡地区社区对服务设施和混合用地敏感，而外围边缘社区则依赖可达性和适度城市化。"
+      ],
+      "contributions": [
+        "提出“空间协调”视角，将幸福感与生活质量同时评估而非分别考察。",
+        "在一个可复现的流程中整合社交媒体、街景图像、POI 与形态数据。",
+        "识别出分场景的非线性阈值，可为有针对性的社区干预提供依据。"
+      ],
+      "limitations": [
+        "推测：微博情感只是幸福感的代理指标，且偏向较年轻、活跃的社交媒体用户。",
+        "推测：带地理标签的帖子反映的是发帖地点，未必是居住地。",
+        "研究仅涉及单一城市且为截面数据，所识别的因素是相关关系而非因果关系。"
+      ],
+      "commentary": "城郊“滞后环带”是一个醒目且具有政策意义的格局：客观指标看似达标的地区，居住体验未必良好。该方法数据丰富，但结论在很大程度上取决于微博情感能否真实反映居民幸福感；若能与问卷调查数据相互验证，结论将更有说服力。",
+      "keywords": [
+        "主观幸福感",
+        "生活质量",
+        "街景图像",
+        "社交媒体",
+        "局部加权岭回归",
+        "北京"
+      ]
+    },
+    "zh-hant": {
+      "title": "揭示空間異質情境下居民主觀幸福感的落差：整合社群媒體、街景影像與局部加權脊迴歸的分析流程",
+      "tldr": "研究涵蓋北京中心城區 2,002 個社區，發現居民主觀幸福感（以帶地理標籤的微博情緒衡量）常落後於客觀生活品質，在距市中心 10—20 公里處形成「極端落差環帶」，且生活品質轉化為幸福感的關鍵因素因社區類型而異。",
+      "background": "在快速都市化的發展中國家，人們往往預設生活品質（QoL）與主觀幸福感（SWB）同步提升。若兩者不同步，福利不平等可能遭到忽視。",
+      "objective": "將主觀幸福感與生活品質視為一個耦合的空間系統，辨識幸福感落後於生活品質的社區，並找出不同空間情境中生活品質轉化為幸福感的關鍵因素及門檻。",
+      "methodology": "以北京中心城區 2,002 個社區為研究對象，作者以帶地理標籤的微博情緒建構幸福感代理指標，並結合街景影像語意、POI 與都市形態資料建構六維生活品質體系。透過相對發展模型辨識「幸福感落差」社區，再依街景語意將其分群為三類空間場景，最後以局部加權脊迴歸（LWRR）辨識各場景中的關鍵因素與非線性門檻。",
+      "findings": [
+        "主觀幸福感與生活品質存在顯著錯位，幸福感落差社區呈空間群聚分布。",
+        "距市中心 10—20 公里處存在「極端幸福感落差環帶」，顯示城郊過渡地帶有系統性的體驗落差。",
+        "生活品質轉化為幸福感的效率因場景而異：高密度社區較受綠地與休閒設施影響，過渡地區社區對服務設施與混合土地使用敏感，外圍邊緣社區則仰賴可及性與適度都市化。"
+      ],
+      "contributions": [
+        "提出「空間協調」觀點，將幸福感與生活品質同時評估而非分開檢視。",
+        "在一個可重現的流程中整合社群媒體、街景影像、POI 與形態資料。",
+        "辨識出分場景的非線性門檻，可作為針對性社區介入的依據。"
+      ],
+      "limitations": [
+        "推測：微博情緒只是幸福感的代理指標，且偏向較年輕、活躍的社群媒體使用者。",
+        "推測：帶地理標籤的貼文反映的是發文地點，未必是居住地。",
+        "研究僅涉及單一城市且為橫斷面資料，所辨識的因素屬相關而非因果。"
+      ],
+      "commentary": "城郊「落差環帶」是醒目且具政策意涵的型態：客觀指標看似達標的地區，居住感受未必良好。此方法資料豐富，但結論高度取決於微博情緒能否真實反映居民幸福感；若能與問卷調查資料交叉驗證，結論將更具說服力。",
+      "keywords": [
+        "主觀幸福感",
+        "生活品質",
+        "街景影像",
+        "社群媒體",
+        "局部加權脊迴歸",
+        "北京"
+      ]
+    },
+    "ja": {
+      "title": "空間的に異質な文脈における住民の主観的幸福感の遅れを明らかにする：SNS、ストリートビュー画像、局所加重リッジ回帰を統合したワークフロー",
+      "tldr": "北京中心市街地の 2,002 コミュニティを対象に、位置情報付き微博（Weibo）の感情から推定した住民の主観的幸福感が、客観的な生活の質にしばしば追いついていないこと、都心から 10〜20 km に「極端な遅れの環状帯」があること、生活の質を幸福感に変える要因が地区類型ごとに異なることを示した。",
+      "background": "急速に都市化する途上国では、生活の質（QoL）と主観的幸福感（SWB）はともに向上すると考えられがちである。両者が連動しない場合、福祉の不平等が見過ごされるおそれがある。",
+      "objective": "SWB と QoL を連動する空間システムとして扱い、SWB が QoL に遅れているコミュニティを特定するとともに、空間的文脈ごとに QoL が SWB に結びつく要因と閾値を明らかにすること。",
+      "methodology": "北京中心市街地の 2,002 コミュニティを対象に、位置情報付き微博の感情から SWB の代理指標を作成し、ストリートビュー画像の意味情報、POI、都市形態データから 6 次元の QoL 指標体系を構築した。相対発展モデルで「SWB 遅れ」コミュニティを特定し、ストリートビューの意味情報により 3 つの空間シーンに分類した。さらに局所加重リッジ回帰（LWRR）により、各シーンの主要因と非線形の閾値を特定した。",
+      "findings": [
+        "SWB と QoL には有意なずれがあり、SWB 遅れのコミュニティは空間的に集積している。",
+        "都心から 10〜20 km の位置に「極端な SWB 遅れの環状帯」があり、郊外の遷移地帯に体験面での系統的な格差があることを示している。",
+        "QoL を SWB に変換する効率はシーンによって大きく異なり、高密度のコミュニティは緑地やレクリエーション施設、遷移地域のコミュニティはサービス施設と土地利用の混合、外縁部のコミュニティはアクセス性と適度な都市化の影響を受けやすい。"
+      ],
+      "contributions": [
+        "SWB と QoL を別々ではなく同時に評価する「空間的協調」の視点を提示した。",
+        "SNS、ストリートビュー画像、POI、形態データを再現可能な一つのワークフローに統合した。",
+        "シーン別の非線形の閾値を特定し、地区に応じた施策に示唆を与えた。"
+      ],
+      "limitations": [
+        "推定：微博の感情は幸福感の代理指標にすぎず、若く活発な SNS 利用者に偏っている。",
+        "推定：位置情報付きの投稿は投稿場所を反映しており、居住地とは異なる可能性がある。",
+        "単一都市の横断的研究であり、特定された要因は因果ではなく関連にとどまる。"
+      ],
+      "commentary": "郊外の「遅れの環状帯」は印象的で政策的にも重要なパターンであり、客観的な指標では十分に見える地域でも住み心地は劣る可能性がある。手法はデータが豊富だが、結論は微博の感情が住民の幸福感をどれだけ正しく捉えているかに大きく依存しており、アンケート調査による検証があれば知見ははるかに強固になる。",
+      "keywords": [
+        "主観的幸福感",
+        "生活の質",
+        "ストリートビュー画像",
+        "SNS",
+        "局所加重リッジ回帰",
+        "北京"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T01:02:53+00:00"
+}

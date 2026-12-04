@@ -1,0 +1,156 @@
+{
+  "id": "from-land-suitability-to-land-use-allocation-487f9807",
+  "title": "From Land Suitability to Land-Use Allocation: A Reproducible Rule-Based GIS Framework for Sustainable Desert Development in Egypt",
+  "authors": [
+    "Mohamed Salah Ezz",
+    "Marwa M. Abd El Hamid",
+    "Yara Menshway",
+    "Shimaa Osman",
+    "Eman Metwally"
+  ],
+  "venue": "Sustainability",
+  "published": "2026-12-03",
+  "doi": "10.3390/su182312338",
+  "url": "https://doi.org/10.3390/su182312338",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "geospatial",
+    "urban-planning"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.33,
+  "journal_h_index": 395,
+  "abstract_source": "In arid frontier regions, land-use allocation requires the transparent resolution of competing sectoral claims. Most GIS multi-criteria studies, however, stop at sector-specific suitability maps and leave inter-sector conflict unresolved. This study develops a reproducible two-phase framework for Egypt’s Northern Western Desert. Phase I derives independent suitability surfaces for agriculture, industry, commerce, and residential use through weighted overlay of soil, hydrological, terrain, climatic, and accessibility criteria. Phase II resolves the resulting spatial competition through a deterministic, first-match rule hierarchy applied under a binary exclusion mask and a minimum suitability threshold. The integration model was implemented in open-source Python. Within a 274,372 km2 domain at 100 m resolution, 218,398.27 km2 were available for allocation. The model assigns 38.84% to agriculture, 13.50% to industry, and 5.68% jointly to commerce and residential use, and retains 25.77% as constrained and 16.21% as existing use; this includes all lands within the study area. Agricultural dominance is concentrated in the lowest qualifying suitability class (60,761.73 km2; 71.64% of the agricultural allocation), indicating that allocated area represents biophysical capability rather than hydrologically sustainable irrigable land. The framework exposes allocation priorities as an editable policy input, supporting scenario comparison for Land Degradation Neutrality and Sustainable Development Goals 2, 11, and 15.",
+  "analysis": {
+    "en": {
+      "title": "From Land Suitability to Land-Use Allocation: A Reproducible Rule-Based GIS Framework for Sustainable Desert Development in Egypt",
+      "tldr": "A two-phase open-source GIS framework for Egypt's Northern Western Desert turns sector-specific suitability maps into a single land-use allocation, assigning 38.84% to agriculture, but most of that land falls in the lowest qualifying suitability class.",
+      "background": "In arid frontier regions, land-use allocation must transparently resolve competing claims from different sectors. Most GIS multi-criteria studies stop at separate suitability maps for each sector and leave conflicts between sectors unresolved.",
+      "objective": "To develop a reproducible framework that moves from sector suitability to a conflict-resolved land-use allocation for Egypt's Northern Western Desert.",
+      "methodology": "Phase I derives independent suitability surfaces for agriculture, industry, commerce and residential use by weighted overlay of soil, hydrological, terrain, climatic and accessibility criteria. Phase II resolves spatial competition with a deterministic, first-match rule hierarchy applied under a binary exclusion mask and a minimum suitability threshold. The model was implemented in open-source Python over a 274,372 km² domain at 100 m resolution.",
+      "findings": [
+        "Of the domain, 218,398.27 km² were available for allocation.",
+        "The model assigns 38.84% to agriculture, 13.50% to industry and 5.68% jointly to commerce and residential use, keeping 25.77% as constrained and 16.21% as existing use.",
+        "Most agricultural land (60,761.73 km², 71.64% of the agricultural allocation) lies in the lowest qualifying suitability class, so allocated area reflects biophysical capability rather than hydrologically sustainable irrigable land."
+      ],
+      "contributions": [
+        "Bridges the common gap between multi-criteria suitability mapping and an actual, conflict-resolved allocation.",
+        "Makes allocation priorities an explicit, editable policy input that supports scenario comparison.",
+        "Provides an open-source, reproducible implementation."
+      ],
+      "limitations": [
+        "As the authors note, the agricultural allocation reflects biophysical capability, not sustainable water availability.",
+        "Likely: results depend on the chosen criterion weights and the order of the rule hierarchy, which encode policy choices.",
+        "Likely: a deterministic first-match rule cannot represent mixed or multi-functional land uses."
+      ],
+      "commentary": "The authors' own caveat is the most important takeaway: large areas qualify for agriculture on paper, but water, not soil, is the binding constraint in the desert. The framework's value is in transparency, since putting the priority order up front lets planners see how much each policy choice drives the final map.",
+      "keywords": [
+        "Land-Use Allocation",
+        "Land Suitability",
+        "Multi-Criteria GIS",
+        "Desert Development",
+        "Egypt",
+        "Open Source"
+      ]
+    },
+    "zh": {
+      "title": "从土地适宜性到土地利用配置：面向埃及沙漠可持续开发的可复现规则型 GIS 框架",
+      "tldr": "研究为埃及西部沙漠北部构建了一个两阶段开源 GIS 框架，将各部门的适宜性地图整合为统一的土地利用配置，其中 38.84% 分配给农业，但其中大部分土地处于达标的最低适宜性等级。",
+      "background": "在干旱的边疆地区，土地利用配置需要透明地化解不同部门之间的用地竞争。然而，多数 GIS 多准则研究止步于各部门的适宜性地图，未能解决部门间的冲突。",
+      "objective": "为埃及西部沙漠北部建立一个可复现的框架，从各部门的适宜性评价推进到化解冲突后的土地利用配置。",
+      "methodology": "第一阶段通过对土壤、水文、地形、气候和可达性等准则进行加权叠加，分别得出农业、工业、商业和居住用地的适宜性图层。第二阶段在二值排除掩膜和最低适宜性阈值约束下，采用确定性的“首次匹配”规则层级解决空间竞争。模型以开源 Python 实现，研究范围为 274,372 平方公里，分辨率 100 米。",
+      "findings": [
+        "研究范围内有 218,398.27 平方公里可供配置。",
+        "模型将 38.84% 分配给农业、13.50% 给工业、5.68% 给商业与居住，另有 25.77% 为受限用地、16.21% 为现状用地。",
+        "大部分农业用地（60,761.73 平方公里，占农业配置的 71.64%）位于达标的最低适宜性等级，说明配置面积反映的是生物物理条件上的可能性，而非水文上可持续的可灌溉土地。"
+      ],
+      "contributions": [
+        "弥合了多准则适宜性制图与实际化解冲突后土地配置之间的常见断层。",
+        "将用地配置的优先顺序作为明确、可编辑的政策输入，便于情景比较。",
+        "提供了开源、可复现的实现。"
+      ],
+      "limitations": [
+        "正如作者所指出，农业配置反映的是生物物理潜力，而非可持续的水资源供给。",
+        "推测：结果取决于所选准则权重及规则层级的先后顺序，而这些本身体现了政策取舍。",
+        "推测：确定性的首次匹配规则无法表达混合或多功能用地。"
+      ],
+      "commentary": "作者自己的提醒是最重要的结论：纸面上大片土地符合农业条件，但在沙漠中真正的约束是水而非土壤。该框架的价值在于透明：把优先顺序摆在明处，规划者就能看到每项政策选择在多大程度上决定了最终地图。",
+      "keywords": [
+        "土地利用配置",
+        "土地适宜性",
+        "多准则 GIS",
+        "沙漠开发",
+        "埃及",
+        "开源"
+      ]
+    },
+    "zh-hant": {
+      "title": "從土地適宜性到土地使用配置：面向埃及沙漠永續開發的可重現規則式 GIS 架構",
+      "tldr": "研究為埃及西部沙漠北部建立兩階段開源 GIS 架構，將各部門的適宜性地圖整合為單一的土地使用配置，其中 38.84% 分配給農業，但大部分位於合格的最低適宜性等級。",
+      "background": "在乾旱的邊陲地區，土地使用配置需要透明地化解不同部門之間的用地競爭。然而，多數 GIS 多準則研究止於各部門的適宜性地圖，未能處理部門間的衝突。",
+      "objective": "為埃及西部沙漠北部建立可重現的架構，從各部門的適宜性評估推進到化解衝突後的土地使用配置。",
+      "methodology": "第一階段透過對土壤、水文、地形、氣候與可及性等準則進行加權疊圖，分別得出農業、工業、商業與住宅用地的適宜性圖層。第二階段在二元排除遮罩與最低適宜性門檻的限制下，採用確定性的「首次符合」規則層級解決空間競爭。模型以開源 Python 實作，研究範圍為 274,372 平方公里，解析度 100 公尺。",
+      "findings": [
+        "研究範圍內有 218,398.27 平方公里可供配置。",
+        "模型將 38.84% 分配給農業、13.50% 給工業、5.68% 給商業與住宅，另有 25.77% 為受限用地、16.21% 為既有用地。",
+        "大部分農業用地（60,761.73 平方公里，占農業配置的 71.64%）位於合格的最低適宜性等級，顯示配置面積反映的是生物物理條件上的可能性，而非水文上可永續的可灌溉土地。"
+      ],
+      "contributions": [
+        "彌合多準則適宜性製圖與實際化解衝突後土地配置之間常見的落差。",
+        "將用地配置的優先順序作為明確且可編輯的政策輸入，便於情境比較。",
+        "提供開源且可重現的實作。"
+      ],
+      "limitations": [
+        "如作者所指出，農業配置反映的是生物物理潛力，而非可永續的水資源供給。",
+        "推測：結果取決於所選準則權重與規則層級的順序，而這些本身即反映政策取捨。",
+        "推測：確定性的首次符合規則無法表達混合或多功能用地。"
+      ],
+      "commentary": "作者自己的提醒是最重要的結論：紙面上大片土地符合農業條件，但在沙漠中真正的限制是水而非土壤。此架構的價值在於透明：把優先順序擺在檯面上，規劃者便能看出每項政策選擇在多大程度上決定了最終地圖。",
+      "keywords": [
+        "土地使用配置",
+        "土地適宜性",
+        "多準則 GIS",
+        "沙漠開發",
+        "埃及",
+        "開源"
+      ]
+    },
+    "ja": {
+      "title": "土地適性から土地利用配分へ：エジプトの持続可能な砂漠開発のための再現可能なルールベース GIS フレームワーク",
+      "tldr": "エジプト北西部砂漠を対象に、部門別の適性マップを一つの土地利用配分に統合する 2 段階のオープンソース GIS フレームワークを構築した。38.84% が農業に配分されたが、その大部分は基準を満たす中で最も低い適性区分に属していた。",
+      "background": "乾燥した辺境地域の土地利用配分では、部門間で競合する用途を透明な形で調整する必要がある。しかし多くの GIS 多基準研究は部門別の適性マップの作成で終わり、部門間の競合を解決していない。",
+      "objective": "エジプト北西部砂漠について、部門別の適性評価から競合を解消した土地利用配分までを行う再現可能なフレームワークを開発すること。",
+      "methodology": "第 1 段階では、土壌、水文、地形、気候、アクセス性の基準を重みづけして重ね合わせ、農業、工業、商業、住宅の各用途について独立した適性面を作成した。第 2 段階では、二値の除外マスクと最低適性閾値の下で、決定論的な「最初に一致した規則を適用する」規則階層により空間的な競合を解消した。モデルはオープンソースの Python で実装され、274,372 km² の範囲を 100 m 解像度で扱った。",
+      "findings": [
+        "対象範囲のうち 218,398.27 km² が配分可能であった。",
+        "モデルは 38.84% を農業、13.50% を工業、5.68% を商業・住宅に配分し、25.77% を制約地、16.21% を既存用途として残した。",
+        "農業配分の大部分（60,761.73 km²、農業配分の 71.64%）は基準を満たす中で最も低い適性区分にあり、配分面積は水文的に持続可能な灌漑可能地ではなく、生物物理的な可能性を表している。"
+      ],
+      "contributions": [
+        "多基準による適性マッピングと、競合を解消した実際の土地配分との間によく見られる断絶を埋めた。",
+        "配分の優先順位を明示的で編集可能な政策入力とし、シナリオ比較を可能にした。",
+        "オープンソースで再現可能な実装を提供した。"
+      ],
+      "limitations": [
+        "著者も指摘するとおり、農業配分は持続可能な水資源ではなく生物物理的な潜在力を反映している。",
+        "推定：結果は選択した基準の重みと規則階層の順序に依存し、それ自体が政策上の選択を表している。",
+        "推定：決定論的な最初一致の規則では、複合的・多機能な土地利用を表現できない。"
+      ],
+      "commentary": "最も重要なのは著者自身による注意書きである。書類上は広大な土地が農業に適しているが、砂漠で本当に制約となるのは土壌ではなく水である。このフレームワークの価値は透明性にあり、優先順位を前面に出すことで、各政策選択が最終的な地図をどれほど左右するかを計画者が確認できる。",
+      "keywords": [
+        "土地利用配分",
+        "土地適性",
+        "多基準 GIS",
+        "砂漠開発",
+        "エジプト",
+        "オープンソース"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T01:02:53+00:00"
+}

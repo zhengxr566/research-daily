@@ -1,0 +1,161 @@
+{
+  "id": "inference-of-visual-acuity-and-postoperative-outcomes-a070b104",
+  "title": "Inference of Visual Acuity and Postoperative Outcomes From Routine Biometry Images Using Pretrained Embedding Architectures and Machine Learning Techniques: Feasibility Study",
+  "authors": [
+    "Sebastian Arens",
+    "Quang Vinh Ngo",
+    "Thomas Reinhard",
+    "Daniel Böhringer"
+  ],
+  "venue": "JMIR AI",
+  "published": "2026-12-02",
+  "doi": "10.2196/93240",
+  "url": "https://doi.org/10.2196/93240",
+  "pdf_url": "https://doi.org/10.2196/93240",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7131850054",
+    "s2": "295993955"
+  },
+  "topics": [
+    "ai-research"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 10.98,
+  "journal_h_index": 39,
+  "abstract_source": "Background Cataract surgery is one of the world’s most frequently performed surgical procedures and is essential for restoring vision and quality of life. A key challenge in preoperative counseling is estimating a patient’s visual potential when dense cataracts obscure the fundus or when comorbidities coexist. Current diagnostic workflows using optical biometry (IOLMaster 700, Carl Zeiss Meditec) generate standardized images that remain underused as diagnostic inputs. Objective We aim to evaluate the feasibility of a deep learning framework for objectively inferring same-day visual acuity (VA) and forecasting postoperative VA improvement by leveraging latent anatomical features from routine biometry images. Methods A retrospective feasibility study was performed at the University Eye Clinic of Freiburg using two cohorts: a same-day inference cohort (n=15,025 eyes, 7619 patients) and a longitudinal postoperative cohort (n=650 eyes, 447 patients). High-dimensional embeddings were extracted from 3 standardized IOLMaster 700 image types using 3 pretrained architectures: OpenAI CLIP (ViT-B/32; Contrastive Language-Image Pre-Training), Meta DINOv2 (ViT-S/14), and YOLO11n-cls (ultralytics). Six classical machine learning classifiers with balanced class weights mapped the concatenated embedding vectors onto 3 classes of same-day best-corrected VA and 3 classes of postoperative VA gain. A reference model based on numerical biometry parameters was built with the same protocol. Data were split 70/30 at the patient level. For each embedder, the classifier with the highest mean macro-averaged area under the receiver operating characteristic curve (AUC) in 10-fold patient-grouped cross-validation was preselected. Primary results are holdout estimates with 95% CIs from a patient-level cluster bootstrap. Results For same-day VA inference, holdout macro-AUCs were 0.809 (95% CI 0.799-0.820) for YOLO11n-cls, 0.801 (95% CI 0.791-0.812) for CLIP, and 0.814 (95% CI 0.804-0.825) for DINOv2, with accuracies of 61.7%-63.7% vs 38.7% for majority-class prediction. Eyes with low VA (≤0.30 decimal) were identified with per-class AUCs of 0.898-0.901. Differences between embedders were at most 0.013 AUC. For postoperative VA gain, holdout macro-AUCs were 0.675, 0.652, and 0.649, respectively, with 95% CIs above chance for all embedders. Large gains were identified best (per-class AUC 0.742-0.789), whereas moderate gains were difficult to distinguish (0.537-0.589). Accuracy (45.5%-46.4%) exceeded the majority-class baseline (40.3%). No embedder differed significantly from another in this task. A reference model using numerical biometry parameters alone performed worse than the image models in both tasks (macro-AUC 0.608 for same-day VA and 0.550 for postoperative gain). Conclusions Routine biometry images contain a robust signal for current VA and a weaker but detectable signal for postoperative VA gain that exceeds the information in standard biometry parameters. These results demonstrate the feasibility of the approach. The postoperative model, trained on 650 eyes, is a proof of concept and not yet suitable for individual counseling. Larger cohorts and external validation on raw device data are needed.",
+  "analysis": {
+    "en": {
+      "title": "Inference of Visual Acuity and Postoperative Outcomes From Routine Biometry Images Using Pretrained Embedding Architectures and Machine Learning Techniques: Feasibility Study",
+      "tldr": "Embeddings from pretrained vision models applied to routine cataract biometry images inferred same-day visual acuity with a macro-AUC of about 0.81 and predicted postoperative gain less well (about 0.65–0.68), both better than a model using standard numerical biometry values.",
+      "background": "Cataract surgery is one of the most common operations worldwide. A key challenge in preoperative counselling is estimating a patient's visual potential when dense cataracts obscure the retina or other eye conditions coexist. Routine optical biometry produces standardised images that are rarely used as diagnostic inputs.",
+      "objective": "To evaluate whether a deep learning framework can objectively infer same-day visual acuity and forecast postoperative visual acuity improvement from routine biometry images.",
+      "methodology": "A retrospective feasibility study at the University Eye Clinic of Freiburg used a same-day cohort (15,025 eyes, 7,619 patients) and a longitudinal postoperative cohort (650 eyes, 447 patients). Embeddings were extracted from three standardised IOLMaster 700 image types using three pretrained models (OpenAI CLIP ViT-B/32, Meta DINOv2 ViT-S/14 and YOLO11n-cls). Six classical machine learning classifiers with balanced class weights mapped the embeddings to three classes of same-day best-corrected visual acuity and three classes of postoperative gain, compared with a reference model using numerical biometry parameters.",
+      "findings": [
+        "For same-day visual acuity, holdout macro-AUCs were 0.814 (DINOv2), 0.809 (YOLO11n-cls) and 0.801 (CLIP), with accuracies of 61.7–63.7% versus 38.7% for majority-class prediction; differences between embedders were at most 0.013 AUC.",
+        "Eyes with low visual acuity (≤0.30 decimal) were identified with per-class AUCs of 0.898–0.901.",
+        "For postoperative gain, macro-AUCs were 0.675, 0.652 and 0.649, all above chance; large gains were identified best (per-class AUC 0.742–0.789), while moderate gains were hard to distinguish (0.537–0.589).",
+        "A reference model using numerical biometry parameters alone performed worse in both tasks (macro-AUC 0.608 for same-day acuity and 0.550 for postoperative gain)."
+      ],
+      "contributions": [
+        "Shows how images already produced in routine cataract workflows could be repurposed as diagnostic inputs.",
+        "Tests general-purpose foundation-model embeddings (CLIP, DINOv2) in a specialised clinical imaging task.",
+        "Uses a large same-day cohort alongside a longitudinal outcome cohort."
+      ],
+      "limitations": [
+        "The retrospective, single-centre design limits generalisability to other clinics and devices; the authors call for external validation on raw device data.",
+        "The postoperative model was trained on only 650 eyes and, as the authors state, is a proof of concept not yet suitable for individual counselling.",
+        "Outcomes were grouped into three classes, so the models do not predict exact visual acuity values."
+      ],
+      "commentary": "The result that routine biometry images carry more information about vision than the standard numerical biometry values is the most interesting finding, and it comes almost for free since every cataract patient already has these images. The near-identical performance of three very different embedders suggests the signal is robust rather than model-specific. The weak discrimination of moderate gains is exactly where counselling is hardest, so the postoperative model is best read, as the authors say, as a proof of concept.",
+      "keywords": [
+        "Cataract Surgery",
+        "Visual Acuity Prediction",
+        "Foundation Model Embeddings",
+        "CLIP",
+        "DINOv2",
+        "Ophthalmic Imaging"
+      ]
+    },
+    "zh": {
+      "title": "利用预训练嵌入架构与机器学习方法从常规生物测量图像推断视力及术后结果：可行性研究",
+      "tldr": "将预训练视觉模型的嵌入应用于常规白内障生物测量图像后，推断当日视力的宏平均 AUC 约为 0.81，预测术后视力提升的效果较弱（约 0.65—0.68），但两者均优于仅使用常规数值生物测量参数的模型。",
+      "background": "白内障手术是全球最常见的手术之一。术前咨询的一大难题是，在致密白内障遮挡眼底或合并其他眼病时，如何估计患者的视力潜能。常规光学生物测量会生成标准化图像，但这些图像很少被用作诊断依据。",
+      "objective": "评估深度学习框架能否从常规生物测量图像中客观推断当日视力，并预测术后视力改善。",
+      "methodology": "这是一项在弗莱堡大学眼科医院开展的回顾性可行性研究，包含当日推断队列（15,025 只眼，7,619 名患者）和术后纵向队列（650 只眼，447 名患者）。研究使用三种预训练模型（OpenAI CLIP ViT-B/32、Meta DINOv2 ViT-S/14 和 YOLO11n-cls）从三类标准化 IOLMaster 700 图像中提取嵌入，再用六种采用类别均衡权重的经典机器学习分类器，将嵌入映射为当日最佳矫正视力的三个等级和术后视力提升的三个等级，并与基于数值生物测量参数的参照模型比较。",
+      "findings": [
+        "当日视力推断的留出集宏平均 AUC 分别为 0.814（DINOv2）、0.809（YOLO11n-cls）和 0.801（CLIP），准确率为 61.7%—63.7%，而多数类基线为 38.7%；不同嵌入模型之间的差异最多为 0.013 AUC。",
+        "低视力眼（小数视力 ≤0.30）的单类 AUC 为 0.898—0.901。",
+        "术后视力提升预测的宏平均 AUC 分别为 0.675、0.652 和 0.649，均高于随机水平；大幅提升最易识别（单类 AUC 0.742—0.789），中等提升则难以区分（0.537—0.589）。",
+        "仅使用数值生物测量参数的参照模型在两项任务中均表现更差（当日视力宏平均 AUC 0.608，术后提升 0.550）。"
+      ],
+      "contributions": [
+        "展示了如何将常规白内障诊疗中已有的图像重新用作诊断输入。",
+        "在专业临床影像任务中检验通用基础模型嵌入（CLIP、DINOv2）的表现。",
+        "同时使用大规模当日队列与纵向结局队列。"
+      ],
+      "limitations": [
+        "回顾性单中心设计限制了结论向其他医院和设备的推广；作者呼吁基于设备原始数据进行外部验证。",
+        "术后模型仅基于 650 只眼训练，作者明确表示它只是概念验证，尚不适用于个体化咨询。",
+        "结局被划分为三个等级，模型并不预测精确的视力数值。"
+      ],
+      "commentary": "最有意思的发现是：常规生物测量图像所包含的视力信息多于标准数值参数，而且几乎无需额外成本，因为每位白内障患者都会拍摄这些图像。三种差异很大的嵌入模型表现几乎相同，说明这一信号是稳健的，而非依赖特定模型。中等程度视力提升难以区分，而这恰恰是术前咨询最困难的地方，因此术后模型正如作者所说，宜视为概念验证。",
+      "keywords": [
+        "白内障手术",
+        "视力预测",
+        "基础模型嵌入",
+        "CLIP",
+        "DINOv2",
+        "眼科影像"
+      ]
+    },
+    "zh-hant": {
+      "title": "利用預訓練嵌入架構與機器學習方法從常規生物測量影像推論視力及術後結果：可行性研究",
+      "tldr": "將預訓練視覺模型的嵌入應用於常規白內障生物測量影像後，推論當日視力的巨觀平均 AUC 約為 0.81，預測術後視力提升的效果較弱（約 0.65—0.68），但兩者皆優於僅使用常規數值生物測量參數的模型。",
+      "background": "白內障手術是全球最常見的手術之一。術前諮詢的一大難題是，在緻密白內障遮蔽眼底或合併其他眼疾時，如何估計病人的視力潛能。常規光學生物測量會產生標準化影像，但這些影像很少被用作診斷依據。",
+      "objective": "評估深度學習架構能否從常規生物測量影像中客觀推論當日視力，並預測術後視力改善。",
+      "methodology": "這是一項於弗萊堡大學眼科醫院進行的回溯性可行性研究，包含當日推論世代（15,025 隻眼，7,619 名病人）與術後縱貫世代（650 隻眼，447 名病人）。研究以三種預訓練模型（OpenAI CLIP ViT-B/32、Meta DINOv2 ViT-S/14 與 YOLO11n-cls）從三類標準化 IOLMaster 700 影像中擷取嵌入，再以六種採用類別平衡權重的傳統機器學習分類器，將嵌入對應至當日最佳矯正視力的三個等級與術後視力提升的三個等級，並與基於數值生物測量參數的參照模型比較。",
+      "findings": [
+        "當日視力推論的保留集巨觀平均 AUC 分別為 0.814（DINOv2）、0.809（YOLO11n-cls）與 0.801（CLIP），準確率為 61.7%—63.7%，而多數類別基線為 38.7%；各嵌入模型之間的差異至多為 0.013 AUC。",
+        "低視力眼（小數視力 ≤0.30）的單一類別 AUC 為 0.898—0.901。",
+        "術後視力提升預測的巨觀平均 AUC 分別為 0.675、0.652 與 0.649，皆高於隨機水準；大幅提升最容易辨識（單一類別 AUC 0.742—0.789），中等提升則難以區分（0.537—0.589）。",
+        "僅使用數值生物測量參數的參照模型在兩項任務中表現皆較差（當日視力巨觀平均 AUC 0.608，術後提升 0.550）。"
+      ],
+      "contributions": [
+        "展示如何將常規白內障診療中既有的影像重新用作診斷輸入。",
+        "在專業臨床影像任務中檢驗通用基礎模型嵌入（CLIP、DINOv2）的表現。",
+        "同時使用大規模當日世代與縱貫結果世代。"
+      ],
+      "limitations": [
+        "回溯性單一中心設計限制了結論推廣至其他醫院與設備；作者呼籲以設備原始資料進行外部驗證。",
+        "術後模型僅以 650 隻眼訓練，作者明確表示其僅為概念驗證，尚不適用於個別諮詢。",
+        "結果被分為三個等級，模型並不預測精確的視力數值。"
+      ],
+      "commentary": "最有意思的發現是：常規生物測量影像所含的視力資訊多於標準數值參數，而且幾乎不需額外成本，因為每位白內障病人都會拍攝這些影像。三種差異甚大的嵌入模型表現幾乎相同，顯示此訊號穩健，而非仰賴特定模型。中等程度的視力提升難以區分，而這正是術前諮詢最困難之處，因此術後模型如作者所言，宜視為概念驗證。",
+      "keywords": [
+        "白內障手術",
+        "視力預測",
+        "基礎模型嵌入",
+        "CLIP",
+        "DINOv2",
+        "眼科影像"
+      ]
+    },
+    "ja": {
+      "title": "事前学習済み埋め込みアーキテクチャと機械学習手法を用いた日常的な生体計測画像からの視力および術後転帰の推定：実現可能性研究",
+      "tldr": "日常的な白内障の生体計測画像に事前学習済み視覚モデルの埋め込みを適用した結果、当日の視力はマクロ平均 AUC 約 0.81 で推定でき、術後の視力改善の予測はより弱い（約 0.65〜0.68）ものの、いずれも標準的な数値の生体計測値のみを用いたモデルを上回った。",
+      "background": "白内障手術は世界で最も多く行われている手術の一つである。術前の説明における大きな課題は、濃い白内障で眼底が見えない場合や他の眼疾患を併発している場合に、患者の視力の見込みを推定することである。日常的な光学式生体計測では標準化された画像が得られるが、診断の入力としてはほとんど活用されていない。",
+      "objective": "日常的な生体計測画像から、当日の視力を客観的に推定し、術後の視力改善を予測する深層学習の枠組みの実現可能性を評価すること。",
+      "methodology": "フライブルク大学眼科クリニックにおける後ろ向きの実現可能性研究で、当日推定コホート（15,025 眼、7,619 名）と術後縦断コホート（650 眼、447 名）を用いた。3 種類の標準化された IOLMaster 700 画像から、3 つの事前学習済みモデル（OpenAI CLIP ViT-B/32、Meta DINOv2 ViT-S/14、YOLO11n-cls）で高次元の埋め込みを抽出した。クラス重みを均衡させた 6 つの古典的機械学習分類器により、連結した埋め込みを当日の最良矯正視力の 3 クラスと術後の視力改善の 3 クラスに対応づけ、数値の生体計測パラメータに基づく参照モデルと比較した。",
+      "findings": [
+        "当日の視力推定では、ホールドアウトのマクロ平均 AUC は DINOv2 が 0.814、YOLO11n-cls が 0.809、CLIP が 0.801 で、正解率は 61.7〜63.7%（多数クラス予測は 38.7%）であった。埋め込みモデル間の差は最大 0.013 AUC であった。",
+        "低視力眼（小数視力 0.30 以下）は、クラス別 AUC 0.898〜0.901 で識別された。",
+        "術後の視力改善では、マクロ平均 AUC は 0.675、0.652、0.649 でいずれも偶然を上回った。大きな改善は最もよく識別された（クラス別 AUC 0.742〜0.789）が、中程度の改善は区別が難しかった（0.537〜0.589）。",
+        "数値の生体計測パラメータのみを用いた参照モデルは、両タスクとも画像モデルより劣った（当日視力のマクロ平均 AUC 0.608、術後改善 0.550）。"
+      ],
+      "contributions": [
+        "日常の白内障診療ですでに撮影されている画像を、診断の入力として再活用する方法を示した。",
+        "汎用の基盤モデルの埋め込み（CLIP、DINOv2）を専門的な臨床画像タスクで検証した。",
+        "大規模な当日コホートと縦断的な転帰コホートを併用した。"
+      ],
+      "limitations": [
+        "後ろ向き・単施設のデザインのため、他施設や他機器への一般化には限界があり、著者は機器の生データによる外部検証を求めている。",
+        "術後モデルはわずか 650 眼で学習されており、著者も述べるとおり概念実証にとどまり、個々の患者への説明にはまだ使えない。",
+        "転帰を 3 クラスに区分しており、モデルは正確な視力値を予測するものではない。"
+      ],
+      "commentary": "最も興味深いのは、日常的な生体計測画像に標準的な数値パラメータ以上の視力情報が含まれているという結果であり、白内障患者全員がすでにこれらの画像を撮影しているため、ほぼ追加コストなしで得られる。性質の大きく異なる 3 つの埋め込みモデルがほぼ同じ性能を示したことは、この信号が特定のモデルに依存しない頑健なものであることを示唆する。中程度の改善の識別が弱い点は、まさに術前説明が最も難しい部分であり、術後モデルは著者の言うとおり概念実証として読むのが適切である。",
+      "keywords": [
+        "白内障手術",
+        "視力予測",
+        "基盤モデルの埋め込み",
+        "CLIP",
+        "DINOv2",
+        "眼科画像"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T01:02:53+00:00"
+}

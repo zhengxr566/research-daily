@@ -1,0 +1,157 @@
+{
+  "id": "robust-site-selection-and-capacity-allocation-for-331b4840",
+  "title": "Robust Site Selection and Capacity Allocation for Solar-Based Green Hydrogen: A GIS–AHP, SMAA and Optimization Approach",
+  "authors": [
+    "Amira F. Eisa",
+    "Osama M. Irfan",
+    "Hanafy M. Omar"
+  ],
+  "venue": "Sustainability",
+  "published": "2026-12-02",
+  "doi": "10.3390/su182312313",
+  "url": "https://doi.org/10.3390/su182312313",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "geospatial"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.33,
+  "journal_h_index": 395,
+  "abstract_source": "Sites for solar-based green hydrogen production are usually selected by combining geographic information systems with multi-criteria decision analysis, but the stability of the rankings and their link to cost and to national production targets are rarely examined. A GIS–analytic hierarchy process (AHP) assessment of Saudi Arabia is extended with continuous value functions, objective and hybrid weights, alternative aggregation methods, stochastic multicriteria acceptability analysis (SMAA), a levelized cost of hydrogen (LCOH) model, and a multi-objective allocation of the national targets, with water security and ecosystem protection as primary sustainability criteria. Suitability is highest along the Red Sea coast; among fourteen hubs, Yanbu ranks first in all nine weight-sensitivity scenarios and in 78.2% of the SMAA samples near the AHP weights. The base-case LCOH ranges from 6.46 to 7.29 USD/kg and is governed mainly by the solar resource and the electrolyser cost, whereas suitability is governed by water access and environmental protection; the two rankings are weakly related. At the same suitability, and assuming 500 km2 of developable land per hub, exact optimization lowers the average cost of supplying 2.9 Mt/yr by 0.32 USD/kg (4.6%) compared with a rank-based allocation. The results support siting and capacity planning for the national roadmap.",
+  "analysis": {
+    "en": {
+      "title": "Robust Site Selection and Capacity Allocation for Solar-Based Green Hydrogen: A GIS–AHP, SMAA and Optimization Approach",
+      "tldr": "Extending a GIS–AHP siting study of solar green hydrogen in Saudi Arabia with uncertainty analysis, cost modelling and optimisation, the study finds Yanbu ranks first in every weight scenario, and that optimised allocation cuts the average supply cost of the national target by 4.6%.",
+      "background": "Sites for solar-based green hydrogen are usually chosen by combining GIS with multi-criteria decision analysis, but the stability of the rankings and their link to production cost and national targets are rarely examined.",
+      "objective": "To test how robust green hydrogen site rankings in Saudi Arabia are, relate them to the levelised cost of hydrogen, and allocate national production targets across hubs.",
+      "methodology": "A GIS–analytic hierarchy process (AHP) assessment was extended with continuous value functions, objective and hybrid weights, alternative aggregation methods, stochastic multicriteria acceptability analysis (SMAA), a levelised cost of hydrogen (LCOH) model and a multi-objective allocation of national targets. Water security and ecosystem protection were treated as primary sustainability criteria.",
+      "findings": [
+        "Suitability is highest along the Red Sea coast; among 14 hubs, Yanbu ranks first in all nine weight-sensitivity scenarios and in 78.2% of SMAA samples near the AHP weights.",
+        "Base-case LCOH ranges from 6.46 to 7.29 USD/kg and is driven mainly by solar resource and electrolyser cost.",
+        "Suitability is driven by water access and environmental protection, so the suitability and cost rankings are only weakly related.",
+        "Assuming 500 km² of developable land per hub, exact optimisation lowers the average cost of supplying 2.9 Mt/yr by 0.32 USD/kg (4.6%) compared with rank-based allocation."
+      ],
+      "contributions": [
+        "Adds robustness testing (sensitivity scenarios and SMAA) to standard GIS–AHP siting.",
+        "Links spatial suitability to production cost and national capacity targets in one framework.",
+        "Shows that ranking by suitability alone can misallocate capacity relative to cost."
+      ],
+      "limitations": [
+        "Likely: cost results depend on assumed electrolyser costs and financing conditions, which are changing fast.",
+        "The 500 km² developable land per hub is an assumption that shapes the allocation result.",
+        "Likely: infrastructure such as pipelines, ports and grid connections may be simplified in the cost model."
+      ],
+      "commentary": "The weak link between the 'best' sites by suitability and by cost is the key insight: picking sites on sustainability criteria and then hoping costs follow can be expensive. The robustness of Yanbu's ranking gives planners a defensible starting point, while the 4.6% saving from optimisation is a reminder that how capacity is split across hubs matters as much as which hubs are chosen.",
+      "keywords": [
+        "Green Hydrogen",
+        "Site Selection",
+        "GIS-AHP",
+        "SMAA",
+        "Levelized Cost of Hydrogen",
+        "Saudi Arabia"
+      ]
+    },
+    "zh": {
+      "title": "光伏绿氢的稳健选址与产能配置：GIS–AHP、SMAA 与优化方法",
+      "tldr": "研究在沙特阿拉伯光伏绿氢 GIS–AHP 选址评估的基础上加入不确定性分析、成本模型和优化，发现延布在所有权重情景中均排名第一，且优化配置可使实现国家目标的平均供氢成本降低 4.6%。",
+      "background": "光伏绿氢生产选址通常将 GIS 与多准则决策分析结合，但排名的稳定性及其与生产成本、国家目标之间的关系很少被检验。",
+      "objective": "检验沙特阿拉伯绿氢选址排名的稳健性，将其与平准化制氢成本相联系，并在各枢纽之间分配国家生产目标。",
+      "methodology": "研究在 GIS–层次分析法（AHP）评估的基础上，引入连续价值函数、客观权重与混合权重、多种聚合方法、随机多准则可接受性分析（SMAA）、平准化制氢成本（LCOH）模型，以及国家目标的多目标配置。水资源安全和生态保护被列为首要可持续性准则。",
+      "findings": [
+        "红海沿岸适宜性最高；在 14 个枢纽中，延布在全部 9 种权重敏感性情景中均排名第一，并在 AHP 权重附近 78.2% 的 SMAA 样本中排名第一。",
+        "基准情景下 LCOH 为 6.46—7.29 美元/千克，主要取决于太阳能资源和电解槽成本。",
+        "适宜性主要取决于水源获取和环境保护，因此适宜性排名与成本排名之间相关性较弱。",
+        "假设每个枢纽有 500 平方公里可开发土地，与按排名配置相比，精确优化可使年供应 290 万吨的平均成本降低 0.32 美元/千克（4.6%）。"
+      ],
+      "contributions": [
+        "在常规 GIS–AHP 选址中加入稳健性检验（敏感性情景与 SMAA）。",
+        "在同一框架中将空间适宜性与生产成本、国家产能目标联系起来。",
+        "表明仅按适宜性排名分配产能，可能在成本上造成错配。"
+      ],
+      "limitations": [
+        "推测：成本结果取决于假定的电解槽成本与融资条件，而这些正在快速变化。",
+        "每个枢纽 500 平方公里可开发土地是一个影响配置结果的假设。",
+        "推测：成本模型可能简化了管道、港口和电网接入等基础设施。"
+      ],
+      "commentary": "按适宜性和按成本选出的“最佳”地点相关性较弱，这是本文的关键洞见：先按可持续性准则选址、再寄望成本随之合理，可能代价高昂。延布排名的稳健性为规划者提供了可靠的起点，而优化带来的 4.6% 成本节约则提醒我们，产能如何在各枢纽间分配与选择哪些枢纽同样重要。",
+      "keywords": [
+        "绿氢",
+        "选址",
+        "GIS-AHP",
+        "SMAA",
+        "平准化制氢成本",
+        "沙特阿拉伯"
+      ]
+    },
+    "zh-hant": {
+      "title": "太陽能綠氫的穩健選址與產能配置：GIS–AHP、SMAA 與最佳化方法",
+      "tldr": "研究在沙烏地阿拉伯太陽能綠氫 GIS–AHP 選址評估的基礎上加入不確定性分析、成本模型與最佳化，發現延布在所有權重情境中皆排名第一，且最佳化配置可使達成國家目標的平均供氫成本降低 4.6%。",
+      "background": "太陽能綠氫生產選址通常結合 GIS 與多準則決策分析，但排名的穩定性及其與生產成本、國家目標的關係鮮少受到檢驗。",
+      "objective": "檢驗沙烏地阿拉伯綠氫選址排名的穩健性，將其與均化產氫成本相連結，並在各樞紐之間分配國家生產目標。",
+      "methodology": "研究在 GIS–層級分析法（AHP）評估的基礎上，加入連續價值函數、客觀權重與混合權重、多種彙整方法、隨機多準則可接受性分析（SMAA）、均化產氫成本（LCOH）模型，以及國家目標的多目標配置。水資源安全與生態保護被列為首要永續準則。",
+      "findings": [
+        "紅海沿岸適宜性最高；在 14 個樞紐中，延布在全部 9 種權重敏感性情境中皆排名第一，並在 AHP 權重附近 78.2% 的 SMAA 樣本中排名第一。",
+        "基準情境的 LCOH 為每公斤 6.46—7.29 美元，主要取決於太陽能資源與電解槽成本。",
+        "適宜性主要取決於水源取得與環境保護，因此適宜性排名與成本排名之間的關聯較弱。",
+        "假設每個樞紐有 500 平方公里可開發土地，相較於依排名配置，精確最佳化可使年供應 290 萬公噸的平均成本降低每公斤 0.32 美元（4.6%）。"
+      ],
+      "contributions": [
+        "在常規 GIS–AHP 選址中加入穩健性檢驗（敏感性情境與 SMAA）。",
+        "在同一架構中連結空間適宜性、生產成本與國家產能目標。",
+        "顯示僅依適宜性排名分配產能，可能在成本上造成錯置。"
+      ],
+      "limitations": [
+        "推測：成本結果取決於假定的電解槽成本與融資條件，而這些正快速變化。",
+        "每個樞紐 500 平方公里可開發土地是會影響配置結果的假設。",
+        "推測：成本模型可能簡化了管線、港口與電網併聯等基礎設施。"
+      ],
+      "commentary": "依適宜性與依成本選出的「最佳」地點關聯薄弱，是本文的關鍵洞見：先依永續準則選址、再期望成本隨之合理，可能代價高昂。延布排名的穩健性為規劃者提供可靠的起點，而最佳化帶來的 4.6% 成本節省則提醒我們，產能如何在各樞紐間分配與選擇哪些樞紐同樣重要。",
+      "keywords": [
+        "綠氫",
+        "選址",
+        "GIS-AHP",
+        "SMAA",
+        "均化產氫成本",
+        "沙烏地阿拉伯"
+      ]
+    },
+    "ja": {
+      "title": "太陽光グリーン水素の頑健な立地選定と生産能力配分：GIS–AHP、SMAA、最適化によるアプローチ",
+      "tldr": "サウジアラビアの太陽光グリーン水素に関する GIS–AHP 立地評価に不確実性分析、コストモデル、最適化を加えた結果、ヤンブーはすべての重みシナリオで 1 位となり、最適化した配分により国家目標の平均供給コストが 4.6% 低下することが示された。",
+      "background": "太陽光を用いたグリーン水素製造の立地は、通常 GIS と多基準意思決定分析を組み合わせて選定されるが、順位の安定性や、生産コスト・国家目標との関係はほとんど検討されていない。",
+      "objective": "サウジアラビアにおけるグリーン水素の立地順位の頑健性を検証し、水素の均等化コストと関連づけ、国家の生産目標を各拠点に配分すること。",
+      "methodology": "GIS–階層分析法（AHP）による評価を、連続価値関数、客観的・ハイブリッドな重み、代替的な集計方法、確率的多基準受容性分析（SMAA）、水素の均等化コスト（LCOH）モデル、国家目標の多目的配分で拡張した。水資源の安全保障と生態系の保護を主要な持続可能性基準とした。",
+      "findings": [
+        "適性は紅海沿岸で最も高く、14 の拠点のうちヤンブーは 9 通りの重み感度シナリオすべてで 1 位となり、AHP の重み付近の SMAA サンプルの 78.2% でも 1 位となった。",
+        "基準ケースの LCOH は 6.46〜7.29 USD/kg で、主に日射資源と電解槽のコストに左右される。",
+        "適性は主に水へのアクセスと環境保護に左右されるため、適性の順位とコストの順位の関連は弱い。",
+        "拠点あたり 500 km² の開発可能地を仮定すると、厳密な最適化により、年間 290 万 t の供給の平均コストは順位に基づく配分より 0.32 USD/kg（4.6%）低くなる。"
+      ],
+      "contributions": [
+        "標準的な GIS–AHP による立地選定に頑健性の検証（感度シナリオと SMAA）を加えた。",
+        "空間的適性を生産コストおよび国家の生産能力目標と一つの枠組みで結びつけた。",
+        "適性の順位だけで生産能力を配分すると、コスト面で非効率な配分になりうることを示した。"
+      ],
+      "limitations": [
+        "推定：コストの結果は、急速に変化している電解槽コストと資金調達条件の仮定に依存する。",
+        "拠点あたり 500 km² の開発可能地は配分結果を左右する仮定である。",
+        "推定：コストモデルでは、パイプライン、港湾、送電網接続などのインフラが簡略化されている可能性がある。"
+      ],
+      "commentary": "適性で選んだ「最良」の立地とコストで選んだ立地の関連が弱いことが重要な知見である。持続可能性の基準で立地を選び、コストが後からついてくることを期待するのは高くつきうる。ヤンブーの順位の頑健性は計画者にとって根拠のある出発点となり、最適化による 4.6% のコスト削減は、どの拠点を選ぶかと同じくらい、生産能力を拠点間でどう配分するかが重要であることを示している。",
+      "keywords": [
+        "グリーン水素",
+        "立地選定",
+        "GIS-AHP",
+        "SMAA",
+        "水素の均等化コスト",
+        "サウジアラビア"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T01:02:53+00:00"
+}

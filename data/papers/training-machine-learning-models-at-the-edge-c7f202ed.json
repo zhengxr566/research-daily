@@ -1,0 +1,157 @@
+{
+  "id": "training-machine-learning-models-at-the-edge-c7f202ed",
+  "title": "Training Machine Learning Models at the Edge: A Survey",
+  "authors": [
+    "Aymen Rayane Khouas",
+    "Mohamed Reda Bouadjenek",
+    "Hakim Hacid",
+    "Sunil Aryal"
+  ],
+  "venue": "ACM Transactions on Intelligent Systems and Technology",
+  "published": "2026-12-02",
+  "doi": "10.1145/3848509",
+  "url": "https://doi.org/10.1145/3848509",
+  "pdf_url": "https://doi.org/10.1145/3848509",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W4392539763",
+    "s2": "268247434"
+  },
+  "topics": [
+    "ai-research"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 44,
+  "open_access": true,
+  "journal_impact": 23.06,
+  "journal_h_index": 115,
+  "abstract_source": "Edge computing has gained significant traction in recent years, promising enhanced efficiency by integrating artificial intelligence capabilities at the edge. While the focus has primarily been on the deployment and inference of Machine Learning (ML) models at the edge, the training aspect remains less explored. This survey explores the concept of edge learning, specifically the optimization of ML model training at the edge. The objective is to comprehensively explore diverse approaches and methodologies in edge learning, synthesize existing knowledge, identify challenges, and highlight future trends. Utilizing Scopus and Web of Science advanced search, relevant literature on edge learning was identified, revealing a concentration of research efforts in distributed learning methods, particularly federated learning. This survey further provides a guideline for comparing techniques used to optimize ML for edge learning, along with an exploration of the different frameworks, libraries, and simulation tools available. In doing so, the article contributes to a holistic understanding of the current landscape and future directions in the intersection of edge computing and ML, paving the way for informed comparisons between optimization methods and techniques designed for training at the edge.",
+  "analysis": {
+    "en": {
+      "title": "Training Machine Learning Models at the Edge: A Survey",
+      "tldr": "Reviewing literature from Scopus and Web of Science on training (not just running) machine learning models on edge devices, this survey finds research concentrated on distributed methods, especially federated learning, and offers a guide to optimisation techniques, frameworks and simulation tools.",
+      "background": "Edge computing promises efficiency gains by bringing AI closer to where data are produced. Work so far has focused mainly on deploying and running trained models at the edge, while training at the edge has received less attention.",
+      "objective": "To survey approaches to edge learning, specifically optimising machine learning model training at the edge, synthesise existing knowledge, identify challenges and highlight future trends.",
+      "methodology": "A literature survey based on advanced searches of Scopus and Web of Science. The authors classify approaches, compare optimisation techniques for edge training and review available frameworks, libraries and simulation tools. The abstract does not state how many studies were included.",
+      "findings": [
+        "Research on edge learning is concentrated in distributed learning methods, particularly federated learning.",
+        "The survey provides a guideline for comparing techniques used to optimise ML training at the edge.",
+        "It catalogues frameworks, libraries and simulation tools available for edge learning research."
+      ],
+      "contributions": [
+        "Focuses specifically on training at the edge, a less-covered side of edge AI.",
+        "Offers a structured comparison guideline for optimisation methods.",
+        "Collects practical tooling (frameworks, libraries, simulators) in one place."
+      ],
+      "limitations": [
+        "The abstract does not report the number of studies or the time span covered.",
+        "Likely: the dominance of federated learning in the literature may leave other on-device training approaches less thoroughly covered.",
+        "As a survey, it does not provide new experimental benchmarks across methods."
+      ],
+      "commentary": "Training on edge devices matters for privacy and for systems that must adapt locally, such as roadside sensors or vehicles. The survey's practical value is likely to lie in its tooling overview and comparison guideline; readers seeking the latest on adapting large models on devices should check how far the coverage extends.",
+      "keywords": [
+        "Edge Computing",
+        "Edge Learning",
+        "Federated Learning",
+        "On-Device Training",
+        "Distributed Learning",
+        "Survey"
+      ]
+    },
+    "zh": {
+      "title": "在边缘端训练机器学习模型：综述",
+      "tldr": "该综述基于 Scopus 和 Web of Science 的文献，聚焦于在边缘设备上训练（而不仅是运行）机器学习模型，发现研究集中于分布式方法，尤其是联邦学习，并提供了优化技术、框架与仿真工具的比较指南。",
+      "background": "边缘计算通过将 AI 部署到更靠近数据产生的位置，有望提升效率。迄今的研究主要关注在边缘端部署和运行已训练好的模型，而在边缘端进行训练则较少被探讨。",
+      "objective": "综述边缘学习——即在边缘端优化机器学习模型训练——的各种方法，整合现有知识，识别挑战并指出未来趋势。",
+      "methodology": "这是一篇基于 Scopus 和 Web of Science 高级检索的文献综述。作者对方法进行分类，比较边缘训练的优化技术，并梳理可用的框架、库和仿真工具。摘要未说明纳入的研究数量。",
+      "findings": [
+        "边缘学习研究集中于分布式学习方法，尤其是联邦学习。",
+        "综述提供了一份比较边缘端机器学习训练优化技术的指南。",
+        "梳理了可用于边缘学习研究的框架、库和仿真工具。"
+      ],
+      "contributions": [
+        "专门聚焦于边缘端训练这一边缘 AI 中较少被覆盖的方面。",
+        "为优化方法提供结构化的比较指南。",
+        "将实用工具（框架、库、仿真器）汇集于一处。"
+      ],
+      "limitations": [
+        "摘要未报告纳入的研究数量和覆盖的时间范围。",
+        "推测：联邦学习在文献中占主导，其他设备端训练方法可能覆盖不够充分。",
+        "作为综述，本文未提供各方法之间新的实验基准。"
+      ],
+      "commentary": "在边缘设备上训练模型，对隐私保护以及需要本地自适应的系统（如路侧传感器或车辆）都很重要。该综述的实际价值可能主要在于工具概览和比较指南；希望了解设备端大模型适配最新进展的读者，应确认其覆盖范围。",
+      "keywords": [
+        "边缘计算",
+        "边缘学习",
+        "联邦学习",
+        "设备端训练",
+        "分布式学习",
+        "综述"
+      ]
+    },
+    "zh-hant": {
+      "title": "在邊緣端訓練機器學習模型：綜述",
+      "tldr": "這篇綜述以 Scopus 與 Web of Science 的文獻為基礎，聚焦於在邊緣裝置上訓練（而不僅是執行）機器學習模型，發現研究集中於分散式方法，尤其是聯邦學習，並提供最佳化技術、框架與模擬工具的比較指南。",
+      "background": "邊緣運算透過將 AI 部署到更接近資料產生之處，可望提升效率。迄今研究多聚焦於在邊緣端部署與執行已訓練好的模型，在邊緣端進行訓練則較少被探討。",
+      "objective": "綜述邊緣學習——即在邊緣端最佳化機器學習模型訓練——的各種方法，整合現有知識，辨識挑戰並指出未來趨勢。",
+      "methodology": "這是一篇以 Scopus 與 Web of Science 進階檢索為基礎的文獻綜述。作者將方法分類，比較邊緣訓練的最佳化技術，並整理可用的框架、函式庫與模擬工具。摘要未說明納入的研究數量。",
+      "findings": [
+        "邊緣學習研究集中於分散式學習方法，尤其是聯邦學習。",
+        "綜述提供一份比較邊緣端機器學習訓練最佳化技術的指南。",
+        "整理了可用於邊緣學習研究的框架、函式庫與模擬工具。"
+      ],
+      "contributions": [
+        "專門聚焦於邊緣端訓練這個邊緣 AI 中較少被涵蓋的面向。",
+        "為最佳化方法提供結構化的比較指南。",
+        "將實用工具（框架、函式庫、模擬器）彙整於一處。"
+      ],
+      "limitations": [
+        "摘要未報告納入的研究數量與涵蓋的時間範圍。",
+        "推測：聯邦學習在文獻中占主導，其他裝置端訓練方法可能涵蓋不足。",
+        "作為綜述，本文未提供各方法之間新的實驗基準。"
+      ],
+      "commentary": "在邊緣裝置上訓練模型，對隱私保護以及需要在地調適的系統（如路側感測器或車輛）都很重要。這篇綜述的實際價值可能主要在於工具概覽與比較指南；想了解裝置端大型模型調適最新進展的讀者，應確認其涵蓋範圍。",
+      "keywords": [
+        "邊緣運算",
+        "邊緣學習",
+        "聯邦學習",
+        "裝置端訓練",
+        "分散式學習",
+        "綜述"
+      ]
+    },
+    "ja": {
+      "title": "エッジにおける機械学習モデルの学習：サーベイ",
+      "tldr": "Scopus と Web of Science の文献をもとに、エッジデバイス上での機械学習モデルの（推論だけでなく）学習を扱ったサーベイであり、研究が分散学習、特に連合学習に集中していることを示し、最適化手法、フレームワーク、シミュレーションツールの比較指針を提供している。",
+      "background": "エッジコンピューティングは、データが生成される場所の近くに AI を置くことで効率の向上が期待されている。これまでの研究は主に学習済みモデルのエッジへの展開と推論に焦点を当てており、エッジでの学習はあまり検討されていない。",
+      "objective": "エッジ学習、すなわちエッジにおける機械学習モデルの学習の最適化に関するさまざまなアプローチを概観し、既存の知見を統合して課題と今後の動向を示すこと。",
+      "methodology": "Scopus と Web of Science の詳細検索に基づく文献サーベイである。アプローチを分類し、エッジ学習の最適化手法を比較するとともに、利用可能なフレームワーク、ライブラリ、シミュレーションツールを整理した。対象研究の数は抄録に記載されていない。",
+      "findings": [
+        "エッジ学習の研究は分散学習手法、特に連合学習に集中している。",
+        "エッジでの機械学習の学習を最適化する手法を比較するための指針を示した。",
+        "エッジ学習の研究に利用できるフレームワーク、ライブラリ、シミュレーションツールを整理した。"
+      ],
+      "contributions": [
+        "エッジ AI の中で扱われることの少ない、エッジでの学習に焦点を絞った。",
+        "最適化手法を比較するための体系的な指針を示した。",
+        "実用的なツール（フレームワーク、ライブラリ、シミュレータ）を一か所にまとめた。"
+      ],
+      "limitations": [
+        "抄録には対象研究の数や対象期間が示されていない。",
+        "推定：文献で連合学習が主流であるため、他のデバイス上学習の手法の扱いが手薄になっている可能性がある。",
+        "サーベイであるため、手法間の新たな実験的ベンチマークは示されていない。"
+      ],
+      "commentary": "エッジデバイスでの学習は、プライバシーの確保や、路側センサーや車両のように現地で適応する必要があるシステムにとって重要である。本サーベイの実用的な価値は主にツールの概観と比較指針にあると考えられる。デバイス上での大規模モデルの適応に関する最新動向を求める読者は、どこまでが対象範囲かを確認する必要がある。",
+      "keywords": [
+        "エッジコンピューティング",
+        "エッジ学習",
+        "連合学習",
+        "デバイス上学習",
+        "分散学習",
+        "サーベイ"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T01:02:53+00:00"
+}

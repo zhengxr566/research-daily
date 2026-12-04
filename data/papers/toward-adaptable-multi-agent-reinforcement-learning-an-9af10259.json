@@ -1,0 +1,162 @@
+{
+  "id": "toward-adaptable-multi-agent-reinforcement-learning-an-9af10259",
+  "title": "Toward adaptable multi-agent reinforcement learning: an assumption-aware review",
+  "authors": [
+    "Siyi Hu",
+    "Mohamad Abdul Hady",
+    "Jianglin Qiao",
+    "Jimmy Cao",
+    "Mahardhika Pratama",
+    "Ryszard Kowalczyk"
+  ],
+  "venue": "Artificial Intelligence Review",
+  "published": "2026-12-02",
+  "doi": "10.1007/s10462-026-11775-4",
+  "url": "https://doi.org/10.1007/s10462-026-11775-4",
+  "pdf_url": "https://doi.org/10.1007/s10462-026-11775-4",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W4414738417"
+  },
+  "topics": [
+    "ai-research"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 5,
+  "open_access": true,
+  "journal_impact": 35.16,
+  "journal_h_index": 239,
+  "abstract_source": "Multi-Agent Reinforcement Learning (MARL) has achieved strong performance in simulated benchmarks, yet real deployments often violate the assumptions under which algorithms are designed and evaluated. Agent populations may change, objectives may shift, centralized information may be unavailable, execution may become asynchronous, and partner policies may be unfamiliar. Existing surveys discuss related desiderata such as scalability, robustness, generalization, and transferability, but these terms often refer to different objects of analysis and different kinds of distributional or structural shift. This survey proposes adaptability as an assumption-aware taxonomy for organizing these shifts, rather than as a universal requirement that every MARL algorithm should succeed in every setting. We distinguish three complementary perspectives: learning adaptability, which concerns the applicability of learning paradigms under changed training or system assumptions; policy adaptability, which concerns the reuse or adaptation of learned policies under deployment-time changes; and scenario design for adaptability, which concerns how scenarios supply learning experience and expose controlled shifts for evaluation. By separating what changes, when the change occurs, what adaptation is allowed, and what success means, the framework clarifies how established concepts fit together and identifies where current MARL evaluation remains underspecified.",
+  "analysis": {
+    "en": {
+      "title": "Toward adaptable multi-agent reinforcement learning: an assumption-aware review",
+      "tldr": "This review proposes 'adaptability' as an assumption-aware taxonomy for multi-agent reinforcement learning, separating learning adaptability, policy adaptability and scenario design to clarify how algorithms cope when real deployments break their design assumptions.",
+      "background": "Multi-agent reinforcement learning (MARL) performs well on simulated benchmarks, but real deployments often violate design assumptions: agent populations change, objectives shift, centralised information disappears, execution becomes asynchronous and partners behave unfamiliarly. Existing surveys use terms such as scalability, robustness and generalisation inconsistently.",
+      "objective": "To organise the different kinds of shift that MARL systems face into a coherent, assumption-aware framework, and to identify where current evaluation is underspecified.",
+      "methodology": "A conceptual review that proposes adaptability as a taxonomy rather than a universal requirement. It distinguishes three perspectives (learning adaptability, policy adaptability and scenario design for adaptability) and characterises each shift by what changes, when it occurs, what adaptation is allowed and what success means.",
+      "findings": [
+        "Learning adaptability concerns whether learning paradigms still apply when training or system assumptions change.",
+        "Policy adaptability concerns reusing or adapting learned policies under changes at deployment time.",
+        "Scenario design for adaptability concerns how environments supply learning experience and expose controlled shifts for evaluation.",
+        "Separating the four questions (what changes, when, what adaptation is allowed, what counts as success) shows where current MARL evaluation remains underspecified."
+      ],
+      "contributions": [
+        "Unifies scattered concepts such as scalability, robustness, generalisation and transferability under one framework.",
+        "Frames adaptability as assumption-aware rather than as a universal goal every algorithm must meet.",
+        "Highlights evaluation gaps that matter for real-world deployment."
+      ],
+      "limitations": [
+        "The paper is a taxonomy and review; it does not provide new algorithms or empirical benchmarks.",
+        "Likely: the value of the framework depends on whether the community adopts it for benchmark design.",
+        "The abstract does not state how many works were reviewed."
+      ],
+      "commentary": "The core point is sound and overdue: claims that an MARL method 'generalises' or is 'robust' are hard to compare when they refer to different kinds of change. A shared vocabulary of what changes, when and what adaptation is permitted could make benchmark results more meaningful, which matters for applications such as traffic signal control or fleet coordination, where deployment conditions rarely match training.",
+      "keywords": [
+        "Multi-Agent Reinforcement Learning",
+        "Adaptability",
+        "Generalization",
+        "Robustness",
+        "Taxonomy",
+        "Review"
+      ]
+    },
+    "zh": {
+      "title": "迈向可适应的多智能体强化学习：一篇关注假设的综述",
+      "tldr": "该综述将“适应性”作为一种关注假设的分类框架，区分学习适应性、策略适应性和场景设计三个视角，以厘清当实际部署打破设计假设时，多智能体强化学习算法如何应对。",
+      "background": "多智能体强化学习（MARL）在模拟基准中表现出色，但实际部署往往违背算法的设计假设：智能体数量会变化、目标会转移、集中式信息不可用、执行变为异步、合作伙伴的策略陌生。现有综述对可扩展性、鲁棒性和泛化等术语的使用并不一致。",
+      "objective": "将 MARL 系统面临的各类变化纳入一个连贯、关注假设的框架，并指出当前评估中定义不清之处。",
+      "methodology": "这是一篇概念性综述，将适应性作为一种分类框架，而非所有算法都必须满足的普遍要求。它区分三个视角——学习适应性、策略适应性和面向适应性的场景设计，并从“什么在变化、何时变化、允许何种适应、何为成功”四个方面刻画各类变化。",
+      "findings": [
+        "学习适应性关注在训练或系统假设改变时，学习范式是否仍然适用。",
+        "策略适应性关注在部署阶段发生变化时，已学策略的复用或调整。",
+        "面向适应性的场景设计关注环境如何提供学习经验，并为评估引入可控的变化。",
+        "将四个问题（变化什么、何时变化、允许何种适应、何为成功）分开，可以看出当前 MARL 评估中仍定义不清的地方。"
+      ],
+      "contributions": [
+        "将可扩展性、鲁棒性、泛化性和可迁移性等分散概念统一到一个框架中。",
+        "把适应性界定为关注假设的概念，而非每个算法都必须达到的普遍目标。",
+        "指出了对实际部署至关重要的评估空白。"
+      ],
+      "limitations": [
+        "本文为分类框架与综述，未提出新算法或实证基准。",
+        "推测：该框架的价值取决于研究社区是否将其用于基准设计。",
+        "摘要未说明综述涵盖的文献数量。"
+      ],
+      "commentary": "核心观点合理且早该提出：当“泛化”或“鲁棒”指的是不同类型的变化时，各种 MARL 方法的说法就难以比较。一套关于“变化什么、何时变化、允许何种适应”的共同语汇，能让基准结果更有意义；这对交通信号控制、车队协同等部署条件很少与训练一致的应用尤其重要。",
+      "keywords": [
+        "多智能体强化学习",
+        "适应性",
+        "泛化",
+        "鲁棒性",
+        "分类体系",
+        "综述"
+      ]
+    },
+    "zh-hant": {
+      "title": "邁向可調適的多智能體強化學習：一篇關注假設的綜述",
+      "tldr": "這篇綜述將「調適性」作為一種關注假設的分類架構，區分學習調適性、策略調適性與情境設計三個觀點，以釐清當實際部署打破設計假設時，多智能體強化學習演算法如何因應。",
+      "background": "多智能體強化學習（MARL）在模擬基準中表現優異，但實際部署往往違反演算法的設計假設：智能體數量改變、目標轉移、集中式資訊無法取得、執行變為非同步、合作夥伴的策略陌生。現有綜述對可擴展性、穩健性與泛化等用語的使用並不一致。",
+      "objective": "將 MARL 系統面臨的各類變化納入一個連貫且關注假設的架構，並指出當前評估中定義不清之處。",
+      "methodology": "這是一篇概念性綜述，將調適性作為分類架構，而非所有演算法都必須滿足的普遍要求。它區分三個觀點——學習調適性、策略調適性與面向調適性的情境設計，並從「什麼在改變、何時改變、允許何種調適、何謂成功」四個面向描述各類變化。",
+      "findings": [
+        "學習調適性關注在訓練或系統假設改變時，學習範式是否仍然適用。",
+        "策略調適性關注在部署階段發生變化時，已學得策略的重用或調整。",
+        "面向調適性的情境設計關注環境如何提供學習經驗，並為評估引入可控的變化。",
+        "將四個問題（改變什麼、何時改變、允許何種調適、何謂成功）分開，可看出當前 MARL 評估中仍定義不清之處。"
+      ],
+      "contributions": [
+        "將可擴展性、穩健性、泛化與可遷移性等分散概念整合於單一架構。",
+        "將調適性界定為關注假設的概念，而非每個演算法都必須達成的普遍目標。",
+        "指出對實際部署至關重要的評估缺口。"
+      ],
+      "limitations": [
+        "本文為分類架構與綜述，未提出新演算法或實證基準。",
+        "推測：此架構的價值取決於研究社群是否將其用於基準設計。",
+        "摘要未說明綜述涵蓋的文獻數量。"
+      ],
+      "commentary": "核心觀點合理且早該提出：當「泛化」或「穩健」指涉不同類型的變化時，各種 MARL 方法的主張便難以比較。一套關於「改變什麼、何時改變、允許何種調適」的共同語彙，能讓基準結果更有意義；這對交通號誌控制、車隊協同等部署條件鮮少與訓練一致的應用尤其重要。",
+      "keywords": [
+        "多智能體強化學習",
+        "調適性",
+        "泛化",
+        "穩健性",
+        "分類體系",
+        "綜述"
+      ]
+    },
+    "ja": {
+      "title": "適応可能なマルチエージェント強化学習に向けて：前提を意識したレビュー",
+      "tldr": "マルチエージェント強化学習について、「適応性」を前提を意識した分類体系として提案し、学習の適応性、方策の適応性、シナリオ設計を区別することで、実運用が設計上の前提を崩したときにアルゴリズムがどう対処するかを整理したレビューである。",
+      "background": "マルチエージェント強化学習（MARL）はシミュレーションのベンチマークでは高い性能を示すが、実運用ではエージェント数の変化、目的の移行、集中的な情報の欠如、非同期な実行、なじみのない相手の方策など、設計上の前提がしばしば崩れる。既存のサーベイでは、スケーラビリティ、頑健性、汎化といった用語が一貫せずに使われている。",
+      "objective": "MARL システムが直面するさまざまな変化を、前提を意識した一貫した枠組みに整理し、現在の評価で定義が不十分な点を明らかにすること。",
+      "methodology": "適応性を、すべてのアルゴリズムが満たすべき普遍的な要件ではなく分類体系として提案する概念的レビューである。学習の適応性、方策の適応性、適応性のためのシナリオ設計という 3 つの視点を区別し、各変化を「何が変わるか、いつ変わるか、どのような適応が許されるか、何をもって成功とするか」の観点から特徴づけた。",
+      "findings": [
+        "学習の適応性は、学習や系の前提が変わったときに学習パラダイムが引き続き適用できるかに関わる。",
+        "方策の適応性は、運用時の変化の下で学習済み方策を再利用・適応させることに関わる。",
+        "適応性のためのシナリオ設計は、環境が学習経験をどう提供し、評価のために制御された変化をどう与えるかに関わる。",
+        "4 つの問い（何が、いつ変わるか、許される適応、成功の定義）を分けることで、現在の MARL の評価で定義が不十分な点が明確になる。"
+      ],
+      "contributions": [
+        "スケーラビリティ、頑健性、汎化、転移可能性など分散していた概念を一つの枠組みに統合した。",
+        "適応性を、すべてのアルゴリズムが達成すべき普遍的な目標ではなく、前提を意識した概念として位置づけた。",
+        "実運用にとって重要な評価上の空白を指摘した。"
+      ],
+      "limitations": [
+        "本論文は分類体系とレビューであり、新しいアルゴリズムや実証的なベンチマークは示していない。",
+        "推定：枠組みの価値は、研究コミュニティがベンチマーク設計にこれを採用するかどうかに左右される。",
+        "対象とした文献の数は抄録に記載されていない。"
+      ],
+      "commentary": "中心となる主張は妥当で、むしろ遅すぎたくらいである。ある MARL 手法が「汎化する」「頑健である」という主張は、それが異なる種類の変化を指している場合には比較が難しい。何が、いつ変わり、どのような適応が許されるかという共通の語彙があれば、ベンチマーク結果はより意味のあるものになる。これは交通信号制御や車両群の協調など、運用条件が学習時と一致することの少ない応用で特に重要である。",
+      "keywords": [
+        "マルチエージェント強化学習",
+        "適応性",
+        "汎化",
+        "頑健性",
+        "分類体系",
+        "レビュー"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T01:02:53+00:00"
+}

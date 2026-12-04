@@ -1,0 +1,155 @@
+{
+  "id": "assessing-the-spatial-suitability-of-bike-sharing-c0424b77",
+  "title": "Assessing the Spatial Suitability of Bike-Sharing Systems Using GIS and Relative Weight Analysis",
+  "authors": [
+    "Wendong Chen",
+    "Xiaoyu Guan",
+    "Yiyong Pan",
+    "Gen Li"
+  ],
+  "venue": "Sustainability",
+  "published": "2026-12-02",
+  "doi": "10.3390/su182312319",
+  "url": "https://doi.org/10.3390/su182312319",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "geospatial",
+    "transportation"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.33,
+  "journal_h_index": 395,
+  "abstract_source": "Bike-sharing systems (BSSs) play an important role in promoting sustainable urban mobility, and the spatial suitability of existing stations is essential for improving system efficiency. This study evaluates the spatial suitability of existing bike-sharing stations in Nanjing, China, using rental data from 1053 operational stations. A GIS-based Relative Weight Analysis framework is employed to quantify the relative importance of factors related to bike infrastructure, land use, and the built environment and to generate a spatial suitability map. The results indicate that distance to the city center (24.0%), metro station accessibility (17.4%), and population density (11.2%) are the three most important factors associated with bike-sharing usage. The suitability assessment reveals considerable spatial heterogeneity, with highly suitable areas primarily concentrated in central urban areas and along metro lines. Furthermore, a clear positive association is observed between spatial suitability and actual station usage. The proportion of stations located in high- or very-high-suitability areas increases from 23.5% in the lowest rental category to 100% in the highest rental category. These findings provide empirical support for assessing existing station layouts and offer useful insights for potential station redeployment and sustainable bike-sharing system management.",
+  "analysis": {
+    "en": {
+      "title": "Assessing the Spatial Suitability of Bike-Sharing Systems Using GIS and Relative Weight Analysis",
+      "tldr": "Using rental data from 1,053 stations in Nanjing, a GIS-based relative weight analysis finds distance to the city centre (24.0%), metro access (17.4%) and population density (11.2%) most important for bike-share use, and the resulting suitability map tracks actual station usage.",
+      "background": "Bike-sharing systems support sustainable urban mobility, and the spatial suitability of existing stations is key to system efficiency.",
+      "objective": "To evaluate the spatial suitability of existing bike-sharing stations in Nanjing, China, and identify the factors most associated with their usage.",
+      "methodology": "Using rental data from 1,053 operational stations, the authors applied a GIS-based Relative Weight Analysis framework to quantify the relative importance of bike infrastructure, land use and built-environment factors, and produced a spatial suitability map. They then compared suitability with actual station usage.",
+      "findings": [
+        "The three most important factors were distance to the city centre (24.0%), metro station accessibility (17.4%) and population density (11.2%).",
+        "Suitability is spatially uneven, with highly suitable areas concentrated in the centre and along metro lines.",
+        "Suitability is positively associated with usage: the share of stations in high or very high suitability areas rises from 23.5% in the lowest rental category to 100% in the highest."
+      ],
+      "contributions": [
+        "Provides a transparent, weight-based method for assessing existing station layouts rather than only planning new ones.",
+        "Quantifies the importance of metro integration for bike sharing in a large Chinese city.",
+        "Offers evidence that can guide station redeployment."
+      ],
+      "limitations": [
+        "Likely: weights are derived from current usage, so the map may reinforce existing patterns rather than reveal unmet demand in underserved areas.",
+        "Likely: relative weight analysis identifies associations, not causal effects of station location.",
+        "The study covers a single city with a docked system, so results may differ for dockless systems or other cities."
+      ],
+      "commentary": "The close match between suitability and usage is reassuring but partly circular, since the weights are learned from usage itself. The practical value is in the factor ranking: the strong role of metro access supports planning bike sharing as a first- and last-mile complement to rail rather than as a stand-alone network.",
+      "keywords": [
+        "Bike-Sharing",
+        "Spatial Suitability",
+        "GIS",
+        "Relative Weight Analysis",
+        "Metro Integration",
+        "Nanjing"
+      ]
+    },
+    "zh": {
+      "title": "基于 GIS 与相对权重分析的共享单车系统空间适宜性评估",
+      "tldr": "研究利用南京 1,053 个站点的租赁数据，通过基于 GIS 的相对权重分析发现，到市中心的距离（24.0%）、地铁站可达性（17.4%）和人口密度（11.2%）对共享单车使用最为重要，且所得适宜性地图与站点实际使用情况相吻合。",
+      "background": "共享单车系统有助于推动可持续城市交通，现有站点的空间适宜性是提升系统效率的关键。",
+      "objective": "评估中国南京现有共享单车站点的空间适宜性，并识别与站点使用最相关的因素。",
+      "methodology": "作者利用 1,053 个运营站点的租赁数据，采用基于 GIS 的相对权重分析框架，量化单车基础设施、土地利用和建成环境等因素的相对重要性，并生成空间适宜性地图，再将适宜性与站点实际使用情况进行比较。",
+      "findings": [
+        "最重要的三个因素依次为到市中心的距离（24.0%）、地铁站可达性（17.4%）和人口密度（11.2%）。",
+        "适宜性存在明显的空间差异，高适宜区主要集中在中心城区和地铁沿线。",
+        "适宜性与使用量呈正相关：位于高或极高适宜区的站点比例，从最低租赁等级的 23.5% 上升到最高租赁等级的 100%。"
+      ],
+      "contributions": [
+        "提供一种透明的、基于权重的方法，用于评估现有站点布局，而不仅是规划新站点。",
+        "量化了在中国大城市中地铁衔接对共享单车的重要性。",
+        "为站点调整提供了实证依据。"
+      ],
+      "limitations": [
+        "推测：权重来自现有使用情况，地图可能强化既有格局，而难以揭示服务不足地区的潜在需求。",
+        "推测：相对权重分析识别的是相关关系，而非站点选址的因果效应。",
+        "研究仅涉及单一城市的有桩系统，结论对无桩共享单车或其他城市可能不同。"
+      ],
+      "commentary": "适宜性与使用量高度吻合令人放心，但部分源于循环论证，因为权重本身就是从使用数据中得出的。其实际价值在于因素排序：地铁可达性的突出作用支持将共享单车规划为轨道交通“最先/最后一公里”的补充，而非独立网络。",
+      "keywords": [
+        "共享单车",
+        "空间适宜性",
+        "GIS",
+        "相对权重分析",
+        "地铁接驳",
+        "南京"
+      ]
+    },
+    "zh-hant": {
+      "title": "以 GIS 與相對權重分析評估共享單車系統的空間適宜性",
+      "tldr": "研究利用南京 1,053 個站點的租借資料，透過以 GIS 為基礎的相對權重分析發現，與市中心的距離（24.0%）、捷運站可及性（17.4%）與人口密度（11.2%）對共享單車使用最為重要，且所得適宜性地圖與站點實際使用情形相符。",
+      "background": "共享單車系統有助於推動永續城市交通，既有站點的空間適宜性是提升系統效率的關鍵。",
+      "objective": "評估中國南京既有共享單車站點的空間適宜性，並辨識與站點使用最相關的因素。",
+      "methodology": "作者利用 1,053 個營運站點的租借資料，採用以 GIS 為基礎的相對權重分析架構，量化單車基礎設施、土地使用與建成環境等因素的相對重要性，並產製空間適宜性地圖，再將適宜性與站點實際使用情形相比較。",
+      "findings": [
+        "最重要的三個因素依序為與市中心的距離（24.0%）、捷運站可及性（17.4%）與人口密度（11.2%）。",
+        "適宜性具明顯空間差異，高適宜區主要集中於中心城區與捷運沿線。",
+        "適宜性與使用量呈正相關：位於高或極高適宜區的站點比例，從最低租借等級的 23.5% 上升至最高租借等級的 100%。"
+      ],
+      "contributions": [
+        "提供一種透明且以權重為基礎的方法，用於評估既有站點配置，而不只是規劃新站點。",
+        "量化中國大城市中捷運接駁對共享單車的重要性。",
+        "為站點調整提供實證依據。"
+      ],
+      "limitations": [
+        "推測：權重來自現有使用情形，地圖可能強化既有型態，而難以揭示服務不足地區的潛在需求。",
+        "推測：相對權重分析辨識的是相關性，而非站點區位的因果效果。",
+        "研究僅涉及單一城市的有樁系統，結論對無樁共享單車或其他城市可能不同。"
+      ],
+      "commentary": "適宜性與使用量高度相符令人放心，但部分屬循環論證，因為權重本身即由使用資料推得。其實務價值在於因素排序：捷運可及性的突出角色支持將共享單車規劃為軌道運輸「最初/最後一哩」的補充，而非獨立路網。",
+      "keywords": [
+        "共享單車",
+        "空間適宜性",
+        "GIS",
+        "相對權重分析",
+        "捷運接駁",
+        "南京"
+      ]
+    },
+    "ja": {
+      "title": "GIS と相対重み分析によるシェアサイクルシステムの空間的適性評価",
+      "tldr": "南京の 1,053 ステーションの貸出データを用いた GIS ベースの相対重み分析により、シェアサイクルの利用には都心からの距離（24.0%）、地下鉄駅へのアクセス性（17.4%）、人口密度（11.2%）が最も重要であり、作成した適性マップが実際のステーション利用とよく対応することが示された。",
+      "background": "シェアサイクルシステムは持続可能な都市交通を支えるものであり、既存ステーションの空間的適性はシステムの効率にとって重要である。",
+      "objective": "中国・南京の既存シェアサイクルステーションの空間的適性を評価し、利用と最も関連する要因を特定すること。",
+      "methodology": "稼働中の 1,053 ステーションの貸出データを用い、GIS ベースの相対重み分析（Relative Weight Analysis）の枠組みにより、自転車インフラ、土地利用、建造環境に関する要因の相対的重要度を定量化し、空間的適性マップを作成した。さらに適性と実際のステーション利用を比較した。",
+      "findings": [
+        "最も重要な 3 要因は、都心からの距離（24.0%）、地下鉄駅へのアクセス性（17.4%）、人口密度（11.2%）であった。",
+        "適性には大きな空間的ばらつきがあり、適性の高い地域は都心部と地下鉄沿線に集中していた。",
+        "適性と利用には明確な正の関連があり、適性が高い・非常に高い地域にあるステーションの割合は、貸出量が最も少ない区分の 23.5% から最も多い区分の 100% まで上昇した。"
+      ],
+      "contributions": [
+        "新規ステーションの計画だけでなく、既存のステーション配置を評価するための透明な重みづけ手法を示した。",
+        "中国の大都市におけるシェアサイクルと地下鉄の連携の重要性を定量化した。",
+        "ステーションの再配置に役立つ実証的根拠を提供した。"
+      ],
+      "limitations": [
+        "推定：重みは現在の利用から導かれているため、マップは既存のパターンを強化し、サービスが不足する地域の潜在需要を見落とす可能性がある。",
+        "推定：相対重み分析が示すのは関連であり、ステーション立地の因果効果ではない。",
+        "単一都市のドック型システムを対象としており、ドックレス型や他都市では結果が異なる可能性がある。"
+      ],
+      "commentary": "適性と利用がよく一致するのは心強いが、重み自体が利用データから学習されているため、一部は循環的である。実務上の価値は要因の順位にあり、地下鉄アクセスの大きな役割は、シェアサイクルを独立したネットワークとしてではなく、鉄道のファースト・ラストマイルを補うものとして計画することを支持している。",
+      "keywords": [
+        "シェアサイクル",
+        "空間的適性",
+        "GIS",
+        "相対重み分析",
+        "地下鉄連携",
+        "南京"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T01:02:53+00:00"
+}
