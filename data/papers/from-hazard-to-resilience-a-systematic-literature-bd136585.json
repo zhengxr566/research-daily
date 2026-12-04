@@ -1,0 +1,159 @@
+{
+  "id": "from-hazard-to-resilience-a-systematic-literature-bd136585",
+  "title": "From Hazard to Resilience: A Systematic Literature Review on Urban Flooding and Nature-Based Solutions",
+  "authors": [
+    "Silvia Vitale",
+    "Miguel Amado",
+    "Paola Gallo"
+  ],
+  "venue": "Sustainability",
+  "published": "2026-12-02",
+  "doi": "10.3390/su182312303",
+  "url": "https://doi.org/10.3390/su182312303",
+  "pdf_url": "https://www.mdpi.com/2071-1050/18/23/12303/pdf",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7242085261"
+  },
+  "topics": [
+    "urban-planning"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.33,
+  "journal_h_index": 395,
+  "abstract_source": "Urban flooding is becoming more frequent and severe due to climate change, rapid urbanization and inadequate drainage infrastructure. Nature-based Solutions (NbS) offer alternatives to grey infrastructure, but research on their role in adapting public urban spaces remains fragmented across disciplines. This paper presents a systematic literature review, following the PRISMA 2020 statement, of 32 studies published between 2016 and 2026. The review is designed as a targeted review of the retrieved corpus rather than as an exhaustive mapping of the field. It addresses three questions: (1) how the literature conceptualizes the role of NbS in adapting public urban spaces to pluvial flooding; (2) which frameworks, parameters and design strategies it proposes for flood-resilient public urban spaces; and (3) which conditions constrain the translation of this knowledge into practice. The corpus frames NbS mainly as hydrological interventions. Engineering and hydrological perspectives form the largest group (37.5%), and 27 of the 32 studies do not address social dimensions. Within the retrieved corpus, no study provides a method for translating rainfall into water depth and spatial configuration at the pedestrian scale. Drawing on contextual literature, including the Four Points Approach and Dual-Use Stormwater Storage Facilities, the paper interprets the field as moving from risk-based approaches toward resilience and “Design for Failure”. It then proposes an operational framework linking rainfall domains, water depth, pedestrian safety thresholds and public space design. Research directions include social acceptability of floodable spaces, calibration for Mediterranean and high-density cities, and evidence on performance under extreme events.",
+  "analysis": {
+    "en": {
+      "title": "From Hazard to Resilience: A Systematic Literature Review on Urban Flooding and Nature-Based Solutions",
+      "tldr": "A PRISMA review of 32 studies finds that nature-based solutions for flood-resilient public spaces are framed mainly as hydrological interventions, that 27 studies ignore social dimensions, and that none links rainfall to water depth at the pedestrian scale; the authors propose a framework to fill that gap.",
+      "background": "Urban flooding is becoming more frequent and severe because of climate change, rapid urbanisation and inadequate drainage. Nature-based solutions (NbS) offer alternatives to grey infrastructure, but research on their role in adapting public urban spaces is fragmented across disciplines.",
+      "objective": "To review how the literature conceptualises NbS for adapting public urban spaces to pluvial flooding, which frameworks and design strategies it proposes, and what constrains their translation into practice.",
+      "methodology": "A systematic literature review following the PRISMA 2020 statement covered 32 studies published between 2016 and 2026. The authors describe it as a targeted review of the retrieved corpus, not an exhaustive mapping of the field, and draw on contextual literature such as the Four Points Approach and dual-use stormwater storage facilities to interpret the results.",
+      "findings": [
+        "The corpus frames NbS mainly as hydrological interventions; engineering and hydrological perspectives form the largest group (37.5%).",
+        "27 of the 32 studies do not address social dimensions.",
+        "No study in the corpus provides a method for translating rainfall into water depth and spatial configuration at the pedestrian scale.",
+        "The field is interpreted as moving from risk-based approaches toward resilience and 'Design for Failure'."
+      ],
+      "contributions": [
+        "Synthesises fragmented research on NbS and flood-resilient public space across disciplines.",
+        "Identifies a concrete gap: the link between rainfall, water depth and pedestrian safety in public space design.",
+        "Proposes an operational framework connecting rainfall domains, water depth, pedestrian safety thresholds and public space design."
+      ],
+      "limitations": [
+        "The review covers 32 studies and, by the authors' own description, is targeted rather than exhaustive.",
+        "The proposed framework is conceptual and not tested in a design case in the abstract.",
+        "Likely: the search strategy and inclusion criteria shape which disciplines dominate the corpus."
+      ],
+      "commentary": "The pedestrian-scale gap is a sharp and useful observation: designers of floodable plazas and streets need to know how deep water will get and where, not just how much runoff is retained. The finding that most studies ignore social dimensions also matters, since floodable public spaces only work if people accept and understand them. The proposed framework is a good starting point for practice-oriented research.",
+      "keywords": [
+        "Nature-Based Solutions",
+        "Urban Flooding",
+        "Public Space Design",
+        "Flood Resilience",
+        "Systematic Review",
+        "Design for Failure"
+      ]
+    },
+    "zh": {
+      "title": "从灾害到韧性：城市内涝与基于自然的解决方案的系统性文献综述",
+      "tldr": "一项涵盖 32 项研究的 PRISMA 综述发现，面向防洪韧性公共空间的基于自然的解决方案主要被视为水文干预，27 项研究忽略了社会维度，且没有研究将降雨与行人尺度的积水深度联系起来；作者为此提出了一个框架。",
+      "background": "受气候变化、快速城市化和排水设施不足影响，城市内涝日益频繁和严重。基于自然的解决方案（NbS）为灰色基础设施提供了替代选择，但关于其在城市公共空间适应中作用的研究分散于多个学科。",
+      "objective": "梳理文献如何理解 NbS 在城市公共空间适应降雨型内涝中的作用、提出了哪些框架和设计策略，以及哪些条件制约了这些知识向实践的转化。",
+      "methodology": "研究遵循 PRISMA 2020 声明，对 2016—2026 年发表的 32 项研究进行系统性文献综述。作者说明这是针对检索所得文献的定向综述，而非对整个领域的穷尽梳理，并借助“四点法”（Four Points Approach）和雨洪调蓄设施多功能利用等背景文献对结果进行解读。",
+      "findings": [
+        "文献主要将 NbS 视为水文干预；工程与水文视角的研究占比最大（37.5%）。",
+        "32 项研究中有 27 项未涉及社会维度。",
+        "所收录文献中，没有研究提供将降雨转换为行人尺度积水深度与空间布局的方法。",
+        "作者认为该领域正从基于风险的方法转向韧性与“为失效而设计”（Design for Failure）。"
+      ],
+      "contributions": [
+        "跨学科综合了关于 NbS 与防洪韧性公共空间的分散研究。",
+        "指出一个具体空白：公共空间设计中降雨、积水深度与行人安全之间的联系。",
+        "提出连接降雨分区、积水深度、行人安全阈值与公共空间设计的操作性框架。"
+      ],
+      "limitations": [
+        "综述仅涵盖 32 项研究，且按作者自述属于定向而非穷尽式综述。",
+        "所提框架为概念性框架，摘要中未在设计案例中加以检验。",
+        "推测：检索策略与纳入标准会影响哪些学科在文献中占主导。"
+      ],
+      "commentary": "行人尺度的空白是一个敏锐而有用的发现：设计可淹没广场和街道的设计师需要知道积水会有多深、出现在哪里，而不仅是滞留了多少径流。多数研究忽视社会维度这一发现同样重要，因为可淹没公共空间只有在公众理解和接受时才能发挥作用。所提框架是面向实践研究的良好起点。",
+      "keywords": [
+        "基于自然的解决方案",
+        "城市内涝",
+        "公共空间设计",
+        "防洪韧性",
+        "系统性综述",
+        "为失效而设计"
+      ]
+    },
+    "zh-hant": {
+      "title": "從災害到韌性：城市淹水與基於自然的解決方案之系統性文獻回顧",
+      "tldr": "一項涵蓋 32 篇研究的 PRISMA 回顧發現，面向防洪韌性公共空間的基於自然的解決方案主要被視為水文介入，27 篇研究忽略社會面向，且沒有研究將降雨與行人尺度的積水深度連結起來；作者為此提出一個架構。",
+      "background": "受氣候變遷、快速都市化與排水設施不足影響，城市淹水日益頻繁且嚴重。基於自然的解決方案（NbS）為灰色基礎設施提供了替代選項，但關於其在城市公共空間調適中角色的研究分散於多個學科。",
+      "objective": "梳理文獻如何理解 NbS 在城市公共空間調適降雨型淹水中的角色、提出了哪些架構與設計策略，以及哪些條件限制了這些知識轉化為實務。",
+      "methodology": "研究依循 PRISMA 2020 聲明，對 2016—2026 年發表的 32 篇研究進行系統性文獻回顧。作者說明這是針對檢索所得文獻的定向回顧，而非對整個領域的窮盡盤點，並借助「四點法」（Four Points Approach）與雨水滯洪設施多功能使用等背景文獻解讀結果。",
+      "findings": [
+        "文獻主要將 NbS 視為水文介入；工程與水文觀點的研究占比最高（37.5%）。",
+        "32 篇研究中有 27 篇未涉及社會面向。",
+        "所收錄文獻中，沒有研究提供將降雨轉換為行人尺度積水深度與空間配置的方法。",
+        "作者認為該領域正從基於風險的方法轉向韌性與「為失效而設計」（Design for Failure）。"
+      ],
+      "contributions": [
+        "跨學科整合關於 NbS 與防洪韌性公共空間的分散研究。",
+        "指出一個具體缺口：公共空間設計中降雨、積水深度與行人安全之間的連結。",
+        "提出連結降雨分區、積水深度、行人安全門檻與公共空間設計的操作性架構。"
+      ],
+      "limitations": [
+        "回顧僅涵蓋 32 篇研究，且依作者自述屬於定向而非窮盡式回顧。",
+        "所提架構為概念性架構，摘要中未在設計案例中加以檢驗。",
+        "推測：檢索策略與納入標準會影響哪些學科在文獻中占主導。"
+      ],
+      "commentary": "行人尺度的缺口是一項敏銳而實用的觀察：設計可淹沒廣場與街道的設計師需要知道積水會多深、出現在哪裡，而不只是滯留了多少逕流。多數研究忽略社會面向這一發現同樣重要，因為可淹沒公共空間唯有在民眾理解並接受時才能發揮作用。所提架構是實務導向研究的良好起點。",
+      "keywords": [
+        "基於自然的解決方案",
+        "城市淹水",
+        "公共空間設計",
+        "防洪韌性",
+        "系統性回顧",
+        "為失效而設計"
+      ]
+    },
+    "ja": {
+      "title": "ハザードからレジリエンスへ：都市型水害と自然を基盤とした解決策に関するシステマティックレビュー",
+      "tldr": "32 件の研究を対象とした PRISMA レビューにより、水害に強い公共空間のための自然を基盤とした解決策は主に水文的介入として捉えられていること、27 件が社会的側面を扱っていないこと、降雨を歩行者スケールの浸水深に結びつける研究が存在しないことが示され、著者はこの欠落を埋める枠組みを提案した。",
+      "background": "気候変動、急速な都市化、排水施設の不足により、都市型水害は頻度と深刻さを増している。自然を基盤とした解決策（NbS）はグレーインフラの代替となりうるが、都市の公共空間の適応における役割に関する研究は分野ごとに分断されている。",
+      "objective": "公共空間を内水氾濫に適応させるうえで文献が NbS の役割をどう捉えているか、どのような枠組みや設計戦略を提案しているか、そしてその知見の実践への移行を何が妨げているかを整理すること。",
+      "methodology": "PRISMA 2020 声明に従い、2016〜2026 年に発表された 32 件の研究を対象にシステマティックレビューを行った。著者は本レビューを分野を網羅するものではなく、検索で得られた文献群を対象とした的を絞ったレビューと位置づけている。結果の解釈には、Four Points Approach や雨水貯留施設の多目的利用などの関連文献を用いた。",
+      "findings": [
+        "文献は NbS を主に水文的介入として扱っており、工学・水文学の観点からの研究が最大のグループ（37.5%）を占めた。",
+        "32 件中 27 件は社会的側面を扱っていなかった。",
+        "対象文献の中に、降雨を歩行者スケールの浸水深と空間構成に変換する方法を示した研究はなかった。",
+        "この分野は、リスクに基づくアプローチからレジリエンスと「Design for Failure（破綻を前提とした設計）」へと移行しつつあると解釈された。"
+      ],
+      "contributions": [
+        "NbS と水害に強い公共空間に関する分野横断的に分散した研究を統合した。",
+        "公共空間設計における降雨、浸水深、歩行者の安全の関係という具体的な研究の空白を示した。",
+        "降雨区分、浸水深、歩行者の安全閾値、公共空間設計を結びつける実践的な枠組みを提案した。"
+      ],
+      "limitations": [
+        "レビューは 32 件の研究に限られ、著者自身が述べるとおり網羅的ではなく的を絞ったものである。",
+        "提案された枠組みは概念的なものであり、抄録では設計事例での検証は示されていない。",
+        "推定：検索戦略と採択基準によって、どの分野の研究が多く含まれるかが左右される。"
+      ],
+      "commentary": "歩行者スケールの空白という指摘は鋭く有用である。浸水を許容する広場や街路を設計する者には、どれだけ流出を貯留できるかだけでなく、どこにどれほどの深さの水が溜まるかを知る必要がある。多くの研究が社会的側面を扱っていないという知見も重要で、浸水を許容する公共空間は人々が理解し受け入れてはじめて機能する。提案された枠組みは、実践志向の研究の良い出発点となる。",
+      "keywords": [
+        "自然を基盤とした解決策",
+        "都市型水害",
+        "公共空間デザイン",
+        "水害レジリエンス",
+        "システマティックレビュー",
+        "Design for Failure"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T00:29:27+00:00"
+}

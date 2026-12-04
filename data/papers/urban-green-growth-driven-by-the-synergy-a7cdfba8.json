@@ -1,0 +1,155 @@
+{
+  "id": "urban-green-growth-driven-by-the-synergy-a7cdfba8",
+  "title": "Urban Green Growth Driven by the Synergy of Low-Carbon and New Energy Policies: Results from a Double Machine-Learning-Based Causal Analysis",
+  "authors": [
+    "Zhongjie Zhang",
+    "Yimin Zhu",
+    "Jintao Gui"
+  ],
+  "venue": "Sustainability",
+  "published": "2026-12-01",
+  "doi": "10.3390/su182312262",
+  "url": "https://doi.org/10.3390/su182312262",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {
+    "s2": "296828478"
+  },
+  "topics": [
+    "urban-planning"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.33,
+  "journal_h_index": 395,
+  "abstract_source": "Systematically exploring the driving effect of the Low-Carbon City Pilot (LCCP) and New Energy Demonstration City Pilot (NECP) synergy on urban green growth (UGG) is of great practical significance for fulfilling China’s dual-carbon strategy and accelerating high-quality urban green development. Based on panel data of 282 Chinese prefecture-level cities from 2009 to 2023, this paper employs a double machine learning model (DML) to evaluate the collaborative effect and mechanism of the two pilot initiatives. The synergistic implementation of the Dual-Pilot Policy (DPP) significantly promotes UGG and outperforms single policies, remaining robust after tests. It functions through industrial structure upgrading, green technological innovation, and energy structure optimization. The effect is more pronounced in northwest cities, non-old industrial base cities, and non-resource-based cities. This study provides empirical evidence and policy implications for improving policy coordination and differentiated urban green governance.",
+  "analysis": {
+    "en": {
+      "title": "Urban Green Growth Driven by the Synergy of Low-Carbon and New Energy Policies: Results from a Double Machine-Learning-Based Causal Analysis",
+      "tldr": "Using panel data for 282 Chinese prefecture-level cities (2009–2023) and double machine learning, the study finds that cities in both the Low-Carbon City and New Energy Demonstration City pilots achieve more green growth than cities in only one.",
+      "background": "China runs several city-level pilot policies in pursuit of its 'dual-carbon' goals, including the Low-Carbon City Pilot (LCCP) and the New Energy Demonstration City Pilot (NECP). Whether combining them yields more urban green growth than either alone is a practical policy question.",
+      "objective": "To evaluate the joint effect of the LCCP and NECP ('Dual-Pilot Policy') on urban green growth, and the mechanisms through which it operates.",
+      "methodology": "The study uses panel data for 282 Chinese prefecture-level cities from 2009 to 2023 and a double machine learning (DML) model to estimate the causal effect of the dual-pilot policy, followed by robustness tests, mechanism analysis and heterogeneity analysis. The abstract does not define how urban green growth is measured.",
+      "findings": [
+        "The dual-pilot policy significantly promotes urban green growth and outperforms either single policy; the result holds under robustness tests.",
+        "The effect works through industrial structure upgrading, green technological innovation and energy structure optimisation.",
+        "The effect is stronger in northwestern cities, cities that are not old industrial bases and cities that are not resource-based."
+      ],
+      "contributions": [
+        "Provides causal evidence on policy synergy between two major Chinese urban pilot programmes.",
+        "Applies double machine learning to a city-level policy evaluation with many covariates.",
+        "Identifies mechanisms and city types where coordination pays off most, informing differentiated green governance."
+      ],
+      "limitations": [
+        "Likely: pilot cities were selected by government rather than at random, so unobserved selection factors may remain despite DML.",
+        "The abstract does not explain how urban green growth is measured, which affects how the effect size should be interpreted.",
+        "Likely: results apply to the Chinese pilot context and may not transfer to other governance systems."
+      ],
+      "commentary": "The 'two pilots beat one' finding is plausible and policy-friendly, but the credibility of any pilot-policy study rests on how it handles non-random selection of pilot cities. Readers should check the full paper for the treatment of staggered timing and selection; the heterogeneity results (stronger effects outside resource-based and old industrial cities) are a useful hint about where structural constraints limit policy impact.",
+      "keywords": [
+        "Low-Carbon City Pilot",
+        "New Energy Demonstration City",
+        "Urban Green Growth",
+        "Double Machine Learning",
+        "Policy Synergy",
+        "China"
+      ]
+    },
+    "zh": {
+      "title": "低碳与新能源政策协同驱动的城市绿色增长：基于双重机器学习的因果分析",
+      "tldr": "研究基于 2009—2023 年中国 282 个地级市的面板数据和双重机器学习方法发现，同时入选低碳城市试点和新能源示范城市试点的城市，其绿色增长优于仅入选其一的城市。",
+      "background": "为实现“双碳”目标，中国推行了多项城市层面的试点政策，包括低碳城市试点（LCCP）和新能源示范城市试点（NECP）。两者叠加能否比单一政策带来更多城市绿色增长，是一个现实的政策问题。",
+      "objective": "评估低碳城市试点与新能源示范城市试点叠加（“双试点政策”）对城市绿色增长的协同效应及其作用机制。",
+      "methodology": "研究利用 2009—2023 年中国 282 个地级市的面板数据，采用双重机器学习（DML）模型估计双试点政策的因果效应，并开展稳健性检验、机制分析和异质性分析。摘要未说明城市绿色增长的测度方法。",
+      "findings": [
+        "双试点政策显著促进城市绿色增长，且效果优于任一单一政策；该结论经稳健性检验后依然成立。",
+        "其作用路径包括产业结构升级、绿色技术创新和能源结构优化。",
+        "该效应在西北地区城市、非老工业基地城市和非资源型城市中更为明显。"
+      ],
+      "contributions": [
+        "为中国两项重要城市试点政策之间的协同提供了因果证据。",
+        "将双重机器学习应用于包含大量协变量的城市层面政策评估。",
+        "识别出政策协同收益最大的机制与城市类型，为差异化绿色治理提供依据。"
+      ],
+      "limitations": [
+        "推测：试点城市由政府选定而非随机分配，即使采用 DML，仍可能存在未观测的选择因素。",
+        "摘要未说明城市绿色增长如何测度，这会影响对效应大小的理解。",
+        "推测：结论适用于中国的试点政策情境，未必能推广到其他治理体系。"
+      ],
+      "commentary": "“两个试点胜过一个”的结论合乎情理，也便于政策采纳，但试点政策研究的可信度关键在于如何处理试点城市的非随机选择。读者应在全文中查看作者对多期渐进实施和选择偏差的处理；异质性结果（资源型城市和老工业基地之外效果更强）则提示了结构性约束会在哪些地方限制政策效果。",
+      "keywords": [
+        "低碳城市试点",
+        "新能源示范城市",
+        "城市绿色增长",
+        "双重机器学习",
+        "政策协同",
+        "中国"
+      ]
+    },
+    "zh-hant": {
+      "title": "低碳與新能源政策協同驅動的城市綠色成長：基於雙重機器學習的因果分析",
+      "tldr": "研究以 2009—2023 年中國 282 個地級市的追蹤資料與雙重機器學習方法發現，同時入選低碳城市試點與新能源示範城市試點的城市，其綠色成長優於僅入選其一的城市。",
+      "background": "為實現「雙碳」目標，中國推行多項城市層級的試點政策，包括低碳城市試點（LCCP）與新能源示範城市試點（NECP）。兩者疊加能否比單一政策帶來更多城市綠色成長，是一個實際的政策問題。",
+      "objective": "評估低碳城市試點與新能源示範城市試點疊加（「雙試點政策」）對城市綠色成長的協同效果及其作用機制。",
+      "methodology": "研究使用 2009—2023 年中國 282 個地級市的追蹤資料，採用雙重機器學習（DML）模型估計雙試點政策的因果效果，並進行穩健性檢驗、機制分析與異質性分析。摘要未說明城市綠色成長的衡量方式。",
+      "findings": [
+        "雙試點政策顯著促進城市綠色成長，且效果優於任一單一政策；此結論經穩健性檢驗後依然成立。",
+        "其作用途徑包括產業結構升級、綠色技術創新與能源結構優化。",
+        "此效果在西北地區城市、非老工業基地城市與非資源型城市中更為明顯。"
+      ],
+      "contributions": [
+        "為中國兩項重要城市試點政策之間的協同提供因果證據。",
+        "將雙重機器學習應用於包含大量共變數的城市層級政策評估。",
+        "辨識出政策協同效益最大的機制與城市類型，為差異化綠色治理提供依據。"
+      ],
+      "limitations": [
+        "推測：試點城市由政府選定而非隨機分派，即使採用 DML，仍可能存在未觀察到的選擇因素。",
+        "摘要未說明城市綠色成長如何衡量，這會影響對效果大小的解讀。",
+        "推測：結論適用於中國的試點政策脈絡，未必能推廣至其他治理體系。"
+      ],
+      "commentary": "「兩個試點勝過一個」的結論合理，也便於政策採納，但試點政策研究的可信度關鍵在於如何處理試點城市的非隨機選擇。讀者應在全文中查看作者對分批實施與選擇偏誤的處理；異質性結果（資源型城市與老工業基地以外效果較強）則提示結構性限制會在哪些地方削弱政策效果。",
+      "keywords": [
+        "低碳城市試點",
+        "新能源示範城市",
+        "城市綠色成長",
+        "雙重機器學習",
+        "政策協同",
+        "中國"
+      ]
+    },
+    "ja": {
+      "title": "低炭素政策と新エネルギー政策の相乗効果が促す都市のグリーン成長：ダブル機械学習に基づく因果分析",
+      "tldr": "中国の地級市 282 都市の 2009〜2023 年のパネルデータとダブル機械学習を用いた分析により、低炭素都市パイロットと新エネルギー実証都市パイロットの両方に指定された都市は、いずれか一方のみの都市よりもグリーン成長が大きいことが示された。",
+      "background": "中国は「双炭素」目標の達成に向け、低炭素都市パイロット（LCCP）や新エネルギー実証都市パイロット（NECP）など都市レベルの複数のパイロット政策を実施している。両者を組み合わせると単独の政策よりも都市のグリーン成長が大きくなるかは、実務上の政策課題である。",
+      "objective": "LCCP と NECP の併用（「デュアル・パイロット政策」）が都市のグリーン成長に及ぼす相乗効果と、その作用メカニズムを評価すること。",
+      "methodology": "中国の地級市 282 都市の 2009〜2023 年のパネルデータを用い、ダブル機械学習（DML）モデルでデュアル・パイロット政策の因果効果を推定し、頑健性検定、メカニズム分析、異質性分析を行った。都市のグリーン成長の測定方法は抄録に記載されていない。",
+      "findings": [
+        "デュアル・パイロット政策は都市のグリーン成長を有意に促進し、単独の政策よりも効果が大きく、頑健性検定後も結果は維持された。",
+        "その効果は、産業構造の高度化、グリーン技術革新、エネルギー構造の最適化を通じて生じている。",
+        "効果は西北部の都市、旧工業基地ではない都市、資源依存型ではない都市でより顕著であった。"
+      ],
+      "contributions": [
+        "中国の主要な都市パイロット政策 2 つの相乗効果について因果的な証拠を示した。",
+        "多数の共変量を伴う都市レベルの政策評価にダブル機械学習を適用した。",
+        "政策の連携が最も効果を上げるメカニズムと都市類型を特定し、地域に応じたグリーンガバナンスに示唆を与えた。"
+      ],
+      "limitations": [
+        "推定：パイロット都市は無作為ではなく政府によって選定されており、DML を用いても観測されない選択要因が残る可能性がある。",
+        "都市のグリーン成長の測定方法が抄録に示されておらず、効果の大きさの解釈に影響する。",
+        "推定：結果は中国のパイロット政策の文脈に基づくものであり、他のガバナンス体制にそのまま当てはまるとは限らない。"
+      ],
+      "commentary": "「パイロットは 2 つの方が 1 つより効く」という結論はもっともらしく政策にも受け入れられやすいが、パイロット政策研究の信頼性はパイロット都市の非無作為な選定をどう扱うかにかかっている。段階的な導入時期と選択の扱いについては本文で確認すべきである。異質性の結果（資源依存型や旧工業基地以外の都市で効果が大きい）は、構造的な制約が政策効果をどこで弱めるかを示す有益な手がかりである。",
+      "keywords": [
+        "低炭素都市パイロット",
+        "新エネルギー実証都市",
+        "都市のグリーン成長",
+        "ダブル機械学習",
+        "政策の相乗効果",
+        "中国"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T00:29:27+00:00"
+}

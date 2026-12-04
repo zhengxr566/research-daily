@@ -1,0 +1,166 @@
+{
+  "id": "cumulative-effects-of-nature-based-solutions-on-0999e51a",
+  "title": "Cumulative effects of nature-based solutions on future urban hydrology: insights from tracer-aided modelling in a virtual watershed",
+  "authors": [
+    "Hanwu Zheng",
+    "Doerthe Tetzlaff",
+    "Christian Birkel",
+    "A. B. Dixit",
+    "Christian Marx",
+    "Gregorio A. López Moreira Mazacotte",
+    "Songjun Wu",
+    "Maria Magdalena Warter",
+    "Reinhard Hinkelmann",
+    "Chris Soulsby"
+  ],
+  "venue": "Journal of Hydrology",
+  "published": "2026-12-02",
+  "doi": "10.1016/j.jhydrol.2026.136908",
+  "url": "https://doi.org/10.1016/j.jhydrol.2026.136908",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0022169426020056/pdf",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7241984345"
+  },
+  "topics": [
+    "urban-planning"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.64,
+  "journal_h_index": 391,
+  "abstract_source": "Despite increasing use of hydrological models, uncertainty remains over how urban development affects catchment-scale blue–green water partitioning and interactions with subsurface water stores. Accordingly, we used Tracer-Aided Modelling (TAM) to develop a virtual urban watershed (VUW) based on a heavily urbanised catchment in Berlin, Germany. The model was calibrated on streamflow and isotope data to provide a robust, plausible representation of water fluxes and subsurface storage dynamics in a complex, urbanised landscape. Using this baseline calibration, we executed modelling experiments for contrasting scenarios representing catchment-scale effects of both Low Impact urban Developments (LID) with decreased impermeability, and conventional urban developments with increased impermeability under both low and high emission climate change scenarios. Within the VUW, groundwater dominates runoff generation under baseline conditions, interspersed by overland flow produced by storm events from impermeable urban surfaces. A considerable increase in overland flow in the VUW occurs only when impermeability changes exceed a threshold of 18 % above baseline, while the associated reduction in groundwater recharge redistributes subsurface storage according to local hydrogeological conditions. Under a high emission scenario, decreased summer precipitation reduces overland flow, resulting in limited impacts of increasing impermeability. Furthermore, permeable surface soils can exacerbate summer droughts and increase ET. These results highlight a critical threshold of impermeability, beyond which runoff generation changes markedly, while future climate change may further reshape the impacts of impermeability. They also demonstrate the utility of applying novel TAMs within a VUW framework to aid future LID strategies in urban planning.",
+  "analysis": {
+    "en": {
+      "title": "Cumulative effects of nature-based solutions on future urban hydrology: insights from tracer-aided modelling in a virtual watershed",
+      "tldr": "A tracer-aided model of a virtual urban watershed based on a Berlin catchment shows that overland flow rises sharply only when impermeability increases by more than about 18% above baseline, and that future drier summers may dampen the effect of sealing.",
+      "background": "Despite wider use of hydrological models, it remains uncertain how urban development changes catchment-scale partitioning of blue and green water and its interaction with subsurface stores, which matters for planning low-impact development.",
+      "objective": "To assess the catchment-scale effects of low-impact development (reduced impermeability) and conventional development (increased impermeability) on urban hydrology under future climate scenarios.",
+      "methodology": "The authors used Tracer-Aided Modelling (TAM) to build a virtual urban watershed (VUW) based on a heavily urbanised catchment in Berlin, Germany, calibrated on streamflow and isotope data. They then ran scenario experiments combining low-impact or conventional development with low- and high-emission climate change scenarios.",
+      "findings": [
+        "Under baseline conditions, groundwater dominates runoff generation, with storm-driven overland flow from impermeable surfaces.",
+        "Overland flow increases considerably only when impermeability rises more than 18% above baseline; reduced groundwater recharge then redistributes subsurface storage according to local hydrogeology.",
+        "Under a high-emission scenario, lower summer precipitation reduces overland flow, limiting the impact of increased impermeability.",
+        "Permeable surface soils can worsen summer droughts and increase evapotranspiration."
+      ],
+      "contributions": [
+        "Identifies an impermeability threshold beyond which urban runoff generation changes markedly.",
+        "Shows how climate change can reshape the hydrological effects of urban sealing and de-sealing.",
+        "Demonstrates a tracer-aided virtual-watershed approach for testing low-impact development strategies in planning."
+      ],
+      "limitations": [
+        "The results come from a virtual watershed modelled on one Berlin catchment, so the 18% threshold may differ elsewhere.",
+        "Likely: scenarios treat development as changes in impermeability and may not represent specific NbS designs in detail.",
+        "Findings depend on model structure and calibration, and model uncertainty ranges are not reported in the abstract."
+      ],
+      "commentary": "The threshold finding is the most planning-relevant result: modest increases in sealing may be absorbed, but beyond a point runoff behaviour shifts. The counter-intuitive note that permeable soils can worsen summer drought is a reminder that nature-based solutions involve trade-offs between flood control and water availability, not a simple 'more permeability is better' rule.",
+      "keywords": [
+        "Nature-Based Solutions",
+        "Urban Hydrology",
+        "Low Impact Development",
+        "Tracer-Aided Modelling",
+        "Impermeability",
+        "Berlin"
+      ]
+    },
+    "zh": {
+      "title": "基于自然的解决方案对未来城市水文的累积效应：来自虚拟流域示踪辅助建模的启示",
+      "tldr": "基于柏林一个流域构建的虚拟城市流域示踪辅助模型表明，只有当不透水率比基准增加约 18% 以上时，地表径流才会明显上升；而未来夏季变干可能削弱硬化地表的影响。",
+      "background": "尽管水文模型的应用日益广泛，但城市开发如何改变流域尺度蓝水与绿水的分配及其与地下储水的相互作用仍不明确，这关系到低影响开发的规划。",
+      "objective": "评估在未来气候情景下，低影响开发（降低不透水率）与传统开发（提高不透水率）对城市水文的流域尺度影响。",
+      "methodology": "作者采用示踪辅助建模（TAM），以德国柏林一个高度城市化的流域为基础构建虚拟城市流域（VUW），并利用径流和同位素数据进行率定。随后将低影响开发或传统开发与低排放、高排放气候变化情景组合，开展情景模拟实验。",
+      "findings": [
+        "在基准条件下，地下水主导径流产生，期间夹杂暴雨在不透水地表形成的地表径流。",
+        "只有当不透水率比基准高出 18% 以上时，地表径流才会显著增加；地下水补给减少后，地下储水会依当地水文地质条件重新分配。",
+        "在高排放情景下，夏季降水减少使地表径流下降，从而削弱了不透水率增加的影响。",
+        "透水的表层土壤可能加剧夏季干旱并增加蒸散发。"
+      ],
+      "contributions": [
+        "识别出一个不透水率阈值，超过该阈值后城市产流会明显改变。",
+        "揭示气候变化如何重塑城市硬化与去硬化的水文效应。",
+        "展示了用示踪辅助虚拟流域方法检验规划中低影响开发策略的可行性。"
+      ],
+      "limitations": [
+        "结果来自以柏林单一流域为原型的虚拟流域，18% 的阈值在其他地区可能不同。",
+        "推测：情景将开发简化为不透水率变化，可能无法细致反映具体的 NbS 设计。",
+        "结论依赖于模型结构与率定，摘要未报告模型不确定性范围。"
+      ],
+      "commentary": "阈值发现是对规划最有用的结果：适度增加硬化地表可能尚可承受，但超过某个点后产流特征会发生转变。“透水土壤可能加剧夏季干旱”这一反直觉结论提醒我们，基于自然的解决方案需要在防洪与水资源可用性之间权衡，而非简单地“越透水越好”。",
+      "keywords": [
+        "基于自然的解决方案",
+        "城市水文",
+        "低影响开发",
+        "示踪辅助建模",
+        "不透水率",
+        "柏林"
+      ]
+    },
+    "zh-hant": {
+      "title": "基於自然的解決方案對未來城市水文的累積效應：來自虛擬集水區示蹤輔助模擬的啟示",
+      "tldr": "以柏林一個集水區為基礎建立的虛擬城市集水區示蹤輔助模型顯示，只有當不透水率比基準增加約 18% 以上時，地表逕流才會明顯上升；而未來夏季變乾可能削弱鋪面硬化的影響。",
+      "background": "儘管水文模型的應用日益普遍，但城市開發如何改變集水區尺度藍水與綠水的分配及其與地下蓄水的交互作用仍不明確，這攸關低衝擊開發的規劃。",
+      "objective": "評估在未來氣候情境下，低衝擊開發（降低不透水率）與傳統開發（提高不透水率）對城市水文的集水區尺度影響。",
+      "methodology": "作者採用示蹤輔助模擬（TAM），以德國柏林一個高度都市化的集水區為基礎建立虛擬城市集水區（VUW），並以流量與同位素資料進行率定。隨後將低衝擊開發或傳統開發與低排放、高排放氣候變遷情境組合，進行情境模擬實驗。",
+      "findings": [
+        "在基準條件下，地下水主導逕流產生，期間夾雜暴雨在不透水地表形成的地表逕流。",
+        "只有當不透水率比基準高出 18% 以上時，地表逕流才會顯著增加；地下水補注減少後，地下蓄水會依當地水文地質條件重新分配。",
+        "在高排放情境下，夏季降雨減少使地表逕流下降，因而削弱不透水率增加的影響。",
+        "透水的表層土壤可能加劇夏季乾旱並增加蒸發散。"
+      ],
+      "contributions": [
+        "辨識出一個不透水率門檻，超過後城市產流會明顯改變。",
+        "揭示氣候變遷如何重塑城市鋪面硬化與去硬化的水文效應。",
+        "展示以示蹤輔助虛擬集水區方法檢驗規劃中低衝擊開發策略的可行性。"
+      ],
+      "limitations": [
+        "結果來自以柏林單一集水區為原型的虛擬集水區，18% 的門檻在其他地區可能不同。",
+        "推測：情境將開發簡化為不透水率變化，可能無法細緻反映具體的 NbS 設計。",
+        "結論取決於模型結構與率定，摘要未報告模型不確定性範圍。"
+      ],
+      "commentary": "門檻發現是對規劃最有用的結果：適度增加鋪面硬化或許尚可承受，但超過某個點後產流特性就會改變。「透水土壤可能加劇夏季乾旱」這項反直覺結論提醒我們，基於自然的解決方案需要在防洪與水資源可用性之間取捨，而非單純「越透水越好」。",
+      "keywords": [
+        "基於自然的解決方案",
+        "城市水文",
+        "低衝擊開發",
+        "示蹤輔助模擬",
+        "不透水率",
+        "柏林"
+      ]
+    },
+    "ja": {
+      "title": "自然を基盤とした解決策が将来の都市水文に及ぼす累積的影響：仮想流域におけるトレーサー援用モデリングからの知見",
+      "tldr": "ベルリンの流域をもとにした仮想都市流域のトレーサー援用モデルにより、表面流出が大きく増えるのは不浸透率が基準より約 18% 以上増えた場合に限られ、将来の夏季の乾燥化が舗装化の影響を弱めうることが示された。",
+      "background": "水文モデルの利用が広がる一方で、都市開発が流域スケールのブルーウォーターとグリーンウォーターの配分や地下貯留との相互作用をどう変えるかは依然として不確かであり、低影響開発（LID）の計画にとって重要な課題となっている。",
+      "objective": "将来の気候シナリオの下で、低影響開発（不浸透率の低減）と従来型開発（不浸透率の増加）が都市水文に及ぼす流域スケールの影響を評価すること。",
+      "methodology": "トレーサー援用モデリング（TAM）を用いて、ドイツ・ベルリンの高度に都市化した流域をもとに仮想都市流域（VUW）を構築し、流量と同位体データで校正した。そのうえで、低影響開発または従来型開発と、低排出・高排出の気候変動シナリオを組み合わせたシナリオ実験を行った。",
+      "findings": [
+        "基準条件では地下水が流出生成の主体であり、そこに不浸透面から豪雨時に生じる表面流出が加わる。",
+        "表面流出が大きく増加するのは不浸透率が基準より 18% 以上増えた場合に限られ、地下水涵養の減少により地下貯留は地域の水文地質条件に応じて再配分される。",
+        "高排出シナリオでは夏季降水量の減少により表面流出が減り、不浸透率増加の影響は限定的となる。",
+        "透水性の表層土壌は夏季の干ばつを悪化させ、蒸発散量を増やす可能性がある。"
+      ],
+      "contributions": [
+        "都市の流出生成が大きく変化する不浸透率の閾値を特定した。",
+        "気候変動が都市の舗装化・脱舗装化の水文的効果をどう変えうるかを示した。",
+        "計画における低影響開発戦略を検証する手段として、トレーサー援用の仮想流域アプローチの有用性を示した。"
+      ],
+      "limitations": [
+        "結果はベルリンの一流域をもとにした仮想流域によるものであり、18% という閾値は他地域では異なる可能性がある。",
+        "推定：シナリオは開発を不浸透率の変化として扱っており、具体的な NbS の設計を詳細には表現していない可能性がある。",
+        "結果はモデル構造と校正に依存し、モデルの不確実性の幅は抄録に示されていない。"
+      ],
+      "commentary": "計画にとって最も重要なのは閾値の知見である。舗装化の小幅な増加は吸収されうるが、ある点を超えると流出の挙動が変わる。透水性の土壌が夏の干ばつを悪化させうるという直感に反する指摘は、自然を基盤とした解決策には治水と水資源の確保とのトレードオフがあり、「透水性は高いほどよい」という単純な話ではないことを思い出させる。",
+      "keywords": [
+        "自然を基盤とした解決策",
+        "都市水文",
+        "低影響開発",
+        "トレーサー援用モデリング",
+        "不浸透率",
+        "ベルリン"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T00:29:27+00:00"
+}

@@ -1,0 +1,163 @@
+{
+  "id": "toward-civic-digital-twins-co-design-the-44c3ae3c",
+  "title": "Toward Civic Digital Twins: co-design the citizen-centric future of cities",
+  "authors": [
+    "Massimiliano Luca",
+    "Bruno Lepri",
+    "Riccardo Gallotti",
+    "Stefania Paolazzi",
+    "Mauro Bigi",
+    "Marco Pistore"
+  ],
+  "venue": "Frontiers in Big Data",
+  "published": "2026-12-02",
+  "doi": "10.3389/fdata.2026.2042880",
+  "url": "https://doi.org/10.3389/fdata.2026.2042880",
+  "pdf_url": "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2026.2042880/pdf",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W4405254051"
+  },
+  "topics": [
+    "urban-planning"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 36,
+  "open_access": true,
+  "journal_impact": 9.36,
+  "journal_h_index": 68,
+  "abstract_source": "Urban Digital Twins (UDTs) have become a reference paradigm for data-driven urban management, yet they mostly model the physical city and treat citizens as sources of data rather than as actors of urban change. We argue for a shift toward citizen-centric twins and introduce the concept of Civic Digital Twin (CDT). Beyond sensing the city, a CDT must model social dynamics, including cooperation and conflict among citizens and collectives, capture how urban transformation processes unfold, and serve as an engagement and co-design tool for civic stakeholders throughout the decision cycle. Building on the experience of the Bologna Digital Twin initiative, we outline the key components of a CDT and the technical research challenges it raises: the composition of micro-models, the management and communication of uncertainty, self-adaptation, and explainability and accountability.",
+  "analysis": {
+    "en": {
+      "title": "Toward Civic Digital Twins: co-design the citizen-centric future of cities",
+      "tldr": "Drawing on the Bologna Digital Twin initiative, the authors argue that urban digital twins should model citizens and social dynamics, not just the physical city, and set out the components and research challenges of a 'Civic Digital Twin'.",
+      "background": "Urban Digital Twins (UDTs) have become a common paradigm for data-driven urban management. Most, however, model the physical city and treat citizens as data sources rather than as actors who shape urban change.",
+      "objective": "To propose the concept of a Civic Digital Twin (CDT), a citizen-centric twin that supports engagement and co-design, and to identify the components and technical research challenges it involves.",
+      "methodology": "This is a conceptual perspective paper. Building on the experience of the Bologna Digital Twin initiative, the authors define what a CDT must do and outline its key components and open technical challenges. No empirical evaluation is reported in the abstract.",
+      "findings": [
+        "A CDT must go beyond sensing the city to model social dynamics, including cooperation and conflict among citizens and collectives.",
+        "It must capture how urban transformation processes unfold over time.",
+        "It should serve as an engagement and co-design tool for civic stakeholders throughout the decision cycle.",
+        "Key technical challenges are composing micro-models, managing and communicating uncertainty, self-adaptation, and explainability and accountability."
+      ],
+      "contributions": [
+        "Introduces and defines the Civic Digital Twin concept as a shift from physical to citizen-centric twins.",
+        "Grounds the proposal in a real city initiative (Bologna).",
+        "Sets out a research agenda of technical challenges for the field."
+      ],
+      "limitations": [
+        "The paper is a perspective; it does not present an implemented CDT or evidence that it improves decisions.",
+        "Likely: modelling cooperation and conflict among citizens raises data, privacy and representativeness issues that the abstract does not address.",
+        "Lessons from one city's initiative may not transfer directly to cities with different governance and data infrastructure."
+      ],
+      "commentary": "The critique is well aimed: many 'digital twins' are 3D models with sensor feeds, and planning decisions are made by people with competing interests. The hard part is the agenda the authors list, especially how to communicate uncertainty to citizens without either overselling or paralysing the model. Planners interested in participatory tools will find this a useful framing, though the practical test is still to come.",
+      "keywords": [
+        "Urban Digital Twin",
+        "Civic Digital Twin",
+        "Participatory Planning",
+        "Co-Design",
+        "Bologna",
+        "Smart Cities"
+      ]
+    },
+    "zh": {
+      "title": "迈向公民数字孪生：共同设计以市民为中心的城市未来",
+      "tldr": "作者基于博洛尼亚数字孪生项目的经验提出，城市数字孪生不应只模拟物理城市，还应模拟市民与社会动态，并阐述了“公民数字孪生”的组成部分与研究挑战。",
+      "background": "城市数字孪生（UDT）已成为数据驱动城市管理的常见范式。然而，大多数 UDT 只模拟物理城市，把市民视为数据来源，而非推动城市变化的行动者。",
+      "objective": "提出“公民数字孪生”（CDT）概念——一种支持公众参与和共同设计、以市民为中心的孪生系统，并识别其组成部分与技术研究挑战。",
+      "methodology": "本文为概念性观点论文。作者以博洛尼亚数字孪生项目的经验为基础，界定 CDT 应具备的功能，并概述其关键组成部分与尚待解决的技术难题。摘要中未报告实证评估。",
+      "findings": [
+        "CDT 不应止于感知城市，还须模拟社会动态，包括市民及群体之间的合作与冲突。",
+        "CDT 须刻画城市转型过程如何随时间展开。",
+        "CDT 应在整个决策周期中作为公民利益相关者的参与和共同设计工具。",
+        "主要技术挑战包括微观模型的组合、不确定性的管理与沟通、自适应，以及可解释性与问责。"
+      ],
+      "contributions": [
+        "提出并界定“公民数字孪生”概念，推动孪生系统从物理导向转向以市民为中心。",
+        "以真实城市项目（博洛尼亚）为依托提出构想。",
+        "为该领域提出了一份技术挑战研究议程。"
+      ],
+      "limitations": [
+        "本文为观点论文，未展示已实现的 CDT，也未提供其改善决策的证据。",
+        "推测：模拟市民间的合作与冲突会带来数据、隐私和代表性等问题，摘要未予讨论。",
+        "单一城市项目的经验未必能直接迁移到治理和数据基础设施不同的城市。"
+      ],
+      "commentary": "这一批评切中要害：许多“数字孪生”不过是接入传感器数据的三维模型，而规划决策是由利益各异的人做出的。真正的难点在于作者列出的议程，尤其是如何向市民沟通不确定性，既不夸大模型能力，也不让模型失去决策价值。关注参与式规划工具的规划者会觉得这一框架很有启发，但实际检验仍有待后续。",
+      "keywords": [
+        "城市数字孪生",
+        "公民数字孪生",
+        "参与式规划",
+        "共同设计",
+        "博洛尼亚",
+        "智慧城市"
+      ]
+    },
+    "zh-hant": {
+      "title": "邁向公民數位孿生：共同設計以市民為中心的城市未來",
+      "tldr": "作者以波隆那數位孿生計畫的經驗為基礎主張，城市數位孿生不應只模擬實體城市，也應模擬市民與社會動態，並闡述「公民數位孿生」的組成要素與研究挑戰。",
+      "background": "城市數位孿生（UDT）已成為資料驅動城市管理的常見典範。然而，多數 UDT 只模擬實體城市，將市民視為資料來源，而非推動城市變遷的行動者。",
+      "objective": "提出「公民數位孿生」（CDT）概念——一種支援公眾參與與共同設計、以市民為中心的孿生系統，並辨識其組成要素與技術研究挑戰。",
+      "methodology": "本文為概念性觀點論文。作者以波隆那數位孿生計畫的經驗為基礎，界定 CDT 應具備的功能，並概述其關鍵組成要素與尚待解決的技術難題。摘要中未報告實證評估。",
+      "findings": [
+        "CDT 不應止於感測城市，還須模擬社會動態，包括市民及群體之間的合作與衝突。",
+        "CDT 須描繪城市轉型過程如何隨時間展開。",
+        "CDT 應在整個決策週期中作為公民利害關係人的參與及共同設計工具。",
+        "主要技術挑戰包括微觀模型的組合、不確定性的管理與溝通、自我調適，以及可解釋性與問責。"
+      ],
+      "contributions": [
+        "提出並界定「公民數位孿生」概念，推動孿生系統從實體導向轉向以市民為中心。",
+        "以真實城市計畫（波隆那）為依據提出構想。",
+        "為該領域提出一份技術挑戰研究議程。"
+      ],
+      "limitations": [
+        "本文為觀點論文，未展示已實作的 CDT，也未提供其改善決策的證據。",
+        "推測：模擬市民間的合作與衝突會帶來資料、隱私與代表性等問題，摘要未加討論。",
+        "單一城市計畫的經驗未必能直接移轉至治理與資料基礎設施不同的城市。"
+      ],
+      "commentary": "這項批評切中要害：許多「數位孿生」只是接上感測器資料的三維模型，而規劃決策是由利益各異的人做出的。真正的難點在於作者列出的議程，尤其是如何向市民溝通不確定性，既不誇大模型能力，也不讓模型失去決策價值。關注參與式規劃工具的規劃者會覺得這個架構頗具啟發，但實際檢驗仍有待後續。",
+      "keywords": [
+        "城市數位孿生",
+        "公民數位孿生",
+        "參與式規劃",
+        "共同設計",
+        "波隆那",
+        "智慧城市"
+      ]
+    },
+    "ja": {
+      "title": "シビック・デジタルツインに向けて：市民中心の都市の未来を共創する",
+      "tldr": "ボローニャのデジタルツイン事業の経験をもとに、都市のデジタルツインは物理的な都市だけでなく市民と社会的ダイナミクスをモデル化すべきだと主張し、「シビック・デジタルツイン」の構成要素と研究課題を示した。",
+      "background": "都市デジタルツイン（UDT）はデータ駆動型の都市マネジメントの代表的なパラダイムとなっている。しかし多くは物理的な都市をモデル化するにとどまり、市民を都市を変える主体ではなくデータの提供源として扱っている。",
+      "objective": "市民の参加と共創を支える市民中心のツインとしてシビック・デジタルツイン（CDT）の概念を提案し、その構成要素と技術的な研究課題を明らかにすること。",
+      "methodology": "本論文は概念的な視点論文である。ボローニャ・デジタルツイン事業の経験に基づき、CDT が果たすべき機能を定義し、主要な構成要素と未解決の技術課題を概説している。抄録には実証的な評価は示されていない。",
+      "findings": [
+        "CDT は都市をセンシングするだけでなく、市民や集団間の協力と対立を含む社会的ダイナミクスをモデル化する必要がある。",
+        "CDT は都市変容のプロセスが時間とともにどのように進むかを捉える必要がある。",
+        "CDT は意思決定サイクル全体を通じて、市民ステークホルダーの参加・共創ツールとして機能すべきである。",
+        "主な技術課題は、ミクロモデルの統合、不確実性の管理と伝達、自己適応、説明可能性と説明責任である。"
+      ],
+      "contributions": [
+        "物理中心から市民中心のツインへの転換として、シビック・デジタルツインの概念を提示・定義した。",
+        "実在の都市の事業（ボローニャ）に基づいて提案を行った。",
+        "この分野の技術課題に関する研究アジェンダを示した。"
+      ],
+      "limitations": [
+        "本論文は視点論文であり、実装された CDT や、それが意思決定を改善するという証拠は示していない。",
+        "推定：市民間の協力と対立をモデル化することには、データ、プライバシー、代表性の問題が伴うが、抄録では扱われていない。",
+        "一都市の事業から得た教訓は、ガバナンスやデータ基盤が異なる都市にそのまま当てはまるとは限らない。"
+      ],
+      "commentary": "この批判は的を射ている。多くの「デジタルツイン」はセンサーデータをつないだ 3D モデルにすぎず、計画の意思決定は利害の異なる人々によって行われる。難しいのは著者が挙げる課題、特に不確実性を市民にどう伝えるかであり、モデルの能力を過大に見せず、かといって意思決定に役立たなくすることもない伝え方が求められる。参加型の計画ツールに関心のある計画者には有益な枠組みだが、実地での検証はこれからである。",
+      "keywords": [
+        "都市デジタルツイン",
+        "シビック・デジタルツイン",
+        "参加型計画",
+        "共創",
+        "ボローニャ",
+        "スマートシティ"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T00:29:27+00:00",
+  "featured": true
+}

@@ -1,0 +1,160 @@
+{
+  "id": "institutional-safeguards-for-urban-low-carbon-planning-09ca13e0",
+  "title": "Institutional Safeguards for Urban Low-Carbon Planning in China’s Building Sector",
+  "authors": [
+    "Meiliya Yusufujiang",
+    "Jing Fan"
+  ],
+  "venue": "World",
+  "published": "2026-12-03",
+  "doi": "10.3390/world7120216",
+  "url": "https://doi.org/10.3390/world7120216",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "urban-planning"
+  ],
+  "digest_date": "2026-12-04",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 6.37,
+  "journal_h_index": 36,
+  "abstract_source": "A city’s carbon target can influence a building permit when it translates into a requirement that a planning officer can check. Where is that requirement recorded, and who verifies it as construction proceeds? We compare 18 public planning, legislative and administrative records for Beijing, Shanghai and Shenzhen, tracing green building requirements from land supply through design review and completion. We purposively selected the three cities for their documented procedures. They are not nationally representative. The decisive record differs by city. Beijing prescribes a signed completion check against land conditions. In Shanghai, drawing reviewers must withhold certification when the green building review fails. Material changes to the approved section require renewed review. A Shenzhen permit specifies different minimum green building ratings for buildings on the same parcel. Public records also distinguish eligibility for a subsidy from award or payment, and an invitation to comment from a recorded change to a draft. These distinctions make it possible to examine legal authority, regulatory coordination, incentives and participation at the level of an individual decision. The records establish how requirements can be applied and show selected administrative decisions. Estimating energy savings attributable to these safeguards would require linked project and operating data.",
+  "analysis": {
+    "en": {
+      "title": "Institutional Safeguards for Urban Low-Carbon Planning in China’s Building Sector",
+      "tldr": "Tracing green building requirements through 18 public records in Beijing, Shanghai and Shenzhen, the study shows that each city anchors its carbon goals in a different decisive checkpoint, from signed completion checks to withheld drawing certification.",
+      "background": "A city's carbon target only influences a building permit when it becomes a requirement that a planning officer can check. It is often unclear where such requirements are recorded and who verifies them as construction proceeds.",
+      "objective": "To trace how green building requirements are recorded and verified from land supply through design review to completion in three Chinese cities.",
+      "methodology": "The authors compared 18 public planning, legislative and administrative records for Beijing, Shanghai and Shenzhen, following green building requirements through land supply, design review and completion. The cities were purposively selected for their documented procedures and are explicitly not nationally representative.",
+      "findings": [
+        "The decisive record differs by city.",
+        "Beijing prescribes a signed completion check against the conditions set at land supply.",
+        "In Shanghai, drawing reviewers must withhold certification when the green building review fails, and material changes to the approved section require renewed review.",
+        "A Shenzhen permit can specify different minimum green building ratings for buildings on the same parcel.",
+        "Public records distinguish eligibility for a subsidy from its award or payment, and an invitation to comment from a recorded change to a draft."
+      ],
+      "contributions": [
+        "Shows where, in practice, low-carbon building requirements become enforceable in three major Chinese cities.",
+        "Offers a record-level method for examining legal authority, regulatory coordination, incentives and participation in individual decisions.",
+        "Clarifies distinctions (eligibility versus payment, comment versus recorded change) that are often blurred in policy analysis."
+      ],
+      "limitations": [
+        "The three cities were purposively chosen and are not nationally representative (as the authors state).",
+        "The records show how requirements can be applied, not how often they are enforced in practice.",
+        "As the authors note, estimating energy savings from these safeguards would require linked project and operating data."
+      ],
+      "commentary": "This is a refreshingly concrete paper: instead of asking whether low-carbon policies 'work' in aggregate, it asks where exactly a planner can say no. The city differences are instructive for anyone designing permit procedures, though the absence of enforcement and outcome data means it describes the formal machinery rather than its real-world effect.",
+      "keywords": [
+        "Low-Carbon Planning",
+        "Green Building",
+        "Building Permits",
+        "Planning Regulation",
+        "China",
+        "Institutional Analysis"
+      ]
+    },
+    "zh": {
+      "title": "中国建筑领域城市低碳规划的制度保障",
+      "tldr": "研究通过梳理北京、上海、深圳的 18 份公开文件追踪绿色建筑要求，发现三市将碳目标落实在不同的关键审查节点上，从签字竣工核查到暂停施工图审查合格认定不等。",
+      "background": "城市的碳目标只有转化为规划人员可以核查的要求，才会影响建设许可。然而，这些要求记录在哪里、在施工过程中由谁核查，往往并不清楚。",
+      "objective": "追踪三个中国城市中绿色建筑要求从土地供应、设计审查到竣工验收的记录与核查方式。",
+      "methodology": "作者比较了北京、上海和深圳的 18 份公开的规划、立法和行政文件，追踪绿色建筑要求在土地供应、设计审查和竣工阶段的落实情况。三座城市因其程序有据可查而被有目的地选取，作者明确说明其不具全国代表性。",
+      "findings": [
+        "各城市起决定作用的文件环节不同。",
+        "北京规定须依据土地出让条件进行签字确认的竣工核查。",
+        "在上海，绿色建筑审查不通过时，施工图审查人员必须不予出具合格证明；对已批准内容的实质性变更须重新审查。",
+        "深圳的许可文件可对同一地块上的不同建筑规定不同的绿色建筑最低等级。",
+        "公开文件区分了补贴的申报资格与实际获批或发放，也区分了征求意见与草案的正式修改记录。"
+      ],
+      "contributions": [
+        "揭示了三座中国大城市中低碳建筑要求在实践中于何处具有可执行性。",
+        "提供一种以文件为单位、在具体决策层面考察法定权限、监管协调、激励与公众参与的方法。",
+        "厘清了政策分析中常被混淆的区分（资格与发放、征求意见与正式修改）。"
+      ],
+      "limitations": [
+        "三座城市为有目的选取，不具全国代表性（作者亦如此说明）。",
+        "文件显示的是要求可以如何执行，而非实践中执行的频率。",
+        "正如作者所指出，要估算这些保障措施带来的节能效果，需要关联项目与运行数据。"
+      ],
+      "commentary": "这是一篇难得具体的论文：它不问低碳政策总体上是否“有效”，而是追问规划人员究竟在哪个环节可以说“不”。三市的差异对设计审批程序的人很有参考价值；但由于缺少执行与成效数据，本文描述的是正式制度安排，而非其实际效果。",
+      "keywords": [
+        "低碳规划",
+        "绿色建筑",
+        "建设许可",
+        "规划管理",
+        "中国",
+        "制度分析"
+      ]
+    },
+    "zh-hant": {
+      "title": "中國建築領域城市低碳規劃的制度保障",
+      "tldr": "研究透過梳理北京、上海、深圳的 18 份公開文件追蹤綠色建築要求，發現三市將碳目標落實在不同的關鍵審查節點，從簽署竣工查核到暫緩核發施工圖審查合格證明不等。",
+      "background": "城市的碳目標唯有轉化為規劃人員可以查核的要求，才會影響建築許可。然而，這些要求記錄在何處、施工過程中由誰查核，往往並不清楚。",
+      "objective": "追蹤三個中國城市中綠色建築要求從土地供應、設計審查到竣工驗收的記錄與查核方式。",
+      "methodology": "作者比較北京、上海與深圳的 18 份公開規劃、立法與行政文件，追蹤綠色建築要求在土地供應、設計審查與竣工階段的落實情形。三座城市因其程序有據可查而被立意選取，作者明確說明其不具全國代表性。",
+      "findings": [
+        "各城市具決定性的文件環節不同。",
+        "北京規定須依土地出讓條件進行簽署確認的竣工查核。",
+        "在上海，綠色建築審查未通過時，施工圖審查人員必須暫不核發合格證明；對已核准內容的實質變更須重新審查。",
+        "深圳的許可文件可對同一基地上的不同建築規定不同的綠色建築最低等級。",
+        "公開文件區分了補助的申請資格與實際核定或撥付，也區分了徵詢意見與草案的正式修改紀錄。"
+      ],
+      "contributions": [
+        "揭示三座中國大城市中低碳建築要求在實務上於何處具有可執行性。",
+        "提供一種以文件為單位、在個別決策層面檢視法定權限、管制協調、誘因與公眾參與的方法。",
+        "釐清政策分析中常被混淆的區分（資格與撥付、徵詢意見與正式修改）。"
+      ],
+      "limitations": [
+        "三座城市為立意選取，不具全國代表性（作者亦如此說明）。",
+        "文件顯示的是要求可以如何執行，而非實務上執行的頻率。",
+        "如作者所指出，要估算這些保障措施帶來的節能效果，需要連結專案與營運資料。"
+      ],
+      "commentary": "這是一篇難得具體的論文：它不問低碳政策整體上是否「有效」，而是追問規劃人員究竟在哪個環節可以說「不」。三市的差異對設計審核程序的人很有參考價值；但由於缺乏執行與成效資料，本文描述的是正式制度安排，而非其實際效果。",
+      "keywords": [
+        "低碳規劃",
+        "綠色建築",
+        "建築許可",
+        "規劃管理",
+        "中國",
+        "制度分析"
+      ]
+    },
+    "ja": {
+      "title": "中国の建築部門における都市の低炭素計画を支える制度的セーフガード",
+      "tldr": "北京、上海、深圳の公開文書 18 件をもとにグリーンビルディング要件を追跡した結果、各都市が炭素目標を担保する決定的な審査段階は、署名付きの竣工検査から設計図審査の合格証明の留保まで、都市によって異なることが示された。",
+      "background": "都市の炭素目標が建築許可に影響を及ぼすのは、それが計画担当者が確認できる要件に置き換えられたときだけである。しかし、そうした要件がどこに記録され、工事の進行に伴い誰が確認するのかは、しばしば明らかでない。",
+      "objective": "中国の 3 都市において、グリーンビルディング要件が土地供給から設計審査、竣工までどのように記録され、検証されているかを追跡すること。",
+      "methodology": "北京、上海、深圳の計画・立法・行政に関する公開文書 18 件を比較し、土地供給、設計審査、竣工の各段階におけるグリーンビルディング要件の扱いを追跡した。3 都市は手続きが文書で確認できることから意図的に選ばれており、全国を代表するものではないと明記されている。",
+      "findings": [
+        "決定的な役割を果たす文書は都市によって異なる。",
+        "北京では、土地供給時の条件に照らした署名付きの竣工検査が定められている。",
+        "上海では、グリーンビルディング審査が不合格の場合、図面審査担当者は合格証明を出してはならず、承認済みの内容に重要な変更がある場合は再審査が必要となる。",
+        "深圳の許可では、同一敷地内の建物ごとに異なるグリーンビルディングの最低等級を定めることができる。",
+        "公開文書では、補助金の受給資格と実際の交付・支払い、意見募集と草案の正式な修正記録が区別されている。"
+      ],
+      "contributions": [
+        "中国の 3 大都市において、低炭素建築の要件が実際にどの段階で執行可能になるかを示した。",
+        "個々の意思決定のレベルで、法的権限、規制間の調整、インセンティブ、参加を検討する文書単位の手法を提示した。",
+        "政策分析でしばしば混同される区別（受給資格と支払い、意見募集と正式な修正）を明確にした。"
+      ],
+      "limitations": [
+        "3 都市は意図的に選ばれたもので、全国を代表するものではない（著者も明記）。",
+        "文書が示すのは要件の適用のされ方であり、実際にどの程度執行されているかではない。",
+        "著者も指摘するとおり、これらのセーフガードによる省エネ効果を推計するには、プロジェクトと運用のデータを結びつける必要がある。"
+      ],
+      "commentary": "低炭素政策が全体として「効いているか」を問うのではなく、計画担当者が具体的にどの段階で「否」と言えるのかを問う、珍しく具体的な論文である。都市間の違いは許認可手続きを設計する人にとって示唆に富むが、執行や成果のデータがないため、示されているのは実際の効果ではなく正式な制度の仕組みである。",
+      "keywords": [
+        "低炭素計画",
+        "グリーンビルディング",
+        "建築許可",
+        "計画規制",
+        "中国",
+        "制度分析"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-04T00:29:27+00:00"
+}

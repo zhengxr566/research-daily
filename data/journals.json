@@ -11,6 +11,18 @@
   "h_index": 439,
   "updated": "2026-12-04"
  },
+ "0022-1503": {
+  "name": "Journal of Heredity",
+  "impact": 2.58,
+  "h_index": 179,
+  "updated": "2026-12-04"
+ },
+ "0022-1694": {
+  "name": "Journal of Hydrology",
+  "impact": 8.64,
+  "h_index": 391,
+  "updated": "2026-12-04"
+ },
  "0022-2526": {
   "name": "Studies in Applied Mathematics",
   "impact": 2.49,
@@ -27,6 +39,12 @@
   "name": "Proceedings of the National Academy of Sciences",
   "impact": 10.62,
   "h_index": 1281,
+  "updated": "2026-12-04"
+ },
+ "0028-7091": {
+  "name": "Journal of Urban Health",
+  "impact": 4.02,
+  "h_index": 143,
   "updated": "2026-12-04"
  },
  "0096-6827": {
@@ -59,10 +77,28 @@
   "h_index": 236,
   "updated": "2026-12-04"
  },
+ "0306-8293": {
+  "name": "International Journal of Social Economics",
+  "impact": 5.1,
+  "h_index": 105,
+  "updated": "2026-12-04"
+ },
+ "0309-0728": {
+  "name": "Industrial Archaeology Review",
+  "impact": 0.16,
+  "h_index": 16,
+  "updated": "2026-12-04"
+ },
  "0361-1981": {
   "name": "Transportation Research Record Journal of the Transportation Research Board",
   "impact": 3.1,
   "h_index": 229,
+  "updated": "2026-12-04"
+ },
+ "0378-7796": {
+  "name": "Electric Power Systems Research",
+  "impact": 6.11,
+  "h_index": 187,
   "updated": "2026-12-04"
  },
  "0733-9402": {
@@ -81,6 +117,18 @@
   "name": "Turyzm/Tourism",
   "impact": 2.49,
   "h_index": 29,
+  "updated": "2026-12-04"
+ },
+ "0912-3814": {
+  "name": "Ecological Research",
+  "impact": 1.95,
+  "h_index": 118,
+  "updated": "2026-12-04"
+ },
+ "0950-2688": {
+  "name": "Epidemiology and Infection",
+  "impact": 3.22,
+  "h_index": 188,
   "updated": "2026-12-04"
  },
  "0966-6923": {
@@ -105,6 +153,12 @@
   "name": "Proceedings of the National Academy of Sciences",
   "impact": 10.62,
   "h_index": 1281,
+  "updated": "2026-12-04"
+ },
+ "1099-3460": {
+  "name": "Journal of Urban Health",
+  "impact": 4.02,
+  "h_index": 143,
   "updated": "2026-12-04"
  },
  "1313-8251": {
@@ -137,10 +191,52 @@
   "h_index": 439,
   "updated": "2026-12-04"
  },
+ "1440-1703": {
+  "name": "Ecological Research",
+  "impact": 1.95,
+  "h_index": 118,
+  "updated": "2026-12-04"
+ },
+ "1463-9076": {
+  "name": "Physical Chemistry Chemical Physics",
+  "impact": 3.14,
+  "h_index": 348,
+  "updated": "2026-12-04"
+ },
+ "1463-9084": {
+  "name": "Physical Chemistry Chemical Physics",
+  "impact": 3.14,
+  "h_index": 348,
+  "updated": "2026-12-04"
+ },
+ "1465-7333": {
+  "name": "Journal of Heredity",
+  "impact": 2.58,
+  "h_index": 179,
+  "updated": "2026-12-04"
+ },
  "1467-9590": {
   "name": "Studies in Applied Mathematics",
   "impact": 2.49,
   "h_index": 142,
+  "updated": "2026-12-04"
+ },
+ "1468-2869": {
+  "name": "Journal of Urban Health",
+  "impact": 4.02,
+  "h_index": 143,
+  "updated": "2026-12-04"
+ },
+ "1469-4409": {
+  "name": "Epidemiology and Infection",
+  "impact": 3.22,
+  "h_index": 188,
+  "updated": "2026-12-04"
+ },
+ "1471-8505": {
+  "name": "Journal of Heredity",
+  "impact": 2.58,
+  "h_index": 179,
   "updated": "2026-12-04"
  },
  "1476-1645": {
@@ -161,10 +257,46 @@
   "h_index": 236,
   "updated": "2026-12-04"
  },
+ "1544-8444": {
+  "name": "Population Space and Place",
+  "impact": 3.17,
+  "h_index": 134,
+  "updated": "2026-12-04"
+ },
+ "1544-8452": {
+  "name": "Population Space and Place",
+  "impact": 3.17,
+  "h_index": 134,
+  "updated": "2026-12-04"
+ },
  "1580-0466": {
   "name": "Economic and business review",
   "impact": 3.65,
   "h_index": 33,
+  "updated": "2026-12-04"
+ },
+ "1682-1750": {
+  "name": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+  "impact": 2.05,
+  "h_index": 102,
+  "updated": "2026-12-04"
+ },
+ "1682-1777": {
+  "name": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+  "impact": 2.05,
+  "h_index": 102,
+  "updated": "2026-12-04"
+ },
+ "1726-0531": {
+  "name": "Journal of Engineering Design and Technology",
+  "impact": 4.91,
+  "h_index": 68,
+  "updated": "2026-12-04"
+ },
+ "1726-4073": {
+  "name": "Journal of Engineering",
+  "impact": 0.95,
+  "h_index": 27,
   "updated": "2026-12-04"
  },
  "1742-7371": {
@@ -179,6 +311,12 @@
   "h_index": 37,
   "updated": "2026-12-04"
  },
+ "1745-8196": {
+  "name": "Industrial Archaeology Review",
+  "impact": 0.16,
+  "h_index": 16,
+  "updated": "2026-12-04"
+ },
  "1746-5664": {
   "name": "Journal of Modelling in Management",
   "impact": 9.06,
@@ -191,6 +329,12 @@
   "h_index": 70,
   "updated": "2026-12-04"
  },
+ "1751-231X": {
+  "name": "Water Practice & Technology",
+  "impact": 3.76,
+  "h_index": 47,
+  "updated": "2026-12-04"
+ },
  "1757-4323": {
   "name": "Asia-Pacific Journal of Business Administration",
   "impact": 12.23,
@@ -201,6 +345,18 @@
   "name": "Asia-Pacific Journal of Business Administration",
   "impact": 12.23,
   "h_index": 69,
+  "updated": "2026-12-04"
+ },
+ "1758-6712": {
+  "name": "International Journal of Social Economics",
+  "impact": 5.1,
+  "h_index": 105,
+  "updated": "2026-12-04"
+ },
+ "1758-8901": {
+  "name": "Journal of Engineering Design and Technology",
+  "impact": 4.91,
+  "h_index": 68,
   "updated": "2026-12-04"
  },
  "1793-6543": {
@@ -221,6 +377,12 @@
   "h_index": 222,
   "updated": "2026-12-04"
  },
+ "1873-2046": {
+  "name": "Electric Power Systems Research",
+  "impact": 6.11,
+  "h_index": 187,
+  "updated": "2026-12-04"
+ },
  "1873-6122": {
   "name": "Economic Modelling",
   "impact": 7.72,
@@ -233,10 +395,28 @@
   "h_index": 29,
   "updated": "2026-12-04"
  },
+ "1879-2707": {
+  "name": "Journal of Hydrology",
+  "impact": 8.64,
+  "h_index": 391,
+  "updated": "2026-12-04"
+ },
+ "1925-4423": {
+  "name": "International Journal of Contemporary Economics and Administrative Sciences",
+  "impact": 1.1,
+  "h_index": 18,
+  "updated": "2026-12-04"
+ },
  "1930-613X": {
   "name": "Military Medicine",
   "impact": 1.55,
   "h_index": 124,
+  "updated": "2026-12-04"
+ },
+ "1932-6203": {
+  "name": "PLoS ONE",
+  "impact": 4.42,
+  "h_index": 661,
   "updated": "2026-12-04"
  },
  "1943-5444": {
@@ -275,6 +455,18 @@
   "h_index": 493,
   "updated": "2026-12-04"
  },
+ "2050-7887": {
+  "name": "Environmental Science Processes & Impacts",
+  "impact": 4.46,
+  "h_index": 121,
+  "updated": "2026-12-04"
+ },
+ "2050-7895": {
+  "name": "Environmental Science Processes & Impacts",
+  "impact": 4.46,
+  "h_index": 121,
+  "updated": "2026-12-04"
+ },
  "2052-4463": {
   "name": "Scientific Data",
   "impact": 10.32,
@@ -285,6 +477,18 @@
   "name": "Sustainability",
   "impact": 8.33,
   "h_index": 395,
+  "updated": "2026-12-04"
+ },
+ "2073-4433": {
+  "name": "Atmosphere",
+  "impact": 3.68,
+  "h_index": 121,
+  "updated": "2026-12-04"
+ },
+ "2073-445X": {
+  "name": "Land",
+  "impact": 4.99,
+  "h_index": 126,
   "updated": "2026-12-04"
  },
  "2073-8994": {
@@ -317,6 +521,12 @@
   "h_index": 188,
   "updated": "2026-12-04"
  },
+ "2080-4075": {
+  "name": "Advances in Science and Technology – Research Journal",
+  "impact": 2.17,
+  "h_index": 34,
+  "updated": "2026-12-04"
+ },
  "2080-6922": {
   "name": "Turyzm/Tourism",
   "impact": 2.49,
@@ -333,6 +543,12 @@
   "name": "Communications in Transportation Research",
   "impact": 14.57,
   "h_index": 50,
+  "updated": "2026-12-04"
+ },
+ "2165-0020": {
+  "name": "Urban Planning and Transport Research",
+  "impact": 4.46,
+  "h_index": 33,
   "updated": "2026-12-04"
  },
  "2169-4052": {
@@ -353,6 +569,18 @@
   "h_index": 23,
   "updated": "2026-12-04"
  },
+ "2194-9034": {
+  "name": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+  "impact": 2.05,
+  "h_index": 102,
+  "updated": "2026-12-04"
+ },
+ "2220-9964": {
+  "name": "ISPRS International Journal of Geo-Information",
+  "impact": 4.9,
+  "h_index": 125,
+  "updated": "2026-12-04"
+ },
  "2227-9717": {
   "name": "Processes",
   "impact": 4.77,
@@ -363,6 +591,12 @@
   "name": "Science & Technology Studies",
   "impact": 1.44,
   "h_index": 46,
+  "updated": "2026-12-04"
+ },
+ "2296-2565": {
+  "name": "Frontiers in Public Health",
+  "impact": 6.17,
+  "h_index": 202,
   "updated": "2026-12-04"
  },
  "2296-665X": {
@@ -381,6 +615,12 @@
   "name": "Frontiers in Built Environment",
   "impact": 4.88,
   "h_index": 73,
+  "updated": "2026-12-04"
+ },
+ "2299-8624": {
+  "name": "Advances in Science and Technology – Research Journal",
+  "impact": 2.17,
+  "h_index": 34,
   "updated": "2026-12-04"
  },
  "2311-2042": {
@@ -461,6 +701,12 @@
   "h_index": 53,
   "updated": "2026-12-04"
  },
+ "2413-8851": {
+  "name": "Urban Science",
+  "impact": 5.96,
+  "h_index": 65,
+  "updated": "2026-12-04"
+ },
  "2456-2165": {
   "name": "International Journal of Innovative Science and Research Technology (IJISRT)",
   "impact": 0.62,
@@ -485,6 +731,30 @@
   "h_index": 11,
   "updated": "2026-12-04"
  },
+ "2520-3339": {
+  "name": "Journal of Engineering",
+  "impact": 0.95,
+  "h_index": 27,
+  "updated": "2026-12-04"
+ },
+ "2522-4875": {
+  "name": "New Design Ideas",
+  "impact": 2.52,
+  "h_index": 9,
+  "updated": "2026-12-04"
+ },
+ "2524-2148": {
+  "name": "New Design Ideas",
+  "impact": 2.52,
+  "h_index": 9,
+  "updated": "2026-12-04"
+ },
+ "2531-0488": {
+  "name": "RAUSP Management Journal",
+  "impact": 6.06,
+  "h_index": 45,
+  "updated": "2026-12-04"
+ },
  "2544-0853": {
   "name": "Przestrzeń Urbanistyka Architektura",
   "impact": 0.22,
@@ -497,6 +767,12 @@
   "h_index": 5,
   "updated": "2026-12-04"
  },
+ "2560-5372": {
+  "name": "Open Journal for Psychological Research",
+  "impact": 0.24,
+  "h_index": 9,
+  "updated": "2026-12-04"
+ },
  "2624-6511": {
   "name": "Smart Cities",
   "impact": 14.31,
@@ -507,6 +783,12 @@
   "name": "Journal of Cybersecurity and Privacy",
   "impact": 11.45,
   "h_index": 45,
+  "updated": "2026-12-04"
+ },
+ "2624-909X": {
+  "name": "Frontiers in Big Data",
+  "impact": 9.36,
+  "h_index": 68,
   "updated": "2026-12-04"
  },
  "2624-9634": {
@@ -563,6 +845,12 @@
   "h_index": 25,
   "updated": "2026-12-04"
  },
+ "2673-4060": {
+  "name": "World",
+  "impact": 6.37,
+  "h_index": 36,
+  "updated": "2026-12-04"
+ },
  "2673-7590": {
   "name": "Future Transportation",
   "impact": 4.57,
@@ -593,6 +881,12 @@
   "h_index": 4,
   "updated": "2026-12-04"
  },
+ "2731-9431": {
+  "name": "Discover Environment",
+  "impact": 8.16,
+  "h_index": 37,
+  "updated": "2026-12-04"
+ },
  "2735-4741": {
   "name": "Minia Journal of Tourism and Hospitality Research",
   "impact": 0.79,
@@ -609,6 +903,36 @@
   "name": "Advances in Economics Management and Political Sciences",
   "impact": 0.67,
   "h_index": 24,
+  "updated": "2026-12-04"
+ },
+ "2754-1231": {
+  "name": "Transactions in Urban Data Science and Technology",
+  "impact": 4.1,
+  "h_index": 11,
+  "updated": "2026-12-04"
+ },
+ "2754-124X": {
+  "name": "Transactions in Earth Environment and Sustainability",
+  "impact": 2.06,
+  "h_index": 7,
+  "updated": "2026-12-04"
+ },
+ "2755-2721": {
+  "name": "Applied and Computational Engineering",
+  "impact": 1.24,
+  "h_index": 45,
+  "updated": "2026-12-04"
+ },
+ "2755-273X": {
+  "name": "Applied and Computational Engineering",
+  "impact": 1.24,
+  "h_index": 45,
+  "updated": "2026-12-04"
+ },
+ "2767-3200": {
+  "name": "PLOS Climate",
+  "impact": 6.56,
+  "h_index": 45,
   "updated": "2026-12-04"
  },
  "2772-4247": {
@@ -629,10 +953,34 @@
   "h_index": 18,
   "updated": "2026-12-04"
  },
+ "2948-1589": {
+  "name": "Discover Geoscience",
+  "impact": 4.69,
+  "h_index": 22,
+  "updated": "2026-12-04"
+ },
+ "2957-9589": {
+  "name": "Journal of Urban Development and Management",
+  "impact": 2.82,
+  "h_index": 11,
+  "updated": "2026-12-04"
+ },
+ "2957-9597": {
+  "name": "Journal of Urban Development and Management",
+  "impact": 2.82,
+  "h_index": 11,
+  "updated": "2026-12-04"
+ },
  "2960-9984": {
   "name": "Health Policy Economics and Sociology",
   "impact": 0.17,
   "h_index": 4,
+  "updated": "2026-12-04"
+ },
+ "2985-5934": {
+  "name": "International Journal of Tourism Business Research",
+  "impact": 1.09,
+  "h_index": 6,
   "updated": "2026-12-04"
  },
  "2986-2183": {
@@ -645,6 +993,18 @@
   "name": "npj Sustainable Mobility and Transport",
   "impact": 8.0,
   "h_index": 17,
+  "updated": "2026-12-04"
+ },
+ "3006-5003": {
+  "name": "Urban geospatial planning and sustainability.",
+  "impact": 1.0,
+  "h_index": 1,
+  "updated": "2026-12-04"
+ },
+ "3006-5011": {
+  "name": "Urban geospatial planning and sustainability.",
+  "impact": 1.0,
+  "h_index": 1,
   "updated": "2026-12-04"
  },
  "3023-8978": {
@@ -665,6 +1025,12 @@
   "h_index": 6,
   "updated": "2026-12-04"
  },
+ "3033-0238": {
+  "name": "GeoStudies",
+  "impact": 0.71,
+  "h_index": 2,
+  "updated": "2026-12-04"
+ },
  "3052-878X": {
   "name": "Transport Phenomena",
   "impact": 0.0,
@@ -681,6 +1047,18 @@
   "name": "Academic Journal of Management Science and Engineering",
   "impact": 0.0,
   "h_index": 0,
+  "updated": "2026-12-04"
+ },
+ "3089-2082": {
+  "name": "CARONG Jurnal Pendidikan Sosial dan Humaniora",
+  "impact": 2.15,
+  "h_index": 12,
+  "updated": "2026-12-04"
+ },
+ "3089-3674": {
+  "name": "CARONG Jurnal Pendidikan Sosial dan Humaniora",
+  "impact": 2.15,
+  "h_index": 12,
   "updated": "2026-12-04"
  }
 }

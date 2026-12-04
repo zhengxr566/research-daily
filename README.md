@@ -75,7 +75,7 @@ python pipeline/import_manual.py work/candidates.json work/analyses.json --featu
 1. 推到 GitHub 仓库。
 2. 仓库 Settings → Secrets → Actions 添加 `ANTHROPIC_API_KEY`（必填），`OPENALEX_EMAIL`、`OPENALEX_API_KEY`、`S2_API_KEY`、`CROSSREF_MAILTO`（可选，提高限额）。注意：OpenAlex 无 key 时同一 IP 每天共用免费额度，用完后本次运行会自动跳过 OpenAlex、只用 Crossref 和 arXiv；建议免费申请 `OPENALEX_API_KEY`。
 3. Vercel 导入仓库（框架自动识别 Next.js），设置环境变量 `NEXT_PUBLIC_SITE_URL=https://你的域名`。
-4. **删除示例数据**：`data/papers/demo-*.json` 和 `data/weekly/2026-W49.json`（页面上标有"示例内容"）。
+4. 示例数据（`demo-*.json` 与示例周报）已于 2026-12-04 删除；代码仍会对 `demo: true` 的内容自动 noindex，需要演示时可再添加。
 5. Actions 页面手动触发一次 "Daily digest" 验证，之后每天自动运行。
 
 ## 调整领域与数量
