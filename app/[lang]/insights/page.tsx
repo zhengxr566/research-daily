@@ -3,6 +3,7 @@ import type { Lang } from "@/lib/types";
 import { alternates } from "@/lib/site";
 import { formatDate, t } from "@/lib/i18n";
 import { getInsights } from "@/lib/insights";
+import { getThemes } from "@/lib/data";
 import { DailyColumns, Legend, LinkMap, RankedBars, TableView, ThemeButterfly } from "@/components/Charts";
 import VizTooltip from "@/components/VizTooltip";
 import TrendExplorer from "@/components/TrendExplorer";
@@ -41,7 +42,23 @@ export default async function Insights({ params }: { params: Promise<{ lang: str
       </ul>
 
       <div style={{ marginTop: 32 }} />
-      <TrendExplorer items={ins.trendItems} themes={ins.trendThemes} labels={d.trend} lang={lang} />
+      <TrendExplorer
+        items={ins.trendItems}
+        themes={ins.trendThemes}
+        vocab={getThemes().map((th) => ({
+          theme: th.slug,
+          name: th.name[lang],
+          keywords: (th.keywords ?? []).map((k) => ({
+            id: k.id,
+            label: lang === "en" ? k.en[0] : `${k[lang][0]} · ${k.en[0]}`,
+            terms: [...k.en, ...k.zh, ...k["zh-hant"], ...k.ja],
+          })),
+        }))}
+        labels={{ ...d.trend, kwNote: d.kwNote }}
+        lang={lang}
+        methodHref={`/${lang}/method/#vocabulary`}
+        methodLabel={d.method}
+      />
 
       <div className="section-label">{d.themesLabel}</div>
       <div className="viz-grid">

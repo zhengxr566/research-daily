@@ -63,8 +63,19 @@ export default function DailyView({
           )}
           <li className="stats-link">
             <Link href={`/${lang}/insights/`}>{d.nav.insights} →</Link>
+            <Link href={`/${lang}/method/`}>{d.methodShort} →</Link>
           </li>
         </ul>
+        {report.coverage && (
+          <p className="coverage-line">
+            {d.coverageLine
+              .replace("{q}", String(report.coverage.queries))
+              .replace("{s}", String(report.coverage.stories))
+              .replace("{m}", String(report.coverage.multi_outlet_stories))
+              .replace("{p}", String(report.coverage.papers_candidates ?? "–"))
+              .replace("{n}", String(report.coverage.papers_selected ?? papers.length))}
+          </p>
+        )}
       </section>
 
       <div className="section-label" id="hotspots">
@@ -115,6 +126,11 @@ export default function DailyView({
               {tx(e.link) && <p className="brief note">{tx(e.link)}</p>}
               <div className="event-foot">
                 <ThemeChips slugs={e.themes} />
+                {!!e.criteria?.length && (
+                  <Link className="criteria" href={`/${lang}/method/#social-hotspot`}>
+                    {e.criteria.map((c) => d.criteria[c]).join(" · ")}
+                  </Link>
+                )}
                 {e.hotspot_ids
                   .filter((hid) => hsIndex.has(hid))
                   .map((hid) => (
@@ -126,6 +142,7 @@ export default function DailyView({
             </div>
             <span className="event-src meta">
               {e.source}
+              {e.outlets ? <><br /><span className="outlets">{d.outletsN.replace("{n}", String(e.outlets))}</span></> : null}
               <br />
               {formatDate(e.published, lang, { month: "short", day: "numeric" })}
             </span>

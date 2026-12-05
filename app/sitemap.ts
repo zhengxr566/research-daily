@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { p: "/", lastModified: latest, priority: 1 },
     { p: "/insights/", lastModified: latest, priority: 0.6 },
     { p: "/archive/", lastModified: latest, priority: 0.5 },
+    { p: "/method/", lastModified: latest, priority: 0.4 },
     { p: "/about/", priority: 0.4 },
     ...kinds.map((k) => ({ p: `/${k}/`, lastModified: reviews.find((r) => r.kind === k)!.updated, priority: 0.7 })),
     ...realDates.map((d) => ({ p: `/date/${d}/`, lastModified: d, priority: 0.6 })),

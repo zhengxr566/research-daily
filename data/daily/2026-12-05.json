@@ -1,10 +1,10 @@
 {
   "date": "2026-12-05",
   "overview": {
-    "en": "12 papers in 4 research hotspots and 5 social events, from Beijing Metro Line 22 to heavy rain in Chiba.",
-    "zh": "收录12篇论文、4个研究热点和5个社会事件，从北京地铁22号线到千叶暴雨。",
-    "zh-hant": "收錄12篇論文、4個研究熱點和5個社會事件，從北京地鐵22號線到千葉豪雨。",
-    "ja": "論文12本、研究ホットスポット4件、社会の出来事5件を収録。北京地下鉄22号線から千葉の豪雨まで。"
+    "en": "12 papers in 4 research hotspots and 6 social hotspots, led by a deadly tunnel crash in Fujian and heavy rain in Chiba.",
+    "zh": "收录12篇论文、4个研究热点和6个社会热点，包括福建隧道重大交通事故和千叶暴雨。",
+    "zh-hant": "收錄12篇論文、4個研究熱點和6個社會熱點，包括福建隧道重大交通事故和千葉豪雨。",
+    "ja": "論文12本、研究ホットスポット4件、社会のホットスポット6件。福建省のトンネル事故や千葉の豪雨など。"
   },
   "hotspots": [
     {
@@ -106,29 +106,32 @@
   ],
   "events": [
     {
-      "id": "e1",
       "title": {
-        "en": "Beijing Metro Line 22 about to open: Pinggu to central Beijing in 53 minutes",
-        "zh": "北京地铁22号线即将开通，平谷到城区仅53分钟",
-        "zh-hant": "北京地鐵22號線即將通車，平谷到城區僅53分鐘",
-        "ja": "北京地下鉄22号線が開業間近、平谷から市中心部まで53分"
+        "en": "Tunnel crash on the Shenhai Expressway in Fujian kills at least 22",
+        "zh": "沈海高速福建段隧道内发生交通事故，至少22人死亡",
+        "zh-hant": "沈海高速福建段隧道內發生交通事故，至少22人死亡",
+        "ja": "福建省の瀋海高速道路のトンネルで事故、少なくとも22人死亡"
       },
       "summary": {
-        "en": "The new line will cut the trip from outlying Pinggu to central Beijing to about 53 minutes.",
-        "zh": "新线开通后，远郊平谷到北京城区约需53分钟。",
-        "zh-hant": "新線通車後，遠郊平谷到北京城區約需53分鐘。",
-        "ja": "新線の開業で、郊外の平谷から北京中心部まで約53分になります。"
+        "en": "Headlines report 22 dead in a tunnel crash on the Fuding section; a Xinhua headline describes a tunnel fire and puts the toll at 26.",
+        "zh": "多家媒体标题称福鼎段隧道事故致22人死亡；新华网标题称隧道着火事故致26人死亡。",
+        "zh-hant": "多家媒體標題稱福鼎段隧道事故致22人死亡；新華網標題稱隧道起火事故致26人死亡。",
+        "ja": "福鼎区間のトンネル事故で22人死亡との見出しが多く、新華網の見出しはトンネル火災で26人死亡としています。"
       },
       "region": "china",
-      "source": "上观新闻",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ScUw5V3lEY0ltWkZFSWZla2ZtTDNneDlhUXFoUVNHS210MURZaC01d0NOVGFjMkZERXBGUVk0QUFNTHEwT2VwS1ByT0FXVFdoV0lDTmFRby1CVDZnSWc?oc=5",
+      "source": "中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05cnpXallGT1JMVG9EZTExNVRlak90clJ4YVEwQWY3aTRTbFNYYkxoLVZHYXFGaGZEa0QwSHE0T0VVbUZWUzF0UmE4U3pPTXJzQmhPOWZhZzlhUFdEbDdFbmhaSUVpMXI4?oc=5",
       "published": "2026-12-05",
-      "hotspot_ids": [
-        "h2"
-      ],
+      "hotspot_ids": [],
       "themes": [
-        "transit"
-      ]
+        "safety"
+      ],
+      "outlets": 4,
+      "criteria": [
+        "casualty",
+        "outlets"
+      ],
+      "id": "e1"
     },
     {
       "id": "e2",
@@ -151,84 +154,184 @@
       "hotspot_ids": [],
       "themes": [
         "climate"
-      ]
-    },
-    {
-      "id": "e3",
-      "title": {
-        "en": "Shanghai sets a December record high of 25.2°C",
-        "zh": "25.2℃！上海刷新12月历史最高温纪录",
-        "zh-hant": "25.2℃！上海刷新12月歷史最高溫紀錄",
-        "ja": "上海で12月の観測史上最高の25.2℃"
-      },
-      "summary": {
-        "en": "Shanghai reached 25.2°C, a new December high, before a sharp cool-down.",
-        "zh": "上海气温达25.2℃，刷新12月纪录，随后将急剧降温。",
-        "zh-hant": "上海氣溫達25.2℃，刷新12月紀錄，隨後將急遽降溫。",
-        "ja": "上海で25.2℃を記録し12月の最高を更新。その後は急激に冷え込む見込み。"
-      },
-      "region": "china",
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mTmxyWnd3VGl3SGdlNEh0b2kxTmg2TXlNdG90dEcwZjdEWG0xOGlMOUJYU3hnWjNHMERUTGJVNUV3cmxIUW1GdFRmQXhwQWYtQnhhNWI5U05jNi04V1UwZHQ4V3RNQjQ5RWYtZGVKbTFMcmZqWHZfNQ?oc=5",
-      "published": "2026-12-05",
-      "hotspot_ids": [
-        "h4"
       ],
-      "themes": [
-        "climate"
+      "outlets": 1,
+      "criteria": [
+        "casualty"
       ]
     },
     {
-      "id": "e4",
       "title": {
-        "en": "Ito, Shizuoka, starts public ride-sharing on 7 December",
-        "zh": "静冈县伊东市12月7日启动公共网约车",
-        "zh-hant": "靜岡縣伊東市12月7日啟動公共共乘服務",
-        "ja": "伊東市で公共ライドシェアが7日開始"
+        "en": "Japan considers extending barrier-free requirements to small buildings",
+        "zh": "日本政府研究将无障碍义务扩大至小型建筑",
+        "zh-hant": "日本政府研究將無障礙義務擴大至小型建築",
+        "ja": "バリアフリー義務、小規模建物へ拡大を国が検討"
       },
       "summary": {
-        "en": "The Shizuoka city launches a municipality-run ride-sharing service.",
-        "zh": "静冈县伊东市启动由市政府运营的网约车服务。",
-        "zh-hant": "靜岡縣伊東市啟動由市政府營運的共乘服務。",
-        "ja": "静岡県伊東市で自治体運営のライドシェアが始まります。"
+        "en": "The national government is considering widening barrier-free obligations to cover small buildings, possibly through legal amendments (Kyodo).",
+        "zh": "据共同社报道，日本政府正研究将无障碍义务扩大到小型建筑，并可能修改相关法令。",
+        "zh-hant": "據共同社報導，日本政府正研究將無障礙義務擴大到小型建築，並可能修改相關法令。",
+        "ja": "共同通信によると、国はバリアフリー義務の対象を小規模建物に広げることを検討しており、法令改正も視野に入れています。"
       },
       "region": "japan",
-      "source": "静岡新聞DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wdFNyeHhBR0pSaVIwMVA5d3lRbkxTb2xDLXM4czhtMmJUV29ycDhPaVdYQUhuRnNvRGdBOFRlTmJrYzVtNjRqdGQ4amdEZw?oc=5",
-      "published": "2026-12-04",
+      "source": "共同通信 (NEWSjp)",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16VnRVelNnRTc5eG90ZHoxU19hSTRzQUVCRFFXSmVKMzNJQWFIbHpBWWVmSVVGNzdtRGN3R1oxS3dOcElLcmE2ZWM4MnpsZw?oc=5",
+      "published": "2026-12-05",
+      "hotspot_ids": [],
+      "themes": [
+        "health",
+        "governance"
+      ],
+      "outlets": 6,
+      "criteria": [
+        "official",
+        "outlets"
+      ],
+      "id": "e3"
+    },
+    {
+      "title": {
+        "en": "Beijing plans to ease transfer and purchase rules for shared-ownership housing",
+        "zh": "北京拟放宽共有产权住房转让和申购条件",
+        "zh-hant": "北京擬放寬共有產權住房轉讓和申購條件",
+        "ja": "北京市、共有産権住宅の譲渡・購入条件の緩和を計画"
+      },
+      "summary": {
+        "en": "A draft policy would drop the holding-period limit on transferring ownership shares and relax eligibility to apply.",
+        "zh": "政策草案拟取消产权份额转让的持有年限限制，并放宽申购条件。",
+        "zh-hant": "政策草案擬取消產權份額轉讓的持有年限限制，並放寬申購條件。",
+        "ja": "持分譲渡の保有期間制限を撤廃し、申込条件を緩和する政策案です。"
+      },
+      "region": "china",
+      "source": "北京市人民政府",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lTWN3QVdhdFAxd1c0ekFjaWFKdEE0a0taNEZUak1lZFBuQkdWcHoxNHEyekdhVjJuTEIxY2NZVmxIWjMwVmZaT3Y1QnVHbkdSWnBHclFDbWJ5T3ZZRlNlQVVxSGFHN2RBMldpWU1kYlJIMk5zdm9jVHhFeDJTY1k?oc=5",
+      "published": "2026-12-05",
+      "hotspot_ids": [],
+      "themes": [
+        "housing"
+      ],
+      "outlets": 4,
+      "criteria": [
+        "official",
+        "outlets"
+      ],
+      "id": "e4"
+    },
+    {
+      "id": "e5",
+      "title": {
+        "en": "Beijing Metro Line 22 about to open: Pinggu to central Beijing in 53 minutes",
+        "zh": "北京地铁22号线即将开通，平谷到城区仅53分钟",
+        "zh-hant": "北京地鐵22號線即將通車，平谷到城區僅53分鐘",
+        "ja": "北京地下鉄22号線が開業間近、平谷から市中心部まで53分"
+      },
+      "summary": {
+        "en": "The new line will cut the trip from outlying Pinggu to central Beijing to about 53 minutes.",
+        "zh": "新线开通后，远郊平谷到北京城区约需53分钟。",
+        "zh-hant": "新線通車後，遠郊平谷到北京城區約需53分鐘。",
+        "ja": "新線の開業で、郊外の平谷から北京中心部まで約53分になります。"
+      },
+      "region": "china",
+      "source": "上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ScUw5V3lEY0ltWkZFSWZla2ZtTDNneDlhUXFoUVNHS210MURZaC01d0NOVGFjMkZERXBGUVk0QUFNTHEwT2VwS1ByT0FXVFdoV0lDTmFRby1CVDZnSWc?oc=5",
+      "published": "2026-12-05",
       "hotspot_ids": [
         "h2"
       ],
       "themes": [
         "transit"
+      ],
+      "outlets": 2,
+      "criteria": [
+        "official",
+        "outlets"
       ]
     },
     {
-      "id": "e5",
       "title": {
-        "en": "New York expands protected bike lanes on Brooklyn's Court Street",
-        "zh": "纽约扩建布鲁克林Court Street受保护自行车道",
-        "zh-hant": "紐約擴建布魯克林Court Street受保護自行車道",
-        "ja": "ニューヨーク、ブルックリンのコート・ストリートで保護型自転車レーンを拡張"
+        "en": "Nissan shows AI-driven autonomous driving tests, aiming for Level 4 services",
+        "zh": "日产公开AI自动驾驶测试，目标提供L4级服务",
+        "zh-hant": "日產公開AI自動駕駛測試，目標提供L4級服務",
+        "ja": "日産、AIで自動運転の実験を公開 「レベル4」でのサービス提供目指す"
       },
       "summary": {
-        "en": "New York City announced an expansion of protected bike lanes and safety upgrades on Court Street in Downtown Brooklyn.",
-        "zh": "纽约市宣布在布鲁克林市中心的Court Street扩建受保护自行车道，并进行安全改造。",
-        "zh-hant": "紐約市宣布在布魯克林市中心的Court Street擴建受保護自行車道，並進行安全改善。",
-        "ja": "ニューヨーク市は、ブルックリン中心部のコート・ストリートで保護型自転車レーンの拡張と安全対策の強化を発表しました。"
+        "en": "Nissan opened its AI autonomous-driving trials to the press, with the goal of offering Level 4 services.",
+        "zh": "日产向媒体公开了AI自动驾驶实验，目标是提供L4级自动驾驶服务。",
+        "zh-hant": "日產向媒體公開了AI自動駕駛實驗，目標是提供L4級自動駕駛服務。",
+        "ja": "日産はAIを使った自動運転の実験を公開し、レベル4でのサービス提供を目指すとしています。"
       },
-      "region": "americas",
-      "source": "NYC.gov",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX1VUWFpVeGYzbzRqN094RWpXMnFsX05RQVIwbV9ZVDJfZmx6ODRhWXdwTDJuZWN4Q2NFLXJxalNoV1B6b2lJWkhPaTV1ZzlxWGVRRHlKLW5TdDNOZ3BwenJpR2hZRDFINjBVU1lLZ0U4NXk4R0hGSVo2aEFxaEMxTHV6eEcxQ25hLXh1QVdJQUM2NkgwaEo1UmFTbE5VY2lkT3lSRmNubm5mSHFCQ0NNUQ?oc=5",
-      "published": "2026-12-04",
+      "region": "japan",
+      "source": "テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iSXZpTTdNWXEwNE1wRjF0dklwbWVCZjkwdEx3RWhBNzZHUU01X1Y2amE4NDdySmRLQ0FoR3NsN0Q5Vm5ETW5HeFZDUG1JaUp6SzlFWE9IZl9lV0puWkZJakh0LUtUaHRTWXJJNEtJUmVHUQ?oc=5",
+      "published": "2026-12-05",
       "hotspot_ids": [
-        "h2",
         "h3"
       ],
       "themes": [
-        "active",
-        "safety"
-      ]
+        "smart"
+      ],
+      "outlets": 4,
+      "criteria": [
+        "outlets"
+      ],
+      "id": "e6"
     }
-  ]
+  ],
+  "coverage": {
+    "queries": 99,
+    "failed": [
+      "zh:行道树"
+    ],
+    "items": 907,
+    "stories": 837,
+    "multi_outlet_stories": 41,
+    "papers_candidates": 188,
+    "papers_selected": 12,
+    "by_theme": {
+      "transit": {
+        "stories": 113,
+        "papers": 3
+      },
+      "active": {
+        "stories": 82,
+        "papers": 3
+      },
+      "safety": {
+        "stories": 78,
+        "papers": 3
+      },
+      "smart": {
+        "stories": 76,
+        "papers": 3
+      },
+      "behavior": {
+        "stories": 63,
+        "papers": 2
+      },
+      "housing": {
+        "stories": 79,
+        "papers": 0
+      },
+      "green": {
+        "stories": 66,
+        "papers": 4
+      },
+      "climate": {
+        "stories": 78,
+        "papers": 0
+      },
+      "heritage": {
+        "stories": 56,
+        "papers": 4
+      },
+      "health": {
+        "stories": 80,
+        "papers": 4
+      },
+      "governance": {
+        "stories": 73,
+        "papers": 0
+      }
+    }
+  }
 }

@@ -32,6 +32,7 @@ Vercel / Cloudflare Pages 监听 push → next build（静态导出）→ 上线
 | `/zh/date/2026-12-03/`、`/zh/archive/` | 历史存档 |
 | `/zh/search/` | 论文检索（标题/关键词/作者，按领域筛选） |
 | `/zh/keywords/` | 关键词追踪（保存在浏览器，未来可升级为 Premium 账号功能） |
+| `/zh/method/` | 方法与定义：受控关键词表（主题、纳入理由、各语言检索词）、研究热点与社会热点的定义、最新一天的覆盖情况、局限 |
 | `/zh/insights/` | 可视化：各主题研究 vs 社会、每日收录、热点–事件关联图、地区分布、高频关键词（构建时生成 SVG） |
 | `/zh/weekly/`、`/zh/monthly/`、`/zh/yearly/` | 周报 / 月报 / 年报（`data/weekly|monthly|yearly/<期>.json`） |
 | `/sitemap.xml`、`/robots.txt` | 自动生成，含所有语言版本 |
@@ -60,12 +61,19 @@ npm run dev            # http://localhost:3000
 
 | 指令示例 | Claude 执行的步骤 |
 |---|---|
-| “更新今日热点” | `run_daily.py --date D --topics city --export work/candidates-D.json` 抓论文；`news.py --date D` 抓 Google News（英/中/日）；阅读完整摘要和新闻标题，写 `work/daily-D.json`（3–5 个热点、3–5 个事件，每条一句话 + 1–3 个主题标签（`data/themes.json`）；论文简短摘要，四语）；`import_daily.py work/candidates-D.json work/daily-D.json` 导入 |
+| “更新今日热点” | `run_daily.py --date D --topics city --export work/candidates-D.json` 抓论文；`news.py --date D` 按受控词表（33 个关键词 × 英/中/日）检索 Google News 并把标题归并为事件、统计媒体数；按下方定义写 `work/daily-D.json`（3–5 个研究热点、3–6 个社会热点，每条一句话 + 1–3 个主题标签；事件附 `outlets`、`criteria`；论文简短摘要，四语）；`import_daily.py work/candidates-D.json work/daily-D.json --news work/news-D.json` 导入（同时写入当天覆盖情况） |
 | “写本周周报” | `period_digest.py weekly 2026-W49` 汇总本周日报 → 写 `data/weekly/2026-W49.json`（热点、事件、关联、研究空白、展望，四语） |
 | “更新本月月报” | `period_digest.py monthly 2026-12` → 写/覆盖 `data/monthly/2026-12.json`，更新 `updated` 日期 |
 | “写年报” | `period_digest.py yearly 2026`（同时列出各月月报）→ 写 `data/yearly/2026.json` |
 
-事件摘要只根据所链接报道的内容撰写，并链接原文。以下是旧的单篇完整解读流程（仍可用）：
+事件摘要只根据所链接报道的内容撰写，并链接原文。
+
+#### 关键词与热点的定义（网站 `/method/` 页面有四语说明）
+
+- **受控词表** [data/themes.json](data/themes.json)：11 个主题、33 个关键词，每个关键词有英/简/繁/日检索词（各语言第一个词用于新闻检索）和主题的纳入理由。论文相关性检查（`run_daily.py` 把英文词并入 `keywords`）与新闻检索用同一份词表。纳入条件：有专门期刊或稳定论文产出；在中国、日本或全球新闻中常见；足够具体、可检索（不收“可持续发展”这类宽泛词）。
+- **研究热点**：近 3 天、有摘要、通过词表相关性检查的论文中，按期刊影响力选最多 12 篇；其中 ≥2 篇共享同一主题即为热点，通常 3–5 个。
+- **社会热点**：同时满足 S1 在范围内（词表检索得到且与城市/交通/景观有关）、S2 48 小时内、S3 至少一项：(a) ≥2 家媒体报道 `outlets`、(b) 伤亡或重大灾害 `casualty`、(c) 政府政策/规划或重大基础设施、服务开通 `official`。选取顺序：(b) 全收 → (c) 且 ≥2 家媒体 → 其余按媒体数；通常 3–6 个。
+- **覆盖记录**：`news.py` 输出检索次数、条目数、事件数、多媒体事件数和各主题事件数；`import_daily.py --news` 把它和论文候选数一起写进日报 `coverage`，在日报页和 `/method/` 显示。以下是旧的单篇完整解读流程（仍可用）：
 
 ```powershell
 python pipeline/run_daily.py --export work/candidates.json

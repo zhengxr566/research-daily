@@ -44,6 +44,23 @@ export interface SocialEvent {
   published: string; // YYYY-MM-DD
   hotspot_ids: string[];
   themes?: string[];
+  outlets?: number; // distinct outlets found reporting it in the day's search (a lower bound)
+  criteria?: EventCriterion[]; // why it counts as a social hotspot (see the method page)
+}
+
+/** S3 criteria: at least one must hold for a news story to count as a social hotspot. */
+export type EventCriterion = "outlets" | "casualty" | "official";
+
+/** What was searched and found for one day, so gaps in coverage are visible. */
+export interface Coverage {
+  queries: number; // news searches run (keywords x languages)
+  failed?: string[];
+  items: number; // news items returned (deduplicated)
+  stories: number; // items grouped into stories
+  multi_outlet_stories: number; // stories reported by 2+ outlets
+  papers_candidates?: number; // on-topic papers found in the lookback window
+  papers_selected?: number;
+  by_theme: Record<string, { stories: number; papers?: number }>;
 }
 
 export interface DailyReport {
@@ -51,6 +68,7 @@ export interface DailyReport {
   overview: L<string>;
   hotspots: Hotspot[];
   events: SocialEvent[];
+  coverage?: Coverage;
 }
 
 export type PeriodKind = "weekly" | "monthly" | "yearly";
@@ -107,9 +125,20 @@ export interface Paper {
   demo?: boolean;
 }
 
+/** One keyword of the controlled vocabulary; the first term per language is the news search term. */
+export interface VocabKeyword {
+  id: string;
+  en: string[];
+  zh: string[];
+  "zh-hant": string[];
+  ja: string[];
+}
+
 export interface Theme {
   slug: string;
   name: Record<Lang, string>;
+  why?: Record<Lang, string>; // why this theme is in scope
+  keywords?: VocabKeyword[];
 }
 
 export interface Topic {

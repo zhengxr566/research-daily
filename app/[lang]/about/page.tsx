@@ -21,7 +21,7 @@ const COPY: Record<Lang, { intro: string; blocks: Block[]; editor: string; conta
       {
         "h": "Social events",
         "p": [
-          "Events come from public news searches (Google News) in English, Chinese and Japanese, with a focus on global, Chinese and Japanese news. We pick 3–5 events a day that matter for cities, transport or landscape, write our own short summary, and link each to the original report.",
+          "Events come from public news searches (Google News) in English, Chinese and Japanese, with a focus on global, Chinese and Japanese news. We pick 3–6 events a day that matter for cities, transport or landscape, write our own short summary, and link each to the original report.",
           "Each event has a note on how it relates to research, and to the day's hotspots where there is a link. Always check the original report: our summaries can be incomplete."
         ]
       },
@@ -60,7 +60,7 @@ const COPY: Record<Lang, { intro: string; blocks: Block[]; editor: string; conta
       {
         "h": "社会事件",
         "p": [
-          "事件来自公开新闻搜索（Google News）的英文、中文和日文结果，重点关注全球、中国和日本的新闻。每天挑选 3–5 个与城市、交通或景观相关的事件，由本站撰写简短摘要，并链接到原始报道。",
+          "事件来自公开新闻搜索（Google News）的英文、中文和日文结果，重点关注全球、中国和日本的新闻。每天挑选 3–6 个与城市、交通或景观相关的事件，由本站撰写简短摘要，并链接到原始报道。",
           "每个事件都附有与研究的关联说明，如与当天的研究热点相关也会标出。摘要可能不完整，请以原始报道为准。"
         ]
       },
@@ -99,7 +99,7 @@ const COPY: Record<Lang, { intro: string; blocks: Block[]; editor: string; conta
       {
         "h": "社會事件",
         "p": [
-          "事件來自公開新聞搜尋（Google News）的英文、中文和日文結果，重點關注全球、中國和日本的新聞。每天挑選 3–5 個與城市、交通或景觀相關的事件，由本站撰寫簡短摘要，並連結到原始報導。",
+          "事件來自公開新聞搜尋（Google News）的英文、中文和日文結果，重點關注全球、中國和日本的新聞。每天挑選 3–6 個與城市、交通或景觀相關的事件，由本站撰寫簡短摘要，並連結到原始報導。",
           "每個事件都附有與研究的關聯說明，如與當天的研究熱點相關也會標出。摘要可能不完整，請以原始報導為準。"
         ]
       },
@@ -138,7 +138,7 @@ const COPY: Record<Lang, { intro: string; blocks: Block[]; editor: string; conta
       {
         "h": "社会の出来事",
         "p": [
-          "出来事は公開ニュース検索（Google News）の英語・中国語・日本語の結果から、世界・中国・日本のニュースを中心に選びます。都市・交通・景観に関わる出来事を毎日3～5件選び、本サイトが短い要約を書き、元の報道にリンクします。",
+          "出来事は公開ニュース検索（Google News）の英語・中国語・日本語の結果から、世界・中国・日本のニュースを中心に選びます。都市・交通・景観に関わる出来事を毎日3～6件選び、本サイトが短い要約を書き、元の報道にリンクします。",
           "各出来事には研究との関係を記し、その日のホットスポットと関連する場合は示します。要約は不完全な場合があるため、必ず元の報道をご確認ください。"
         ]
       },
@@ -181,6 +181,7 @@ export default async function About({ params }: { params: Promise<{ lang: string
       <section className="hero">
         <h1 className="page-title">{t(lang).about}</h1>
         <p className="lead">{c.intro}</p>
+        <p><a href={`/${lang}/method/`}>{t(lang).method} →</a></p>
       </section>
       {c.blocks.map((b) => (
         <section key={b.h} className="analysis-section">

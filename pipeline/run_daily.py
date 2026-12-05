@@ -31,7 +31,15 @@ PAPERS = DATA / "papers"
 
 
 def load_config() -> dict:
-    return json.loads((DATA / "topics.json").read_text(encoding="utf-8"))
+    cfg = json.loads((DATA / "topics.json").read_text(encoding="utf-8"))
+    # the controlled vocabulary (English terms) is part of every topic's relevance check,
+    # so papers and news are filtered by the same keyword list
+    themes_file = DATA / "themes.json"
+    if themes_file.exists():
+        vocab = [term for th in json.loads(themes_file.read_text(encoding="utf-8")) for kw in th.get("keywords", []) for term in kw["en"]]
+        for t in cfg["topics"]:
+            t["keywords"] = list(dict.fromkeys([*t["keywords"], *vocab]))
+    return cfg
 
 
 def seen_keys() -> set[str]:
@@ -141,6 +149,7 @@ def main() -> None:
             pool.sort(key=lambda c: score(c, t["keywords"]), reverse=True)
         chosen = pool[: per_topic + s.get("spare_per_topic", 4)]
         for k, c in enumerate(chosen):
+            c["pool"] = len(pool)  # on-topic candidates before the cap, recorded as coverage
             c["_pick_topic"] = t["slug"]
             c["_spare"] = k >= per_topic  # only used if a top pick is rejected
         picked += chosen

@@ -349,3 +349,26 @@ a.tag:hover { border-color: var(--line-strong); color: var(--text); }
 .meter { display: block; height: 4px; border-radius: 2px; background: color-mix(in srgb, var(--viz-research) 35%, transparent); margin-top: 6px; overflow: hidden; text-transform: none; }
 .meter i { display: block; height: 100%; background: var(--viz-society); border-radius: 2px; }
 @media (max-width: 720px) { .trend-stats { grid-template-columns: 1fr; } }
+
+/* ---------- method page, coverage ---------- */
+.coverage-line { margin: 14px 0 0; font-size: 0.8rem; color: var(--muted); }
+.stats-link { display: flex; flex-direction: column; gap: 4px; }
+.event-foot .criteria { font-size: 0.72rem; color: var(--muted); border: 1px dashed var(--line); border-radius: 999px; padding: 1px 8px; text-decoration: none; }
+.event-foot .criteria:hover { color: var(--text); border-color: var(--muted); }
+.event-src .outlets { font-variant-numeric: tabular-nums; }
+.method-list { margin: 0 0 8px; padding-left: 1.2em; }
+.method-list li { margin: 6px 0; line-height: 1.6; }
+.method-table-wrap { overflow-x: auto; margin: 8px 0 28px; }
+.method-table { width: 100%; border-collapse: collapse; font-size: 0.84rem; line-height: 1.5; }
+.method-table th, .method-table td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
+.method-table thead th { font-size: 0.74rem; font-weight: 600; color: var(--muted); }
+.method-table tbody th { font-weight: 600; white-space: nowrap; }
+.method-table td:nth-child(2) { color: var(--muted); max-width: 30ch; }
+.method-table.compact { max-width: 420px; }
+.method-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+.kw-cells { list-style: none; margin: 0; padding: 0; }
+.kw-cells li { margin: 0 0 4px; }
+.cov-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 12px 0 16px; }
+.cov-kpis div { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.cov-kpis dt { font-size: 0.72rem; color: var(--muted); }
+.cov-kpis dd { margin: 2px 0 0; font-size: 1.15rem; font-weight: 600; font-variant-numeric: tabular-nums; }

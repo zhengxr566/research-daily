@@ -40,6 +40,8 @@ export default async function LangLayout({ children, params }: { children: React
           <div className="wrap">
             <span>{d.siteName} · {d.footer}</span>
             <span>
+              <a href={`/${lang}/method/`}>{d.method}</a>
+              {" · "}
               <a href={`/${lang}/about/`}>{d.about}</a>
               {" · "}
               <a href={`/${lang}/feed.xml`}>{d.rss}</a>

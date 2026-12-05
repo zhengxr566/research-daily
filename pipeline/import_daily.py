@@ -3,7 +3,7 @@
     python pipeline/run_daily.py --date D --topics city --export work/candidates-D.json
     python pipeline/news.py --date D
     # write work/daily-D.json (format below), then:
-    python pipeline/import_daily.py work/candidates-D.json work/daily-D.json
+    python pipeline/import_daily.py work/candidates-D.json work/daily-D.json --news work/news-D.json
 
 daily-D.json:
 {
@@ -11,11 +11,16 @@ daily-D.json:
   "overview": {"en": "...", "zh": "...", "zh-hant": "...", "ja": "..."},
   "hotspots": [{"id": "h1", "title": {...}, "summary": {...}, "themes": ["transit"], "paper_ids": ["<candidate id>", ...]}],
   "events": [{"id": "e1", "title": {...}, "summary": {...}, "themes": ["climate"], "region": "china",
-              "source": "Outlet", "url": "https://...", "published": "2026-12-05", "hotspot_ids": ["h1"]}],
+              "source": "Outlet", "url": "https://...", "published": "2026-12-05", "hotspot_ids": ["h1"],
+              "outlets": 3, "criteria": ["outlets", "official"]}],
   "papers": {"<candidate id>": {"en": {"title": "...", "tldr": "...", "keywords": [...]}, "zh": {...}, "zh-hant": {...}, "ja": {...}}}
 }
 Keep it brief: one-sentence summaries; "link" (a one-line research note) is optional.
 themes: 1-3 slugs from data/themes.json, used by the insights charts.
+criteria (social hotspot rule S3, at least one): "outlets" (2+ independent outlets), "casualty"
+(deaths/injuries or a major disaster), "official" (government policy/plan, or a major
+infrastructure opening/launch). outlets: distinct outlets for the story in news-D.json.
+--news stores the day's search coverage (and paper coverage from the candidates) in the report.
 Writes data/papers/<id>.json (topics ["city"]) and data/daily/<date>.json.
 """
 from __future__ import annotations
@@ -28,6 +33,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LANGS = ["en", "zh", "zh-hant", "ja"]
+CRITERIA = {"outlets", "casualty", "official"}
 REGIONS = {"global", "china", "japan", "asia", "europe", "americas", "other"}
 
 
@@ -36,11 +42,27 @@ def check_l(errors: list, where: str, x) -> None:
         errors.append(f"{where}: needs text in {LANGS}")
 
 
+def coverage(news: dict, cands: dict, papers: dict, hotspots: list[dict], themes: list[dict]) -> dict:
+    """News search coverage plus paper coverage. papers_candidates = on-topic papers in the lookback
+    window (before the per-day cap); by_theme papers = papers in that day's hotspots tagged with the theme."""
+    def theme_papers(slug: str) -> int:
+        return len({pid for h in hotspots if slug in h.get("themes", []) for pid in h.get("paper_ids", [])})
+    return {
+        "queries": news["queries"], "failed": news.get("failed", []), "items": news["items"], "stories": news["stories"],
+        "multi_outlet_stories": news["multi_outlet_stories"],
+        "papers_candidates": max((c.get("pool") or 0 for c in cands.values()), default=0) or len(cands),
+        "papers_selected": len(papers),
+        "by_theme": {th["slug"]: {"stories": news["by_theme"].get(th["slug"], {}).get("stories", 0),
+                                  "papers": theme_papers(th["slug"])} for th in themes},
+    }
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser()
     ap.add_argument("candidates")
     ap.add_argument("daily")
+    ap.add_argument("--news", help="work/news-D.json from news.py: adds search coverage to the report")
     ap.add_argument("--model", default="claude (manual, Claude Code session)")
     args = ap.parse_args()
 
@@ -48,7 +70,8 @@ def main() -> None:
     d = json.loads(Path(args.daily).read_text(encoding="utf-8"))
     papers = d.get("papers", {})
     existing = {p.stem for p in (ROOT / "data" / "papers").glob("*.json")}
-    theme_slugs = {t["slug"] for t in json.loads((ROOT / "data" / "themes.json").read_text(encoding="utf-8"))}
+    themes = json.loads((ROOT / "data" / "themes.json").read_text(encoding="utf-8"))
+    theme_slugs = {t["slug"] for t in themes}
 
     errors: list[str] = []
     date = d.get("date", "")
@@ -77,6 +100,11 @@ def main() -> None:
         for k in ("source", "url", "published"):
             if not e.get(k):
                 errors.append(f"event {e['id']}: missing {k}")
+        crit = e.get("criteria") or []
+        if not crit or set(crit) - CRITERIA:
+            errors.append(f"event {e['id']}: criteria must be 1+ of {sorted(CRITERIA)}")
+        if "outlets" in crit and (e.get("outlets") or 0) < 2:
+            errors.append(f"event {e['id']}: criterion 'outlets' needs outlets >= 2")
         bad = [x for x in e.get("hotspot_ids", []) if x not in hids]
         if bad:
             errors.append(f"event {e['id']}: unknown hotspots {bad}")
@@ -106,6 +134,8 @@ def main() -> None:
         }
         (ROOT / "data" / "papers" / f"{pid}.json").write_text(json.dumps(paper, ensure_ascii=False, indent=2), encoding="utf-8")
     report = {k: d[k] for k in ("date", "overview", "hotspots", "events")}
+    if args.news:
+        report["coverage"] = coverage(json.loads(Path(args.news).read_text(encoding="utf-8"))["coverage"], cands, papers, d["hotspots"], themes)
     out = ROOT / "data" / "daily" / f"{date}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")

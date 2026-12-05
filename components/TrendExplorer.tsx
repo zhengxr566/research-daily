@@ -32,6 +32,22 @@ export interface TrendLabels {
   day: string;
   week: string;
   noMatch: string;
+  kwNote: string;
+}
+
+/** Controlled vocabulary for the keyword filter, grouped by theme (see the method page). */
+export interface TrendVocab {
+  theme: string;
+  name: string;
+  keywords: { id: string; label: string; terms: string[] }[];
+}
+
+/** Latin terms match whole words (so "ev" does not match "every"); CJK terms match as substrings. */
+function termMatcher(terms: string[]) {
+  const latin = terms.filter((t) => /^[\x00-\x7f]+$/.test(t)).map((t) => t.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  const cjk = terms.filter((t) => !/^[\x00-\x7f]+$/.test(t)).map((t) => t.toLowerCase());
+  const re = latin.length ? new RegExp(`\\b(?:${latin.join("|")})\\b`) : null;
+  return (text: string) => (re ? re.test(text) : false) || cjk.some((t) => text.includes(t));
 }
 
 const DAY = 86400000;
@@ -64,7 +80,15 @@ function corrAtLag(r: number[], s: number[], lag: number) {
   return dx && dy ? num / Math.sqrt(dx * dy) : NaN;
 }
 
-export default function TrendExplorer({ items, themes, labels, lang }: { items: TrendItem[]; themes: { slug: string; name: string; n: number }[]; labels: L10n; lang: Lang }) {
+export default function TrendExplorer({ items, themes, vocab, labels, lang, methodHref, methodLabel }: {
+  items: TrendItem[];
+  themes: { slug: string; name: string; n: number }[];
+  vocab: TrendVocab[];
+  labels: L10n;
+  lang: Lang;
+  methodHref: string;
+  methodLabel: string;
+}) {
   const [theme, setTheme] = useState<string>("");
   const [kw, setKw] = useState("");
   const [gran, setGran] = useState<"day" | "week">("day");
@@ -73,8 +97,9 @@ export default function TrendExplorer({ items, themes, labels, lang }: { items: 
   const svgRef = useRef<SVGSVGElement>(null);
 
   const series = useMemo(() => {
-    const q = kw.trim().toLowerCase();
-    const hit = items.filter((it) => (!theme || it.themes.includes(theme)) && (!q || it.text.includes(q)));
+    const terms = kw ? vocab.flatMap((v) => v.keywords).find((k) => k.id === kw)?.terms ?? [] : [];
+    const match = terms.length ? termMatcher(terms) : null;
+    const hit = items.filter((it) => (!theme || it.themes.includes(theme)) && (!match || match(it.text)));
     const dates = items.map((i) => i.date).sort();
     if (!dates.length) return { keys: [] as string[], r: [] as number[], s: [] as number[], hit };
     const keys: string[] = [];
@@ -92,7 +117,7 @@ export default function TrendExplorer({ items, themes, labels, lang }: { items: 
     }
     if (cum) for (let i = 1; i < keys.length; i++) { r[i] += r[i - 1]; s[i] += s[i - 1]; }
     return { keys, r, s, hit };
-  }, [items, theme, kw, gran, cum]);
+  }, [items, vocab, theme, kw, gran, cum]);
 
   // indicators are computed on the per-period (non-cumulative) counts
   const stats = useMemo(() => {
@@ -143,7 +168,7 @@ export default function TrendExplorer({ items, themes, labels, lang }: { items: 
   return (
     <section className="card viz-card wide viz trend">
       <h2>{L.title}</h2>
-      <p className="viz-note">{L.note}</p>
+      <p className="viz-note">{L.note} {L.kwNote} <a href={methodHref}>{methodLabel} →</a></p>
 
       <div className="trend-controls">
         <div className="seg" role="group">
@@ -154,7 +179,14 @@ export default function TrendExplorer({ items, themes, labels, lang }: { items: 
           <input type="checkbox" checked={cum} onChange={(e) => setCum(e.target.checked)} />
           {L.cumulative}
         </label>
-        <input className="trend-search" type="search" placeholder={L.keyword} value={kw} onChange={(e) => setKw(e.target.value)} />
+        <select className="trend-search" aria-label={L.keyword} value={kw} onChange={(e) => setKw(e.target.value)}>
+          <option value="">{L.keyword}</option>
+          {vocab.map((v) => (
+            <optgroup key={v.theme} label={v.name}>
+              {v.keywords.map((k) => <option key={k.id} value={k.id}>{k.label}</option>)}
+            </optgroup>
+          ))}
+        </select>
       </div>
       <div className="filters trend-themes">
         <button className={`chip ${theme === "" ? "on" : ""}`} onClick={() => setTheme("")}>{L.all}</button>
