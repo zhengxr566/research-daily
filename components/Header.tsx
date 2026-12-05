@@ -12,8 +12,9 @@ export default function Header({ lang }: { lang: Lang }) {
         <Link href={`${base}/`} className="brand">Research<span>Daily</span></Link>
         <nav className="nav">
           <Link href={`${base}/`}>{d.nav.digest}</Link>
-          <Link href={`${base}/topics/`}>{d.nav.topics}</Link>
           <Link href={`${base}/weekly/`}>{d.nav.weekly}</Link>
+          <Link href={`${base}/monthly/`}>{d.nav.monthly}</Link>
+          <Link href={`${base}/yearly/`}>{d.nav.yearly}</Link>
           <Link href={`${base}/archive/`}>{d.nav.archive}</Link>
           <Link href={`${base}/search/`}>{d.nav.search}</Link>
           <Link href={`${base}/keywords/`}>{d.nav.keywords}</Link>

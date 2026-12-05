@@ -1,0 +1,80 @@
+{
+  "id": "the-urban-environment-as-a-modifiable-determinant-2be75983",
+  "title": "The Urban Environment as a Modifiable Determinant of Childhood Obesity: A Narrative Review",
+  "authors": [
+    "Debora Porri",
+    "Tommaso Aversa",
+    "Domenico Corica",
+    "Giorgia Pepe",
+    "Mariella Valenzise",
+    "Maria Francesca Messina",
+    "Cecilia Lugarà",
+    "Alessandra Li Pomi",
+    "Elisa La Rosa",
+    "Fabio Molino",
+    "Giuliana Putrino",
+    "Malgorzata Wasniewska"
+  ],
+  "venue": "Urban Science",
+  "published": "2026-12-02",
+  "doi": "10.3390/urbansci10120706",
+  "url": "https://doi.org/10.3390/urbansci10120706",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {
+    "s2": "296958419"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-05",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 5.96,
+  "journal_h_index": 65,
+  "abstract_source": "Childhood obesity represents a serious public health concern, driven by a complex interplay of individual, behavioral, socioeconomic, and environmental factors. In increasingly urbanized societies, attention has focused on the role of urban environments in shaping children’s daily behaviors and, consequently, their risk of overweight and obesity. Features of the built environment, including urban form, neighborhood design, walkability, access to recreational spaces, and road connectivity, can influence opportunities for physical activity and sedentary behaviors. Active mobility, particularly walking and cycling for daily commuting and school, represents an important channel through which urban design and transportation infrastructure can contribute to children’s habitual physical activity. At the same time, the spatial distribution and accessibility of food outlets influence exposure to healthy and unhealthy food options and can impact eating behaviors. These environmental dimensions do not operate independently but interact with socioeconomic and contextual factors, potentially contributing to inequalities in childhood obesity risk. Using a targeted narrative synthesis of peer-reviewed literature retrieved from PubMed, this review examines the urban environment as a potential modifiable factor in childhood obesity, focusing on three interconnected domains: the built environment, active mobility, and the food environment. Although urban attributes show consistent associations with daily physical activity and dietary behaviors, causal inference regarding adiposity outcomes remains limited by predominantly observational designs, heterogeneous exposure definitions, evidence overlap across reviews, and limited geographical transferability Integrating health considerations into spatial planning, transportation policies, and local food environments can contribute to comprehensive and equitable strategies for childhood obesity prevention.",
+  "analysis": {
+    "en": {
+      "title": "The Urban Environment as a Modifiable Determinant of Childhood Obesity: A Narrative Review",
+      "tldr": "A narrative review finds that walkability, active travel to school and access to food outlets are consistently associated with children's activity and diet, but causal evidence for effects on obesity is still limited.",
+      "keywords": [
+        "childhood obesity",
+        "built environment",
+        "active mobility",
+        "food environment"
+      ]
+    },
+    "zh": {
+      "title": "城市环境作为儿童肥胖的可改变决定因素：叙述性综述",
+      "tldr": "一篇叙述性综述发现，步行友好度、步行或骑车上学以及食品店的可达性与儿童的活动量和饮食持续相关，但其对肥胖影响的因果证据仍然有限。",
+      "keywords": [
+        "儿童肥胖",
+        "建成环境",
+        "主动出行",
+        "食物环境"
+      ]
+    },
+    "zh-hant": {
+      "title": "城市環境作為兒童肥胖的可改變決定因素：敘述性綜述",
+      "tldr": "一篇敘述性綜述發現，步行友善度、步行或騎車上學以及食品店的可及性與兒童的活動量和飲食持續相關，但其對肥胖影響的因果證據仍然有限。",
+      "keywords": [
+        "兒童肥胖",
+        "建成環境",
+        "主動出行",
+        "食物環境"
+      ]
+    },
+    "ja": {
+      "title": "子どもの肥満の変更可能な決定要因としての都市環境：ナラティブレビュー",
+      "tldr": "ナラティブレビューにより、歩きやすさ、徒歩・自転車での通学、食料品店へのアクセスは子どもの活動量や食生活と一貫して関連しているものの、肥満への因果的な効果の証拠はまだ限られていることが示されました。",
+      "keywords": [
+        "子どもの肥満",
+        "建造環境",
+        "アクティブモビリティ",
+        "食環境"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-05T12:40:19+00:00"
+}

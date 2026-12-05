@@ -1,97 +1,63 @@
 {
   "settings": {
     "lookback_days": 3,
-    "max_per_topic": 5,
-    "max_per_day": 20,
+    "max_per_topic": 12,
+    "max_per_day": 12,
     "rank_by": "journal_impact",
-    "spare_per_topic": 4,
+    "spare_per_topic": 8,
     "candidates_per_source": 60
   },
   "topics": [
     {
-      "slug": "urban-planning",
+      "slug": "city",
       "primary": true,
       "name": {
-        "en": "Urban Planning & Landscape",
-        "zh": "城市规划与景观",
-        "zh-hant": "城市規劃與景觀",
-        "ja": "都市計画・ランドスケープ"
+        "en": "Cities, Transport & Landscape",
+        "zh": "城市·交通·景观",
+        "zh-hant": "城市·交通·景觀",
+        "ja": "都市・交通・景観"
       },
       "description": {
-        "en": "Urban planning, landscape architecture, green infrastructure, urban greening and spatial analysis.",
-        "zh": "城市规划、景观设计、绿色基础设施、城市绿化与空间分析。",
-        "zh-hant": "城市規劃、景觀設計、綠色基礎設施、城市綠化與空間分析。",
-        "ja": "都市計画、ランドスケープアーキテクチャ、グリーンインフラ、都市緑化、空間分析。"
+        "en": "Urban planning, mobility and transport, landscape and green infrastructure: daily research hotspots and the social events they relate to.",
+        "zh": "城市规划、交通出行、景观与绿色基础设施：每日研究热点及其相关社会事件。",
+        "zh-hant": "城市規劃、交通運輸、景觀與綠色基礎設施：每日研究熱點及其相關社會事件。",
+        "ja": "都市計画、交通・モビリティ、景観・グリーンインフラ：毎日の研究ホットスポットと関連する社会の出来事。"
       },
       "openalex_queries": [
         "urban planning",
+        "urban renewal",
+        "public transit",
+        "travel behavior",
+        "traffic safety",
+        "walkability",
         "landscape architecture",
-        "green infrastructure",
         "urban green space",
+        "green infrastructure",
         "urban heat island"
       ],
-      "crossref_issns": ["0169-2046", "0042-0980", "2399-8083", "0733-9488", "1618-8667", "0264-2751", "2413-8851"],
-      "crossref_queries": ["urban planning", "urban green space"],
-      "arxiv_query": "abs:\"urban planning\" OR abs:\"green space\" OR abs:\"urban form\"",
-      "keywords": ["urban", "city", "landscape", "green space", "green infrastructure", "park", "planning", "land use", "street", "neighborhood", "heat island", "vegetation"]
-    },
-    {
-      "slug": "ai-research",
-      "name": {
-        "en": "Artificial Intelligence",
-        "zh": "人工智能",
-        "zh-hant": "人工智慧",
-        "ja": "人工知能"
-      },
-      "description": {
-        "en": "Large language models, machine learning, computer vision and applied AI.",
-        "zh": "大语言模型、机器学习、计算机视觉与 AI 应用。",
-        "zh-hant": "大型語言模型、機器學習、電腦視覺與 AI 應用。",
-        "ja": "大規模言語モデル、機械学習、コンピュータビジョン、AI 応用。"
-      },
-      "openalex_queries": ["large language model", "foundation model", "vision language model"],
-      "arxiv_query": "cat:cs.CL OR cat:cs.LG OR cat:cs.CV OR cat:cs.AI",
-      "keywords": ["language model", "llm", "transformer", "deep learning", "neural", "machine learning", "vision", "multimodal", "agent", "benchmark"]
-    },
-    {
-      "slug": "transportation",
-      "name": {
-        "en": "Transportation & Mobility",
-        "zh": "交通与出行",
-        "zh-hant": "交通與出行",
-        "ja": "交通・モビリティ"
-      },
-      "description": {
-        "en": "Transport planning, OD analysis, walking behaviour, mobility and road networks.",
-        "zh": "交通规划、OD 分析、步行行为、出行与道路网络。",
-        "zh-hant": "交通規劃、OD 分析、步行行為、出行與道路網路。",
-        "ja": "交通計画、OD 分析、歩行行動、モビリティ、道路ネットワーク。"
-      },
-      "openalex_queries": ["travel behavior", "walkability", "human mobility", "public transit", "origin-destination"],
-      "crossref_issns": ["0361-1981", "2169-4052", "0965-8564", "0191-2615", "0968-090X", "1361-9209", "1366-5545", "1369-8478", "0966-6923", "0967-070X", "2214-367X", "0049-4488", "0144-1647", "2473-2907", "2673-7590", "2652-8800", "2213-624X", "2772-4247"],
-      "crossref_queries": ["public transport", "travel behaviour", "traffic safety", "road traffic"],
-      "arxiv_query": "abs:\"human mobility\" OR abs:\"traffic forecasting\" OR abs:\"public transit\"",
-      "keywords": ["mobility", "transport", "transportation", "transit", "traffic", "walking", "walkability", "cycling", "travel", "trip", "road network", "origin-destination", "vehicle", "road", "congestion", "metro", "bus", "railway", "commuter", "commuting", "driver", "pedestrian", "intersection", "evacuation"]
-    },
-    {
-      "slug": "geospatial",
-      "name": {
-        "en": "Geospatial Science",
-        "zh": "地理空间科学",
-        "zh-hant": "地理空間科學",
-        "ja": "地理空間科学"
-      },
-      "description": {
-        "en": "GIS, remote sensing, spatial statistics and GeoAI.",
-        "zh": "GIS、遥感、空间统计与地理人工智能。",
-        "zh-hant": "GIS、遙測、空間統計與地理人工智慧。",
-        "ja": "GIS、リモートセンシング、空間統計、GeoAI。"
-      },
-      "openalex_queries": ["remote sensing", "GeoAI", "spatial statistics", "street view imagery"],
-      "crossref_issns": ["1365-8816", "2072-4292", "2220-9964", "0924-2716", "0198-9715"],
-      "crossref_queries": ["GIS", "remote sensing"],
-      "arxiv_query": "cat:physics.geo-ph OR abs:\"remote sensing\" OR abs:\"geospatial\"",
-      "keywords": ["gis", "remote sensing", "satellite", "spatial", "geospatial", "geoai", "lidar", "street view", "spatiotemporal", "land cover"]
+      "crossref_issns": [
+        "0169-2046", "0042-0980", "2399-8083", "0733-9488", "1618-8667", "0264-2751", "2413-8851",
+        "0142-6397", "0921-2973", "1862-6033",
+        "0361-1981", "2169-4052", "0965-8564", "0191-2615", "0968-090X", "1361-9209", "1366-5545",
+        "1369-8478", "0966-6923", "0967-070X", "2214-367X", "0049-4488", "0144-1647", "2473-2907",
+        "2673-7590", "2652-8800", "2213-624X", "2772-4247"
+      ],
+      "crossref_queries": [
+        "urban planning",
+        "urban green space",
+        "landscape planning",
+        "public transport",
+        "travel behaviour",
+        "traffic safety"
+      ],
+      "arxiv_query": "abs:\"urban planning\" OR abs:\"human mobility\" OR abs:\"public transit\" OR abs:\"green space\"",
+      "keywords": [
+        "urban", "city", "cities", "planning", "land use", "street", "neighborhood", "neighbourhood", "housing",
+        "landscape", "green space", "green infrastructure", "park", "vegetation", "heat island", "greenery",
+        "mobility", "transport", "transportation", "transit", "traffic", "walking", "walkability", "cycling",
+        "travel", "trip", "road network", "origin-destination", "vehicle", "road", "congestion", "metro", "bus",
+        "railway", "commuter", "commuting", "pedestrian", "intersection", "evacuation", "flood"
+      ]
     }
   ]
 }

@@ -1,0 +1,72 @@
+{
+  "id": "the-policy-integration-of-micromobility-with-urban-c12ca526",
+  "title": "The Policy Integration of Micromobility with Urban Public Transport: A Systematic Review of Recent Developments",
+  "authors": [
+    "Fabrizio Micari",
+    "Giuseppe Salvo",
+    "Manuela Caspio",
+    "Luigi Sanfilippo"
+  ],
+  "venue": "Sustainability",
+  "published": "2026-12-02",
+  "doi": "10.3390/su182312330",
+  "url": "https://doi.org/10.3390/su182312330",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {
+    "s2": "296945019"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-05",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.33,
+  "journal_h_index": 395,
+  "abstract_source": "Micromobility has emerged as a promising component of sustainable urban transport systems, offering opportunities to improve first- and last-mile connectivity and reduce dependence on private motorized vehicles. However, evidence regarding its integration with public transport and its contribution to sustainability objectives remains fragmented. This study presents a systematic review of the literature on micromobility and its integration with urban public transport systems. Following the PRISMA methodology, the most recent articles were identified through Scopus and the Science Database and screened according to predefined eligibility criteria. A total of 29 case studies were selected and comparatively analyzed with respect to policy integration, environmental impacts, economic benefits, safety issues, and regulatory frameworks. The results show that micromobility is increasingly promoted as a first- and last-mile solution that enhances accessibility to public transport and supports multimodal travel. Nevertheless, substantial differences in policy implementation persist across cities, while fragmented governance, infrastructure limitations, safety concerns, and the lack of standardized evaluation indicators remain significant barriers. Furthermore, evidence regarding emission reductions and modal shifts from private cars remains inconclusive and context-dependent. The study highlights key research gaps and emphasizes the need for coordinated policies and stronger integration between micromobility and public transport systems.",
+  "analysis": {
+    "en": {
+      "title": "The Policy Integration of Micromobility with Urban Public Transport: A Systematic Review of Recent Developments",
+      "tldr": "A review of 29 case studies finds micromobility is widely promoted as a first- and last-mile link to transit, but fragmented governance, safety and missing evaluation standards hold it back, and its effect on car use remains unclear.",
+      "keywords": [
+        "micromobility",
+        "public transport integration",
+        "first and last mile",
+        "systematic review"
+      ]
+    },
+    "zh": {
+      "title": "微出行与城市公共交通的政策整合：近期进展的系统综述",
+      "tldr": "对29个案例的综述发现，微出行被广泛推广为接驳公共交通的“最后一公里”方式，但治理分散、安全问题和缺乏评估标准制约其发展，其减少小汽车使用的效果仍不明确。",
+      "keywords": [
+        "微出行",
+        "公共交通整合",
+        "最后一公里",
+        "系统综述"
+      ]
+    },
+    "zh-hant": {
+      "title": "微型移動與城市大眾運輸的政策整合：近期發展的系統性綜述",
+      "tldr": "對29個案例的綜述發現，微型移動被廣泛推廣為接駁大眾運輸的「最後一哩」方式，但治理分散、安全問題和缺乏評估標準限制其發展，其減少汽車使用的效果仍不明確。",
+      "keywords": [
+        "微型移動",
+        "大眾運輸整合",
+        "最後一哩",
+        "系統性綜述"
+      ]
+    },
+    "ja": {
+      "title": "マイクロモビリティと都市公共交通の政策統合：近年の動向のシステマティックレビュー",
+      "tldr": "29の事例研究のレビューにより、マイクロモビリティは公共交通への「ラストワンマイル」手段として広く推進されているものの、ガバナンスの分断、安全性、評価基準の欠如が障壁となり、自動車利用への効果は依然不明確であることが分かりました。",
+      "keywords": [
+        "マイクロモビリティ",
+        "公共交通との統合",
+        "ラストワンマイル",
+        "システマティックレビュー"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-05T12:40:19+00:00"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "traffic-management-in-smart-cities-requirements-taxonomy-201ee33b",
+  "title": "Traffic management in smart cities: requirements, taxonomy, challenges and future research directions",
+  "authors": [
+    "Abdelzahir Abdelmaboud",
+    "Abdelmuttlib Ibrahim Abdalla Ahmed",
+    "Raja Wasim Ahmad",
+    "Wamda Nagmeldin",
+    "Hashim Elshafie",
+    "Salmah Fattah"
+  ],
+  "venue": "PeerJ Computer Science",
+  "published": "2026-12-03",
+  "doi": "10.7717/peerj-cs.4105",
+  "url": "https://doi.org/10.7717/peerj-cs.4105",
+  "pdf_url": "https://peerj.com/articles/cs-4105.pdf",
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-05",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 6.23,
+  "journal_h_index": 104,
+  "abstract_source": "Traffic management (TM) is an essential part of the development of a smart city, aimed at solving problems associated with mobility, traffic congestion, and road safety. Conventional TM based on fixed physical infrastructure and control mechanisms is becoming less effective under the conditions of increasing urbanization, making it necessary to incorporate technologies like the Internet of Things (IoT), Vehicle-to-Everything (V2X) communication, Big Data, and blockchain to create an intelligent system of TM. This article conducts a systematic literature review (SLR) and develops a taxonomy of smart TM in relation to key components of the domain, namely, data intelligence, integration with mobility infrastructure, safety, and governance. This allows for exploring relations between different technologies used to collect, process, transmit, and protect information. The analysis discusses recent advancements, uncover existing gaps, and considers the problems associated with scalability and interoperability, which are essential in creating smart TM systems. Insights and recommendations for future research are provided.",
+  "analysis": {
+    "en": {
+      "title": "Traffic management in smart cities: requirements, taxonomy, challenges and future research directions",
+      "tldr": "A systematic review builds a taxonomy of smart traffic management around data intelligence, mobility infrastructure, safety and governance, and highlights scalability and interoperability as open problems.",
+      "keywords": [
+        "smart traffic management",
+        "IoT",
+        "V2X",
+        "systematic review"
+      ]
+    },
+    "zh": {
+      "title": "智慧城市中的交通管理：需求、分类、挑战与未来研究方向",
+      "tldr": "一篇系统综述从数据智能、出行基础设施、安全和治理四个方面构建了智能交通管理的分类体系，并指出可扩展性和互操作性是尚未解决的问题。",
+      "keywords": [
+        "智能交通管理",
+        "物联网",
+        "车联网V2X",
+        "系统综述"
+      ]
+    },
+    "zh-hant": {
+      "title": "智慧城市中的交通管理：需求、分類、挑戰與未來研究方向",
+      "tldr": "一篇系統性綜述從資料智慧、交通基礎設施、安全和治理四個方面建構了智慧交通管理的分類體系，並指出可擴展性和互通性是尚未解決的問題。",
+      "keywords": [
+        "智慧交通管理",
+        "物聯網",
+        "車聯網V2X",
+        "系統性綜述"
+      ]
+    },
+    "ja": {
+      "title": "スマートシティにおける交通管理：要件、分類、課題、今後の研究方向",
+      "tldr": "システマティックレビューにより、データ・インテリジェンス、モビリティインフラ、安全、ガバナンスを軸としたスマート交通管理の分類体系が構築され、拡張性と相互運用性が未解決の課題として示されました。",
+      "keywords": [
+        "スマート交通管理",
+        "IoT",
+        "V2X",
+        "システマティックレビュー"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-05T12:40:19+00:00"
+}

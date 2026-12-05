@@ -1,0 +1,72 @@
+{
+  "id": "precarious-mobile-in-visible-the-rider-as-aeacb596",
+  "title": "Precarious, mobile, (in)visible: The rider as a valve in urban infrastructure",
+  "authors": [
+    "Francisco J. Cuberos-Gallardo",
+    "Lucía Fernández-Salguero Santana"
+  ],
+  "venue": "Environment and Planning A: Economy and Space",
+  "published": "2026-12-04",
+  "doi": "10.1177/0308518x261505454",
+  "url": "https://doi.org/10.1177/0308518x261505454",
+  "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/0308518X261505454",
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-05",
+  "citations": 0,
+  "open_access": false,
+  "journal_impact": 6.3,
+  "journal_h_index": 242,
+  "abstract_source": "This paper conceptualizes home-delivery platforms as emergent urban infrastructures and theorizes the rider as a critical infrastructural actor. By engaging debates on platform urbanism and infrastructuralization, we argue that delivery platforms reorganize socio-spatial relations through algorithmic coordination, data extraction, and mobility management. However, their infrastructural stability depends on labor practices that cannot be fully captured by algorithms. Drawing on 12 months of ethnographic fieldwork with riders in Seville, Spain, we develop the figure of the rider as a “valve”: an actor who enables, modulates, or interrupts the circulation of goods, information, and value. Platforms operate through decontextualized spatial abstractions that routinely encounter urban friction such as traffic congestion, regulatory constraints, socio-spatial inequality, and neighborhood rhythms. In the gap between algorithmic projection and urban materiality, riders mobilize localized knowledge, tactical mobility, selective (dis)connection, and collective refusals to sustain circulation or strategically disrupt it. By situating these practices within conditions of precarious labor, forms of mobility, and calibrated (in)visibility, we challenge accounts of platform “algocracy” that portray workers as fully subordinated to algorithmic governance. We suggest that platform infrastructures are shaped through asymmetrical yet essential forms of worker agency. Therefore, urban circulation depends on the very labor that platforms seek to standardize and treat as interchangeable.",
+  "analysis": {
+    "en": {
+      "title": "Precarious, mobile, (in)visible: The rider as a valve in urban infrastructure",
+      "tldr": "Twelve months of fieldwork with delivery riders in Seville show that platforms depend on riders' local knowledge and tactics to cope with congestion, rules and neighbourhood rhythms, so riders act as a 'valve' in urban circulation.",
+      "keywords": [
+        "platform urbanism",
+        "delivery riders",
+        "gig work",
+        "urban infrastructure",
+        "Seville"
+      ]
+    },
+    "zh": {
+      "title": "不稳定、流动、（不）可见：作为城市基础设施“阀门”的外卖骑手",
+      "tldr": "在塞维利亚对外卖骑手进行的12个月田野调查表明，平台依赖骑手的本地知识和策略来应对拥堵、法规和街区节奏，骑手因此成为城市流通中的“阀门”。",
+      "keywords": [
+        "平台城市主义",
+        "外卖骑手",
+        "零工经济",
+        "城市基础设施",
+        "塞维利亚"
+      ]
+    },
+    "zh-hant": {
+      "title": "不穩定、流動、（不）可見：作為城市基礎設施「閥門」的外送騎手",
+      "tldr": "在塞維亞對外送騎手進行的12個月田野調查顯示，平台依賴騎手的在地知識和策略來應對壅塞、法規和街區節奏，騎手因此成為城市流通中的「閥門」。",
+      "keywords": [
+        "平台都市主義",
+        "外送騎手",
+        "零工經濟",
+        "城市基礎設施",
+        "塞維亞"
+      ]
+    },
+    "ja": {
+      "title": "不安定で、移動し、（不）可視な存在：都市インフラの「バルブ」としての配達員",
+      "tldr": "セビリアの配達員を対象とした12か月のフィールドワークにより、プラットフォームは渋滞や規制、地域のリズムに対処する配達員の地域知識と戦術に依存しており、配達員が都市の流通における「バルブ」として機能していることが示されました。",
+      "keywords": [
+        "プラットフォーム・アーバニズム",
+        "配達員",
+        "ギグワーク",
+        "都市インフラ",
+        "セビリア"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-05T12:40:19+00:00"
+}

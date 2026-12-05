@@ -1,0 +1,70 @@
+{
+  "id": "observational-evidence-of-a-limited-driving-reduction-16e17e8a",
+  "title": "Observational evidence of a limited driving reduction with no detectable public transport increase during a Sydney fuel price shock",
+  "authors": [
+    "Hugues Blache",
+    "Meead Saberi"
+  ],
+  "venue": "npj Sustainable Mobility and Transport",
+  "published": "2026-12-03",
+  "doi": "10.1038/s44333-026-00135-y",
+  "url": "https://doi.org/10.1038/s44333-026-00135-y",
+  "pdf_url": "https://www.nature.com/articles/s44333-026-00135-y.pdf",
+  "source": "Crossref",
+  "source_ids": {
+    "s2": "296816351"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-05",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.0,
+  "journal_h_index": 17,
+  "abstract_source": "A historic fuel price shock raised petrol prices across Australia by roughly 50% between 20 February and 31 March 2026, sharply increasing the cost of driving. Using weekday road traffic and public transport data from New South Wales for 2025–2026, we find little cumulative change in statewide traffic, a 1.3% cumulative reduction in Greater Sydney, peak-week reductions of about 2% in both, and no detectable increase in public transport patronage.",
+  "analysis": {
+    "en": {
+      "title": "Observational evidence of a limited driving reduction with no detectable public transport increase during a Sydney fuel price shock",
+      "tldr": "When petrol prices rose about 50% in early 2026, traffic in Greater Sydney fell only 1.3% cumulatively (about 2% at peak) and public transport use did not detectably rise.",
+      "keywords": [
+        "fuel price shock",
+        "travel demand",
+        "public transport",
+        "Sydney"
+      ]
+    },
+    "zh": {
+      "title": "悉尼油价冲击期间：驾车仅小幅减少，公共交通客流未见增加的观测证据",
+      "tldr": "2026年初汽油价格上涨约50%，大悉尼地区交通量累计仅下降1.3%（高峰周约2%），公共交通客流没有可检测到的增加。",
+      "keywords": [
+        "油价冲击",
+        "出行需求",
+        "公共交通",
+        "悉尼"
+      ]
+    },
+    "zh-hant": {
+      "title": "雪梨油價衝擊期間：開車僅小幅減少，大眾運輸運量未見增加的觀測證據",
+      "tldr": "2026年初汽油價格上漲約50%，大雪梨地區交通量累計僅下降1.3%（高峰週約2%），大眾運輸運量沒有可偵測到的增加。",
+      "keywords": [
+        "油價衝擊",
+        "出行需求",
+        "大眾運輸",
+        "雪梨"
+      ]
+    },
+    "ja": {
+      "title": "シドニーの燃料価格ショック時に自動車利用はわずかに減少し、公共交通の増加は見られなかったという観測的証拠",
+      "tldr": "2026年初めにガソリン価格が約50%上昇した際、グレーター・シドニーの交通量は累計1.3%（ピーク週で約2%）減少しただけで、公共交通の利用増加は検出されませんでした。",
+      "keywords": [
+        "燃料価格ショック",
+        "交通需要",
+        "公共交通",
+        "シドニー"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-05T12:40:19+00:00"
+}

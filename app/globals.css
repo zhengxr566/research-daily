@@ -135,3 +135,13 @@ mark { background: var(--mark); color: inherit; padding: 0 2px; border-radius: 3
   .biblio { grid-template-columns: 1fr; gap: 2px; }
   .biblio dd { margin-bottom: 8px; }
 }
+
+/* daily hotspots & events */
+.num-badge { color: var(--accent); font-family: var(--sans); font-size: 0.85rem; font-weight: 600; margin-right: 4px; }
+.mini-list { margin: 12px 0 0; padding-left: 1.1em; font-size: 0.92rem; }
+.mini-list li { margin: 4px 0; }
+.card[id^="hotspot-"] { scroll-margin-top: 80px; }
+.region { font-weight: 600; color: var(--accent); }
+.region-china { color: #c0392b; }
+.region-japan { color: #8e44ad; }
+.event-link { margin: 10px 0 0; font-size: 0.92rem; padding: 8px 12px; background: var(--surface-2); border-radius: 8px; }

@@ -8,137 +8,162 @@ type Block = { h: string; p: string[] };
 
 // Editorial policy in all four languages. Keep it factual: it describes what the pipeline actually does.
 const COPY: Record<Lang, { intro: string; blocks: Block[]; editor: string; contact: string }> = {
-  en: {
-    intro:
-      "Research Daily is a daily digest of newly published research papers in urban planning, transportation, geospatial science and AI, with structured summaries in English, Simplified Chinese, Traditional Chinese and Japanese.",
-    blocks: [
+  "en": {
+    "intro": "Research Daily tracks one field — cities, transport and landscape. Every day it picks out the research hotspots in newly published papers and the social events in the news, and shows how the two connect. Content is in English, Simplified Chinese, Traditional Chinese and Japanese.",
+    "blocks": [
       {
-        h: "How papers are selected",
-        p: [
-          "Every day we collect new papers from OpenAlex, Crossref (including the tables of contents of core journals in each field) and arXiv, and remove duplicates by DOI, arXiv ID and title.",
-          "A paper must have an abstract and pass a keyword relevance check for the topic. Candidates are then ranked by journal impact (the venue's two-year mean citedness from OpenAlex), and the top papers for each topic are kept.",
-        ],
+        "h": "Daily hotspots",
+        "p": [
+          "Every day we collect new papers from OpenAlex, Crossref (including the tables of contents of core urban, transport and landscape journals) and arXiv, remove duplicates, and keep papers that have an abstract and pass a relevance check. Candidates are ranked by journal impact (the venue's two-year mean citedness from OpenAlex).",
+          "Papers that share a theme are grouped into 3–5 hotspots. Each paper gets a short summary (translated title, one-sentence summary and keywords) written from its title and abstract, not the full text."
+        ]
       },
       {
-        h: "How summaries are written",
-        p: [
-          "Each summary is written by an AI model from the paper's title, abstract and bibliographic data — not the full text. It follows a fixed template: background, objective, methodology, main findings, contributions, limitations and commentary.",
-          "The model is instructed not to invent numbers or claims. Limitations that the authors did not state are marked “Likely:”. The English analysis is written first; the other languages are faithful translations of it. The model used is shown on every paper page.",
-        ],
+        "h": "Social events",
+        "p": [
+          "Events come from public news searches (Google News) in English, Chinese and Japanese, with a focus on global, Chinese and Japanese news. We pick 3–5 events a day that matter for cities, transport or landscape, write our own short summary, and link each to the original report.",
+          "Each event has a note on how it relates to research, and to the day's hotspots where there is a link. Always check the original report: our summaries can be incomplete."
+        ]
       },
       {
-        h: "Human review",
-        p: [
-          "Pages checked by an editor against the original paper show “Checked against the paper by …”, and may include an editor's note. Pages without that mark are AI-generated and have not been checked yet.",
-          "Summaries can contain errors. Always read the original paper — every page links to it via DOI — before citing or relying on any finding.",
-        ],
+        "h": "Weekly, monthly and yearly reviews",
+        "p": [
+          "Each week we summarise the hotspots and events, how they connect, and where research is missing (gaps). The monthly review is updated during the month, and the yearly review sums up the year."
+        ]
       },
       {
-        h: "Sources and rights",
-        p: [
-          "Bibliographic metadata comes from OpenAlex, Crossref and arXiv. Copyright in the papers belongs to their authors and publishers; we publish only original summaries and link to the source.",
-        ],
+        "h": "Accuracy and review",
+        "p": [
+          "Summaries and reviews are written with AI help and can contain errors. Pages checked by an editor against the original paper say so. Always read the original paper or report before citing or relying on anything here."
+        ]
       },
+      {
+        "h": "Sources and rights",
+        "p": [
+          "Paper metadata comes from OpenAlex, Crossref and arXiv; news links come from Google News search results. Copyright in papers and news reports belongs to their authors and publishers; we publish only our own summaries and link to the source."
+        ]
+      }
     ],
-    editor: "Editor",
-    contact: "Contact & corrections",
+    "editor": "Editor",
+    "contact": "Contact & corrections"
   },
-  zh: {
-    intro: "Research Daily 每天整理城市规划、交通、地理空间与人工智能领域的最新论文，并提供英文、简体中文、繁体中文、日文四种语言的结构化摘要。",
-    blocks: [
+  "zh": {
+    "intro": "Research Daily 专注于一个领域：城市、交通与景观。每天从新发表的论文中提炼研究热点，从新闻中挑选社会事件，并说明两者之间的关联。内容提供英文、简体中文、繁体中文和日文四种语言。",
+    "blocks": [
       {
-        h: "论文如何筛选",
-        p: [
-          "每天从 OpenAlex、Crossref（包括各领域核心期刊的目录）和 arXiv 收集新论文，并按 DOI、arXiv 编号和标题去重。",
-          "论文必须有摘要，并通过该领域的关键词相关性检查；之后按期刊影响力（OpenAlex 提供的期刊两年平均被引）排序，每个领域保留排名靠前的论文。",
-        ],
+        "h": "每日研究热点",
+        "p": [
+          "每天从 OpenAlex、Crossref（包括城市、交通、景观领域核心期刊的目录）和 arXiv 收集新论文，去重后保留有摘要并通过相关性检查的论文，再按期刊影响力（OpenAlex 提供的期刊两年平均被引）排序。",
+          "主题相近的论文被归纳为 3–5 个研究热点。每篇论文附有简短摘要（标题译文、一句话总结和关键词），依据标题和摘要撰写，而非全文。"
+        ]
       },
       {
-        h: "摘要如何生成",
-        p: [
-          "每篇解读由 AI 模型根据论文的标题、摘要和书目信息撰写，而非全文。内容按固定模板：研究背景、研究目的、研究方法、主要发现、学术贡献、研究局限与 AI 点评。",
-          "模型被要求不得编造数据或结论；作者未明确说明的局限会标注“Likely:”（推测）。先生成英文解读，其他语言为忠实翻译。每篇论文页面都注明所用模型。",
-        ],
+        "h": "社会事件",
+        "p": [
+          "事件来自公开新闻搜索（Google News）的英文、中文和日文结果，重点关注全球、中国和日本的新闻。每天挑选 3–5 个与城市、交通或景观相关的事件，由本站撰写简短摘要，并链接到原始报道。",
+          "每个事件都附有与研究的关联说明，如与当天的研究热点相关也会标出。摘要可能不完整，请以原始报道为准。"
+        ]
       },
       {
-        h: "人工审核",
-        p: [
-          "经编者对照原文审核的页面会显示“已对照原文审核”，并可能附有编者按；没有该标记的页面为 AI 生成，尚未经人工审核。",
-          "摘要可能存在错误。引用或使用任何结论前，请务必阅读原文——每个页面都通过 DOI 链接到原文。",
-        ],
+        "h": "周报、月报与年报",
+        "p": [
+          "每周汇总研究热点与社会事件，分析两者的关联，并指出研究空白；月报在当月内持续更新，年报总结全年。"
+        ]
       },
       {
-        h: "数据来源与版权",
-        p: ["书目元数据来自 OpenAlex、Crossref 和 arXiv。论文版权归作者及出版方所有；本站仅发布原创解读并链接至原文。"],
+        "h": "准确性与审核",
+        "p": [
+          "摘要和综述借助 AI 撰写，可能存在错误。经编者对照原文审核的页面会注明。引用或使用任何内容前，请务必阅读原始论文或报道。"
+        ]
       },
+      {
+        "h": "数据来源与版权",
+        "p": [
+          "论文元数据来自 OpenAlex、Crossref 和 arXiv，新闻链接来自 Google News 搜索结果。论文与新闻报道的版权归作者及出版方所有；本站仅发布原创摘要并链接至原文。"
+        ]
+      }
     ],
-    editor: "编者",
-    contact: "联系与勘误",
+    "editor": "编者",
+    "contact": "联系与勘误"
   },
   "zh-hant": {
-    intro: "Research Daily 每天整理城市規劃、交通、地理空間與人工智慧領域的最新論文，並提供英文、簡體中文、繁體中文、日文四種語言的結構化摘要。",
-    blocks: [
+    "intro": "Research Daily 專注於一個領域：城市、交通與景觀。每天從新發表的論文中提煉研究熱點，從新聞中挑選社會事件，並說明兩者之間的關聯。內容提供英文、簡體中文、繁體中文和日文四種語言。",
+    "blocks": [
       {
-        h: "論文如何篩選",
-        p: [
-          "每天從 OpenAlex、Crossref（包括各領域核心期刊的目錄）和 arXiv 收集新論文，並依 DOI、arXiv 編號和標題去重。",
-          "論文必須有摘要，並通過該領域的關鍵詞相關性檢查；之後依期刊影響力（OpenAlex 提供的期刊兩年平均被引）排序，每個領域保留排名靠前的論文。",
-        ],
+        "h": "每日研究熱點",
+        "p": [
+          "每天從 OpenAlex、Crossref（包括城市、交通、景觀領域核心期刊的目錄）和 arXiv 收集新論文，去重後保留有摘要並通過相關性檢查的論文，再按期刊影響力（OpenAlex 提供的期刊兩年平均被引）排序。",
+          "主題相近的論文被歸納為 3–5 個研究熱點。每篇論文附有簡短摘要（標題譯文、一句話總結和關鍵詞），依據標題和摘要撰寫，而非全文。"
+        ]
       },
       {
-        h: "摘要如何生成",
-        p: [
-          "每篇解讀由 AI 模型根據論文的標題、摘要和書目資訊撰寫，而非全文。內容依固定範本：研究背景、研究目的、研究方法、主要發現、學術貢獻、研究局限與 AI 點評。",
-          "模型被要求不得捏造數據或結論；作者未明確說明的局限會標註「Likely:」（推測）。先產生英文解讀，其他語言為忠實翻譯。每篇論文頁面都註明所用模型。",
-        ],
+        "h": "社會事件",
+        "p": [
+          "事件來自公開新聞搜尋（Google News）的英文、中文和日文結果，重點關注全球、中國和日本的新聞。每天挑選 3–5 個與城市、交通或景觀相關的事件，由本站撰寫簡短摘要，並連結到原始報導。",
+          "每個事件都附有與研究的關聯說明，如與當天的研究熱點相關也會標出。摘要可能不完整，請以原始報導為準。"
+        ]
       },
       {
-        h: "人工審核",
-        p: [
-          "經編者對照原文審核的頁面會顯示「已對照原文審核」，並可能附有編者按；沒有該標記的頁面為 AI 生成，尚未經人工審核。",
-          "摘要可能有誤。引用或使用任何結論前，請務必閱讀原文——每個頁面都透過 DOI 連結至原文。",
-        ],
+        "h": "週報、月報與年報",
+        "p": [
+          "每週彙整研究熱點與社會事件，分析兩者的關聯，並指出研究缺口；月報在當月內持續更新，年報總結全年。"
+        ]
       },
       {
-        h: "資料來源與版權",
-        p: ["書目後設資料來自 OpenAlex、Crossref 和 arXiv。論文版權歸作者及出版方所有；本站僅發布原創解讀並連結至原文。"],
+        "h": "準確性與審核",
+        "p": [
+          "摘要和綜述借助 AI 撰寫，可能存在錯誤。經編者對照原文審核的頁面會註明。引用或使用任何內容前，請務必閱讀原始論文或報導。"
+        ]
       },
+      {
+        "h": "資料來源與版權",
+        "p": [
+          "論文元資料來自 OpenAlex、Crossref 和 arXiv，新聞連結來自 Google News 搜尋結果。論文與新聞報導的版權歸作者及出版方所有；本站僅發布原創摘要並連結至原文。"
+        ]
+      }
     ],
-    editor: "編者",
-    contact: "聯絡與勘誤",
+    "editor": "編者",
+    "contact": "聯絡與勘誤"
   },
-  ja: {
-    intro: "Research Daily は、都市計画・交通・地理空間・AI 分野の新着論文を毎日まとめ、英語・簡体字中国語・繁体字中国語・日本語の4言語で構造化要約を提供するサイトです。",
-    blocks: [
+  "ja": {
+    "intro": "Research Daily は都市・交通・景観という一つの分野に焦点を当てています。毎日、新たに出版された論文から研究ホットスポットを抽出し、ニュースから社会の出来事を選び、両者の関係を示します。英語・簡体字中国語・繁体字中国語・日本語の4言語で提供しています。",
+    "blocks": [
       {
-        h: "論文の選定方法",
-        p: [
-          "毎日 OpenAlex、Crossref（各分野の主要ジャーナルの目次を含む）、arXiv から新着論文を収集し、DOI・arXiv ID・タイトルで重複を除去します。",
-          "抄録があり、分野ごとのキーワード関連性チェックを通過した論文を、ジャーナルの影響力（OpenAlex による掲載誌の2年平均被引用数）で順位付けし、各分野の上位論文を掲載します。",
-        ],
+        "h": "毎日の研究ホットスポット",
+        "p": [
+          "毎日、OpenAlex、Crossref（都市・交通・景観分野の主要ジャーナルの目次を含む）、arXiv から新しい論文を収集し、重複を除いたうえで、要旨があり関連性チェックを通過した論文を残します。候補はジャーナルの影響力（OpenAlex による掲載誌の2年平均被引用数）で順位付けします。",
+          "テーマの近い論文を3～5件の研究ホットスポットにまとめます。各論文には、タイトルと要旨（全文ではありません）に基づく短い要約（タイトルの訳、一文の要約、キーワード）を付けています。"
+        ]
       },
       {
-        h: "要約の作成方法",
-        p: [
-          "各要約は、論文のタイトル・抄録・書誌情報（全文ではありません）をもとに AI モデルが作成します。研究背景、目的、手法、主な知見、貢献、限界、AI コメントという固定テンプレートに従います。",
-          "モデルには数値や主張を創作しないよう指示しており、著者が明記していない限界には「Likely:」（推定）と表示します。英語の分析を先に作成し、他の言語はその忠実な翻訳です。使用モデルは各論文ページに記載しています。",
-        ],
+        "h": "社会の出来事",
+        "p": [
+          "出来事は公開ニュース検索（Google News）の英語・中国語・日本語の結果から、世界・中国・日本のニュースを中心に選びます。都市・交通・景観に関わる出来事を毎日3～5件選び、本サイトが短い要約を書き、元の報道にリンクします。",
+          "各出来事には研究との関係を記し、その日のホットスポットと関連する場合は示します。要約は不完全な場合があるため、必ず元の報道をご確認ください。"
+        ]
       },
       {
-        h: "人による確認",
-        p: [
-          "編集者が原著論文と照合したページには「原著論文と照合済み」と表示され、編集者コメントが付くことがあります。表示のないページは AI 生成で、まだ確認されていません。",
-          "要約には誤りが含まれる可能性があります。引用や利用の前に、必ず原著論文（各ページから DOI でリンク）をご確認ください。",
-        ],
+        "h": "週報・月報・年報",
+        "p": [
+          "毎週、研究ホットスポットと社会の出来事、その関係、そして研究の空白をまとめます。月報は月の間に随時更新し、年報で一年を総括します。"
+        ]
       },
       {
-        h: "出典と権利",
-        p: ["書誌メタデータは OpenAlex、Crossref、arXiv から取得しています。論文の著作権は著者および出版社に帰属し、本サイトは独自の要約と原著へのリンクのみを掲載します。"],
+        "h": "正確性とレビュー",
+        "p": [
+          "要約やレビューは AI の支援を受けて作成しており、誤りを含む可能性があります。編集者が原文と照合したページにはその旨を表示します。引用や利用の前に、必ず元の論文や報道をお読みください。"
+        ]
       },
+      {
+        "h": "情報源と権利",
+        "p": [
+          "論文のメタデータは OpenAlex、Crossref、arXiv から、ニュースのリンクは Google News の検索結果から取得しています。論文とニュース報道の著作権は著者および出版社に帰属します。本サイトは独自の要約のみを掲載し、元の情報源にリンクしています。"
+        ]
+      }
     ],
-    editor: "編集者",
-    contact: "お問い合わせ・訂正",
-  },
+    "editor": "編集者",
+    "contact": "連絡先・訂正"
+  }
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {

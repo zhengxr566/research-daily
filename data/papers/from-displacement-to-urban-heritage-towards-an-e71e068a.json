@@ -1,0 +1,73 @@
+{
+  "id": "from-displacement-to-urban-heritage-towards-an-e71e068a",
+  "title": "From Displacement to Urban Heritage: Towards an Urban Planning Framework for the Documentation and Conservation of Asia Minor Refugee Neighborhoods in Attica, Greece",
+  "authors": [
+    "Evgenia Tousi"
+  ],
+  "venue": "Urban Science",
+  "published": "2026-12-02",
+  "doi": "10.3390/urbansci10120708",
+  "url": "https://doi.org/10.3390/urbansci10120708",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {
+    "s2": "296969754"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-05",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 5.96,
+  "journal_h_index": 65,
+  "abstract_source": "The Asia Minor refugee settlements of Attica, Greece, constitute an important component of modern urban heritage. Despite previous research on their historical development, the surviving-built fabric has not been systematically examined through an integrated metropolitan-scale spatial and morphological approach. This study addresses this gap by investigating the architectural and spatial characteristics of these settlements, their transformation over time, and the challenges involved in conserving their surviving heritage. The methodology combines historical cartographic and archival research, findings and observations from long-term field work (2009–2025), photographic documentation, GIS-based overlay spatial analysis, and morphological classification. Historical mapping of 48 refugee settlement clusters within 44 settlements in the Athens–Piraeus region was georeferenced and examined alongside contemporary urban development. Surviving standardized refugee housing was documented and classified according to its architectural characteristics. The findings reveal significant variations in the survival of refugee housing across Attica. They demonstrate how post-war redevelopment, demographic change, and the flats-for-land system (antiparochi) transformed the original urban fabric, creating layered environments where refugee buildings coexist with later constructions and altered uses. Furthermore, unauthorized additions, physical deterioration, and fragmented legal protection complicate heritage recognition and conservation. In response, the study proposes a multi-scalar framework integrating historical documentation, morphological analysis, heritage assessment, vulnerability evaluation, and conservation planning. The study argues that the heritage significance of these settlements extends beyond individual buildings to encompass urban layouts, street networks and public spaces. The proposed framework provides a basis for integrating refugee heritage into contemporary urban planning and conservation policies.",
+  "analysis": {
+    "en": {
+      "title": "From Displacement to Urban Heritage: Towards an Urban Planning Framework for the Documentation and Conservation of Asia Minor Refugee Neighborhoods in Attica, Greece",
+      "tldr": "Mapping 48 refugee settlement clusters around Athens and Piraeus shows how redevelopment and the flats-for-land system eroded refugee housing, and proposes a planning framework that protects street layouts and public spaces, not just buildings.",
+      "keywords": [
+        "refugee settlements",
+        "urban heritage",
+        "conservation planning",
+        "GIS",
+        "Athens"
+      ]
+    },
+    "zh": {
+      "title": "从流离失所到城市遗产：希腊阿提卡小亚细亚难民街区记录与保护的城市规划框架",
+      "tldr": "对雅典—比雷埃夫斯地区48个难民聚落群的测绘显示，再开发和“以地换房”制度侵蚀了难民住宅；研究提出一个保护街道格局和公共空间（而不仅是单体建筑）的规划框架。",
+      "keywords": [
+        "难民聚落",
+        "城市遗产",
+        "保护规划",
+        "GIS",
+        "雅典"
+      ]
+    },
+    "zh-hant": {
+      "title": "從流離失所到城市遺產：希臘阿提卡小亞細亞難民街區記錄與保存的都市計畫框架",
+      "tldr": "對雅典—比雷埃夫斯地區48個難民聚落群的測繪顯示，再開發和「以地換屋」制度侵蝕了難民住宅；研究提出一個保護街道紋理和公共空間（而不僅是單棟建築）的規劃框架。",
+      "keywords": [
+        "難民聚落",
+        "城市遺產",
+        "保存規劃",
+        "GIS",
+        "雅典"
+      ]
+    },
+    "ja": {
+      "title": "避難から都市遺産へ：ギリシャ・アッティカの小アジア難民居住地の記録と保全のための都市計画フレームワーク",
+      "tldr": "アテネ・ピレウス地域の48の難民居住地群をマッピングした結果、再開発と等価交換方式（アンティパロヒ）が難民住宅を失わせてきたことが示され、建物だけでなく街路構成や公共空間を守る計画フレームワークが提案されました。",
+      "keywords": [
+        "難民居住地",
+        "都市遺産",
+        "保全計画",
+        "GIS",
+        "アテネ"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-05T12:40:19+00:00"
+}

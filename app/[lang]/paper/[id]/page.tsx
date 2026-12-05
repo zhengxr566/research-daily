@@ -65,7 +65,7 @@ export default async function PaperPage({ params }: { params: Promise<{ lang: st
         <ul className="tags" style={{ margin: 0 }}>
           {topics.map((tp) => (
             <li key={tp.slug}>
-              <Link className="tag topic" href={`/${lang}/${tp.slug}/`}>{tp.name[lang]}</Link>
+              <span className="tag topic">{tp.name[lang]}</span>
             </li>
           ))}
           <li>
@@ -109,16 +109,18 @@ export default async function PaperPage({ params }: { params: Promise<{ lang: st
 
       {a && (
         <>
-          <Section n={num()} title={d.sections.background}><p>{a.background}</p></Section>
-          <Section n={num()} title={d.sections.objective}><p>{a.objective}</p></Section>
-          <Section n={num()} title={d.sections.methodology}><p>{a.methodology}</p></Section>
-          <Section n={num()} title={d.sections.findings}><List items={a.findings} /></Section>
-          <Section n={num()} title={d.sections.contributions}><List items={a.contributions} /></Section>
-          <Section n={num()} title={d.sections.limitations}><List items={a.limitations} /></Section>
-          <section className="analysis-section commentary">
-            <h2><span className="num">{num()}</span>{d.sections.commentary}</h2>
-            <p style={{ margin: 0 }}>{a.commentary}</p>
-          </section>
+          {a.background && <Section n={num()} title={d.sections.background}><p>{a.background}</p></Section>}
+          {a.objective && <Section n={num()} title={d.sections.objective}><p>{a.objective}</p></Section>}
+          {a.methodology && <Section n={num()} title={d.sections.methodology}><p>{a.methodology}</p></Section>}
+          {a.findings?.length ? <Section n={num()} title={d.sections.findings}><List items={a.findings} /></Section> : null}
+          {a.contributions?.length ? <Section n={num()} title={d.sections.contributions}><List items={a.contributions} /></Section> : null}
+          {a.limitations?.length ? <Section n={num()} title={d.sections.limitations}><List items={a.limitations} /></Section> : null}
+          {a.commentary && (
+            <section className="analysis-section commentary">
+              <h2><span className="num">{num()}</span>{d.sections.commentary}</h2>
+              <p style={{ margin: 0 }}>{a.commentary}</p>
+            </section>
+          )}
           {editorNote && (
             <section className="analysis-section card">
               <h2>{d.editorNote}{p.reviewed_by && <span className="meta" style={{ fontSize: "0.85rem" }}> · {p.reviewed_by}</span>}</h2>

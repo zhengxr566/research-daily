@@ -1,0 +1,78 @@
+{
+  "id": "carbon-inclusion-incentives-for-green-travel-a-71477820",
+  "title": "Carbon inclusion incentives for green travel: a comparative evaluation of adoption and diffusion in Shanghai",
+  "authors": [
+    "Peiyan Chen",
+    "Xuanyu Yuan",
+    "Yiwen Zhang",
+    "Hongxu Yang",
+    "Qingli Shi",
+    "Wenxiang Li"
+  ],
+  "venue": "Frontiers in Environmental Science",
+  "published": "2026-12-02",
+  "doi": "10.3389/fenvs.2026.2002070",
+  "url": "https://doi.org/10.3389/fenvs.2026.2002070",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {
+    "s2": "296950658"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-05",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 6.08,
+  "journal_h_index": 147,
+  "abstract_source": "Decarbonizing urban passenger transport requires policymakers to choose among environmental policy instruments that differ in how they encourage green travel adoption and its broader diffusion. This study provides a comparative evaluation of five carbon inclusion incentive schemes—Carbon Credit Rating (CCR), Carbon Reduction Trading (CRT), Carbon Reduction Points (CRP), Carbon Reduction Certificates (CRC), and Carbon Reduction Subsidies (CRS)—using survey data from Shanghai, China. An integrated choice and latent variable (ICLV) model relates psychological constructs, socioeconomic characteristics, and stated green travel adoption, and its estimates parameterize a small-world network simulation of 10,000 agents over 50 decision steps. Attitude and perceived behavioral control are the strongest positive correlates of green travel willingness, whereas perceived risk has the strongest negative association. Simulated adoption rises from 25.4% in the no-incentive baseline to 36.0%–42.4% across the five incentives, with CCR and CRT highest in aggregate; CRP and CRS generate stronger responses among lower-income groups, while CRT and CCR dominate among higher-income groups. Under external interventions, publicity and education favor CCR and CRT, social norm guidance favors CRC and CRT, and low-carbon value guidance favors CCR and CRP, whereas perceived-risk reduction yields the highest adoption for four of the five incentives, reaching 73.8% under CRT. Parameter sensitivity tests show that the leading incentives under each intervention are insensitive to the main simulation parameters. The results suggest that carbon inclusion policies should match incentive attributes to psychological barriers, socioeconomic differences, and communication strategies, and they provide ex-ante evidence for designing differentiated policies in urban environmental governance.",
+  "analysis": {
+    "en": {
+      "title": "Carbon inclusion incentives for green travel: a comparative evaluation of adoption and diffusion in Shanghai",
+      "tldr": "A Shanghai survey and a 10,000-agent simulation suggest five carbon-reward schemes could raise green-travel adoption from 25% to 36–42%, with the best scheme differing by income and risk reduction having the largest effect.",
+      "keywords": [
+        "carbon inclusion",
+        "green travel",
+        "ICLV model",
+        "agent-based simulation",
+        "Shanghai"
+      ]
+    },
+    "zh": {
+      "title": "碳普惠激励与绿色出行：上海绿色出行采纳与扩散的比较评估",
+      "tldr": "基于上海问卷和1万个智能体的模拟显示，五种碳普惠方案可将绿色出行采纳率从25%提高到36%–42%；最优方案因收入而异，降低感知风险的效果最大。",
+      "keywords": [
+        "碳普惠",
+        "绿色出行",
+        "ICLV模型",
+        "多智能体模拟",
+        "上海"
+      ]
+    },
+    "zh-hant": {
+      "title": "碳普惠激勵與綠色出行：上海綠色出行採納與擴散的比較評估",
+      "tldr": "基於上海問卷和1萬個代理人的模擬顯示，五種碳普惠方案可將綠色出行採納率從25%提高到36%–42%；最佳方案因收入而異，降低感知風險的效果最大。",
+      "keywords": [
+        "碳普惠",
+        "綠色出行",
+        "ICLV模型",
+        "代理人模擬",
+        "上海"
+      ]
+    },
+    "ja": {
+      "title": "グリーンな移動のためのカーボン・インクルージョン型インセンティブ：上海における採用と普及の比較評価",
+      "tldr": "上海のアンケートと1万エージェントのシミュレーションから、5種類の炭素報酬制度でグリーンな移動の採用率は25%から36～42%に上がりうること、最適な制度は所得で異なり、知覚リスクの低減が最も効果的であることが示されました。",
+      "keywords": [
+        "カーボン・インクルージョン",
+        "グリーンな移動",
+        "ICLVモデル",
+        "エージェントシミュレーション",
+        "上海"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-05T12:40:19+00:00"
+}

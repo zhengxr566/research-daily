@@ -1,6 +1,6 @@
-# Research Daily · 多语言 AI 学术论文日报
+# Research Daily · 城市·交通·景观 研究热点与社会事件
 
-每天自动追踪研究领域的新论文 → AI 提取核心内容 → 生成 English / 简体中文 / 繁體中文 / 日本語 四语解读 → 分类整理 → 发布为静态网站。
+专注城市、交通、景观一个领域：每天从新论文中提炼研究热点、从新闻中挑选社会事件并说明两者的关联；每周总结热点、事件、关联与研究空白，月报在当月持续更新，年报总结全年。English / 简体中文 / 繁體中文 / 日本語 四语，发布为静态网站。
 
 > **当前状态：手动模式。** `.github/workflows/daily.yml` 的定时触发已注释掉（未配置 `ANTHROPIC_API_KEY`）。每日内容在 Claude Code 会话中按“手动模式”生成并推送，Vercel 自动上线。恢复自动运行：在 GitHub 仓库 Secrets 添加 `ANTHROPIC_API_KEY`，再取消注释 `schedule:` 那几行。
 
@@ -27,13 +27,12 @@ Vercel / Cloudflare Pages 监听 push → next build（静态导出）→ 上线
 
 | 路径 | 内容 |
 |---|---|
-| `/zh/` | 今日速递（精选 + 今日论文） |
-| `/zh/urban-planning/` 等 | 领域页（`data/topics.json` 里的每个 slug） |
-| `/zh/paper/<id>/` | 论文详情：文献信息、背景、目的、方法、发现、贡献、**局限性**、**AI 解读**，附 schema.org 结构化数据 |
+| `/zh/` | 今日研究热点与社会事件（`data/daily/<日期>.json`；没有日报的旧日期显示论文列表） |
+| `/zh/paper/<id>/` | 论文详情：文献信息 + 简短摘要（旧论文含完整九段解读），附 schema.org 结构化数据 |
 | `/zh/date/2026-12-03/`、`/zh/archive/` | 历史存档 |
 | `/zh/search/` | 论文检索（标题/关键词/作者，按领域筛选） |
 | `/zh/keywords/` | 关键词追踪（保存在浏览器，未来可升级为 Premium 账号功能） |
-| `/zh/weekly/` | 每周综述 |
+| `/zh/weekly/`、`/zh/monthly/`、`/zh/yearly/` | 周报 / 月报 / 年报（`data/weekly|monthly|yearly/<期>.json`） |
 | `/sitemap.xml`、`/robots.txt` | 自动生成，含所有语言版本 |
 
 ## 本地运行
@@ -56,7 +55,16 @@ npm run dev            # http://localhost:3000
 .\.venv\Scripts\python.exe pipeline/run_daily.py --max 3         # 需在 .env 中填写 ANTHROPIC_API_KEY
 ```
 
-### 免 API 的手动模式（在 Claude Code 对话里生成解读）
+### 免费手动模式（当前使用：每天在 Claude Code 对话里下指令）
+
+| 指令示例 | Claude 执行的步骤 |
+|---|---|
+| “更新今日热点” | `run_daily.py --date D --topics city --export work/candidates-D.json` 抓论文；`news.py --date D` 抓 Google News（英/中/日）；阅读完整摘要和新闻标题，写 `work/daily-D.json`（3–5 个热点、3–5 个事件、论文简短摘要，四语）；`import_daily.py work/candidates-D.json work/daily-D.json` 导入 |
+| “写本周周报” | `period_digest.py weekly 2026-W49` 汇总本周日报 → 写 `data/weekly/2026-W49.json`（热点、事件、关联、研究空白、展望，四语） |
+| “更新本月月报” | `period_digest.py monthly 2026-12` → 写/覆盖 `data/monthly/2026-12.json`，更新 `updated` 日期 |
+| “写年报” | `period_digest.py yearly 2026`（同时列出各月月报）→ 写 `data/yearly/2026.json` |
+
+事件摘要只根据所链接报道的内容撰写，并链接原文。以下是旧的单篇完整解读流程（仍可用）：
 
 ```powershell
 python pipeline/run_daily.py --export work/candidates.json

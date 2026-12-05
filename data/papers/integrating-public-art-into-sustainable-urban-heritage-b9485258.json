@@ -1,0 +1,68 @@
+{
+  "id": "integrating-public-art-into-sustainable-urban-heritage-b9485258",
+  "title": "Integrating Public Art into Sustainable Urban Heritage Management: A Preventive Management Framework for Porto’s Historic Urban Landscape",
+  "authors": [
+    "Ana Vieira Martins",
+    "Isabel Vaz de Freitas"
+  ],
+  "venue": "Urban Science",
+  "published": "2026-12-03",
+  "doi": "10.3390/urbansci10120709",
+  "url": "https://doi.org/10.3390/urbansci10120709",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-05",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 5.96,
+  "journal_h_index": 65,
+  "abstract_source": "Public sculpture contributes to the identity, legibility, and civic significance of Historic Urban Landscapes (HUL). However, its care is often distributed among municipal services, building managers, property owners, contractors, and conservation professionals. This fragmentation can render culturally prominent artworks operationally invisible within asset-management and maintenance systems. This study develops and applies a Public Art Preventive Management Framework (PMF) that integrates asset identification, time-stamped photographic documentation, contextual vulnerability screening, responsibility verification, priority classification, proportionate follow-up, and a proposed decision component for activity-specific heritage interpretation. Using an instrumental qualitative case study comprising six observation units organised into five management cases along Porto’s Avenida dos Aliados civic corridor, the PMF was applied to façade-integrated, freestanding, and fountain-based sculptures. Because no specific heritage-interpretation activity was defined, activity-specific interpretation status was recorded as ‘Not assessed’; no I1, I2 or I3 classification was assigned. Photographic and contextual evidence was treated as a 2025 documentary baseline of visible conditions, rather than as a technical conservation diagnosis. The application identified documentation and governance-verification needs across all cases, with specialist assessment indicated for two cases involving unresolved stone discontinuities and material interfaces. The framework’s contribution is procedural rather than diagnostic: it makes visible evidence, evidential limitations, unverified responsibilities, and proportionate management responses explicitly traceable. The PMF offers a transferable approach to integrating public sculpture into preventive urban heritage management, municipal GIS-based record-keeping, and HUL governance.",
+  "analysis": {
+    "en": {
+      "title": "Integrating Public Art into Sustainable Urban Heritage Management: A Preventive Management Framework for Porto's Historic Urban Landscape",
+      "tldr": "A preventive management framework for public sculpture, tested on Porto's Avenida dos Aliados, makes documentation gaps and unclear maintenance responsibilities visible and traceable.",
+      "keywords": [
+        "public art",
+        "historic urban landscape",
+        "heritage management",
+        "Porto"
+      ]
+    },
+    "zh": {
+      "title": "将公共艺术纳入可持续城市遗产管理：波尔图历史城市景观的预防性管理框架",
+      "tldr": "一个针对公共雕塑的预防性管理框架在波尔图同盟大道上进行了应用，使记录缺口和不明确的维护责任变得可见、可追溯。",
+      "keywords": [
+        "公共艺术",
+        "历史城市景观",
+        "遗产管理",
+        "波尔图"
+      ]
+    },
+    "zh-hant": {
+      "title": "將公共藝術納入永續城市遺產管理：波爾圖歷史城市景觀的預防性管理框架",
+      "tldr": "一個針對公共雕塑的預防性管理框架在波爾圖同盟大道上進行了應用，使記錄缺口和不明確的維護責任變得可見、可追溯。",
+      "keywords": [
+        "公共藝術",
+        "歷史城市景觀",
+        "遺產管理",
+        "波爾圖"
+      ]
+    },
+    "ja": {
+      "title": "パブリックアートを持続可能な都市遺産管理に統合する：ポルトの歴史的都市景観のための予防的管理フレームワーク",
+      "tldr": "ポルトのアリアードス通りで適用された公共彫刻の予防的管理フレームワークにより、記録の不足や曖昧な維持管理責任が可視化され、追跡可能になりました。",
+      "keywords": [
+        "パブリックアート",
+        "歴史的都市景観",
+        "遺産管理",
+        "ポルト"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-05T12:40:19+00:00"
+}

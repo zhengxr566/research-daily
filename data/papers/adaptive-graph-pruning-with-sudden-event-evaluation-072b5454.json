@@ -1,0 +1,71 @@
+{
+  "id": "adaptive-graph-pruning-with-sudden-event-evaluation-072b5454",
+  "title": "Adaptive Graph Pruning with Sudden Event Evaluation for Traffic Prediction Using Online Semi-Decentralized ST-GNNs",
+  "authors": [
+    "Ivan Kralj",
+    "Lodovico Giaretta",
+    "Gordan Ježić",
+    "Ivana Podnar Žarko",
+    "Šarūnas Girdzijauskas"
+  ],
+  "venue": "Sensors",
+  "published": "2026-12-03",
+  "doi": "10.3390/s26237646",
+  "url": "https://doi.org/10.3390/s26237646",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-05",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 6.87,
+  "journal_h_index": 384,
+  "abstract_source": "Spatio-temporal graph neural networks (ST-GNNs) model traffic data from geographically distributed sensors, but repeated node-feature exchanges between cloudlets create communication overhead. We propose adaptive cross-cloudlet pruning guided by validation feedback, with node protection based on previously observed speed changes. We also introduce sudden event prediction accuracy (SEPA), an event-conditioned metric evaluating speed predictions at observed, threshold-defined speed-change instances. We evaluate the approach in a simulated online semi-decentralized framework using traditional federated learning (FL), server-free FL, and gossip learning on PeMS-BAY and PeMSD7-M at 15-, 30-, and 60-min horizons. In the original single-run evaluation, adaptive pruning reduces simulated cross-cloudlet node-feature-transfer volume by 5.61–18.98% relative to full connectivity but does not uniformly preserve SEPA. A separate three-seed, budget-matched comparison on PeMS-BAY yields mean reductions of 17.58–27.69% across horizons relative to a calculated full-connectivity payload. Adaptive pruning achieves slightly higher mean SEPA but slightly higher mean absolute error and weighted mean absolute percentage error than random pruning, without a clear overall performance advantage.",
+  "analysis": {
+    "en": {
+      "title": "Adaptive Graph Pruning with Sudden Event Evaluation for Traffic Prediction Using Online Semi-Decentralized ST-GNNs",
+      "tldr": "Adaptive pruning cuts simulated data exchange between edge servers in graph-based traffic prediction by about 6–28%, with a new metric for sudden speed changes, but shows no clear overall advantage over random pruning.",
+      "keywords": [
+        "traffic prediction",
+        "graph neural networks",
+        "federated learning",
+        "edge computing"
+      ]
+    },
+    "zh": {
+      "title": "面向在线半去中心化时空图神经网络交通预测的自适应图剪枝与突发事件评估",
+      "tldr": "自适应剪枝使基于图的交通预测中边缘服务器之间的模拟数据交换减少约6%–28%，并提出了评估速度突变的新指标，但与随机剪枝相比没有明显的整体优势。",
+      "keywords": [
+        "交通预测",
+        "图神经网络",
+        "联邦学习",
+        "边缘计算"
+      ]
+    },
+    "zh-hant": {
+      "title": "面向線上半去中心化時空圖神經網路交通預測的自適應圖剪枝與突發事件評估",
+      "tldr": "自適應剪枝使基於圖的交通預測中邊緣伺服器之間的模擬資料交換減少約6%–28%，並提出了評估速度突變的新指標，但與隨機剪枝相比沒有明顯的整體優勢。",
+      "keywords": [
+        "交通預測",
+        "圖神經網路",
+        "聯邦學習",
+        "邊緣運算"
+      ]
+    },
+    "ja": {
+      "title": "オンライン半分散型時空間グラフニューラルネットワークによる交通予測のための適応的グラフ枝刈りと突発事象評価",
+      "tldr": "適応的な枝刈りにより、グラフに基づく交通予測でエッジサーバー間のシミュレーション上のデータ交換が約6～28%削減され、急な速度変化を評価する新指標も提案されましたが、ランダムな枝刈りに対する全体的な優位は明確ではありませんでした。",
+      "keywords": [
+        "交通予測",
+        "グラフニューラルネットワーク",
+        "連合学習",
+        "エッジコンピューティング"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-05T12:40:19+00:00"
+}

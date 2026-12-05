@@ -1,0 +1,71 @@
+{
+  "id": "airborne-microbial-communities-in-urban-green-spaces-7202a543",
+  "title": "Airborne Microbial Communities in Urban Green Spaces: Implications for Urban Environmental Sustainability in Kraków, Poland",
+  "authors": [
+    "Jacek Kozdrój",
+    "Krzysztof Frączek",
+    "Dariusz Roman Ropek"
+  ],
+  "venue": "Sustainability",
+  "published": "2026-12-02",
+  "doi": "10.3390/su182312302",
+  "url": "https://doi.org/10.3390/su182312302",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {
+    "s2": "296959218"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-05",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.33,
+  "journal_h_index": 395,
+  "abstract_source": "As cities grow, maintaining good environmental quality while balancing urban development with the preservation of green spaces remains a major challenge for urban sustainability. In this study, we assessed differences in the culturable fraction of the aeromicrobiome between urban parks and a built-up commercial area in Kraków, in the Malopolska region of Poland, and explored the potential role of urban green spaces in shaping airborne microbial communities. We determined the concentrations of total culturable bacteria (TCB), the actinomycetes group (AG), and mould fungi (MF) in urban air, as well as bioaerosol particle size distributions, microbial composition, and selected abiotic parameters. In summer, the concentrations ranged between 209 and 597 CFU m−3, 372 and 995 CFU m−3, and 877 and 1238 CFU m−3 for TCB, AG, and MF, respectively. Comparable concentrations of TCB (146–678 CFU m−3) but significantly lower concentrations of AG (7–31 CFU m−3) and MF (165–610 CFU m−3) were found in winter. Despite some variability, the microbial concentrations did not significantly differ (p ≥ 0.05) between park categories. Airborne bacteria and fungi were primarily found in the respirable fraction, with a substantial contribution from particles smaller than 4.7 µm. However, noticeably different patterns of particle size distribution were observed between microorganisms collected in the parks and those from the market square during both seasons. In the parks, the bioaerosol was dominated by mould fungi (40%), followed by Gram-positive cocci (23.8%). In contrast, mould fungi (29%) and Gram-positive bacilli (28%) were the two nearly equally abundant microbial groups prevailing in the market square air samples. These findings indicate that urban green spaces exhibit distinct patterns of culturable airborne microbial dynamics compared to a densely built-up urban area devoid of vegetation, influenced by seasonal conditions, vegetation, and human activity. Understanding these differences may contribute to a more comprehensive assessment of urban environmental quality and support the planning and management of green spaces as an important component of sustainable cities.",
+  "analysis": {
+    "en": {
+      "title": "Airborne Microbial Communities in Urban Green Spaces: Implications for Urban Environmental Sustainability in Kraków, Poland",
+      "tldr": "Air sampling in Kraków finds that parks and a built-up market square have similar overall microbe concentrations but different microbial groups and particle-size patterns, varying by season.",
+      "keywords": [
+        "urban green space",
+        "bioaerosols",
+        "air quality",
+        "Kraków"
+      ]
+    },
+    "zh": {
+      "title": "城市绿地中的空气微生物群落：对波兰克拉科夫城市环境可持续性的启示",
+      "tldr": "克拉科夫的空气采样发现，公园与建成区集市广场的微生物总浓度相近，但微生物类群和颗粒粒径分布不同，并随季节变化。",
+      "keywords": [
+        "城市绿地",
+        "生物气溶胶",
+        "空气质量",
+        "克拉科夫"
+      ]
+    },
+    "zh-hant": {
+      "title": "城市綠地中的空氣微生物群落：對波蘭克拉科夫城市環境永續性的啟示",
+      "tldr": "克拉科夫的空氣採樣發現，公園與建成區市集廣場的微生物總濃度相近，但微生物類群和顆粒粒徑分布不同，並隨季節變化。",
+      "keywords": [
+        "城市綠地",
+        "生物氣膠",
+        "空氣品質",
+        "克拉科夫"
+      ]
+    },
+    "ja": {
+      "title": "都市緑地における空中微生物群集：ポーランド・クラクフの都市環境の持続可能性への示唆",
+      "tldr": "クラクフでの大気サンプリングにより、公園と市街地の広場では微生物の総濃度は同程度であるものの、微生物の構成や粒子径の分布が異なり、季節によって変化することが分かりました。",
+      "keywords": [
+        "都市緑地",
+        "バイオエアロゾル",
+        "大気質",
+        "クラクフ"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-05T12:40:19+00:00"
+}

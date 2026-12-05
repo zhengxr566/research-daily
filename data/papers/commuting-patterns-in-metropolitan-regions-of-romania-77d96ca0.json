@@ -1,0 +1,71 @@
+{
+  "id": "commuting-patterns-in-metropolitan-regions-of-romania-77d96ca0",
+  "title": "Commuting Patterns in Metropolitan Regions of Romania: A Case Study on Railway Station Development Using GIS and Social Survey Methods",
+  "authors": [
+    "Liviu-Gabriel Baicu"
+  ],
+  "venue": "Urban Science",
+  "published": "2026-12-04",
+  "doi": "10.3390/urbansci10120711",
+  "url": "https://doi.org/10.3390/urbansci10120711",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-05",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 5.96,
+  "journal_h_index": 65,
+  "abstract_source": "Law No. 246/2022 delimits a metropolitan territory for each of Romania’s 103 municipalities, yet the territories that daily commuting produces rarely coincide with these institutional perimeters. This article uses the railway—its stations, lines and services—as a device for reading the Romanian metropolis in three ways at once: as an institutionally recognised area, as a functional region defined by flows, and as the sphere of influence of a central city. Twenty-two purposively selected metropolitan areas (with Sibiu as a comparator) are compared through a reproducible GIS inventory of sub-urban stations (OpenStreetMap, INS population 2011–2020), an exploratory pixel-based re-reading of the national map, an online commuting questionnaire (n = 210, May 2025–February 2026) and a review of plans and legislation, keeping observed evidence apart from the effects that plans expect. The inventory of 305 sub-urban stations in 253 communes of 76 metropolitan territories shows how unevenly station communes develop: they grew by 15.5% in 2011–2020 in the 22 selected areas but shrank by 1.6% elsewhere, and within this sample of communes that all have a station, growth is associated with the population of the metropolitan area (Spearman ρ = 0.80). Car commuters cited train frequency or timetable constraints more often than the absence of a station near home (45% against 17%), and 77% said that better public-transport connections at the station would encourage them to take the train. The station therefore reads as a metropolitan device that reveals scale mismatches between functional territories and the new institutional framework, rather than as a transport node whose benefits follow automatically.",
+  "analysis": {
+    "en": {
+      "title": "Commuting Patterns in Metropolitan Regions of Romania: A Case Study on Railway Station Development Using GIS and Social Survey Methods",
+      "tldr": "Across 22 Romanian metropolitan areas, suburban communes with stations grew 15.5% in 2011–2020, and car commuters cited train frequency and timetables (45%) far more than the lack of a nearby station (17%).",
+      "keywords": [
+        "commuting",
+        "railway stations",
+        "metropolitan areas",
+        "GIS",
+        "Romania"
+      ]
+    },
+    "zh": {
+      "title": "罗马尼亚大都市区的通勤模式：基于GIS与社会调查的铁路车站发展案例研究",
+      "tldr": "在罗马尼亚22个大都市区中，有车站的郊区乡镇在2011–2020年人口增长15.5%；开车通勤者提到列车班次和时刻表的比例（45%）远高于家附近没有车站（17%）。",
+      "keywords": [
+        "通勤",
+        "铁路车站",
+        "大都市区",
+        "GIS",
+        "罗马尼亚"
+      ]
+    },
+    "zh-hant": {
+      "title": "羅馬尼亞大都會區的通勤模式：基於GIS與社會調查的鐵路車站發展案例研究",
+      "tldr": "在羅馬尼亞22個大都會區中，有車站的郊區鄉鎮在2011–2020年人口成長15.5%；開車通勤者提到列車班次和時刻表的比例（45%）遠高於住家附近沒有車站（17%）。",
+      "keywords": [
+        "通勤",
+        "鐵路車站",
+        "大都會區",
+        "GIS",
+        "羅馬尼亞"
+      ]
+    },
+    "ja": {
+      "title": "ルーマニア大都市圏の通勤パターン：GISと社会調査を用いた鉄道駅開発の事例研究",
+      "tldr": "ルーマニアの22の大都市圏で、駅のある郊外の自治体は2011～2020年に人口が15.5%増加し、自動車通勤者は近くに駅がないこと（17%）よりも列車の本数や時刻表（45%）を理由に挙げることがはるかに多くありました。",
+      "keywords": [
+        "通勤",
+        "鉄道駅",
+        "大都市圏",
+        "GIS",
+        "ルーマニア"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-05T12:40:19+00:00"
+}

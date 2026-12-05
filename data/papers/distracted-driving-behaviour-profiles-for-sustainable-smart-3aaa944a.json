@@ -1,0 +1,72 @@
+{
+  "id": "distracted-driving-behaviour-profiles-for-sustainable-smart-3aaa944a",
+  "title": "Distracted-Driving Behaviour Profiles for Sustainable Smart Mobility: A Categorical Latent Class Analysis with PAM Sensitivity Analysis",
+  "authors": [
+    "Abdulaziz H. Alshehri",
+    "Muhammad Hussain",
+    "Danish Farooq",
+    "Sapan Tiwari"
+  ],
+  "venue": "Sustainability",
+  "published": "2026-12-02",
+  "doi": "10.3390/su182312315",
+  "url": "https://doi.org/10.3390/su182312315",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {
+    "s2": "296973114"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-05",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.33,
+  "journal_h_index": 395,
+  "abstract_source": "Distracted-driving activities differ in their visual, manual, cognitive, and social demands, yet they are often analysed as a single behaviour. This study used categorical latent class analysis (LCA) to identify behavioural profiles across seven self-reported activities among 280 Pakistani drivers. One- to five-class solutions were compared using model fit, classification quality, stability, and local-independence diagnostics. Partitioning Around Medoids (PAM) with Manhattan distance was used as a sensitivity analysis. The three-class LCA solution produced the lowest Bayesian Information Criterion (BIC = 4919.869). The classes represented broad high-frequency, navigation–passenger–audio-oriented and lower-frequency engagement (estimated class proportions 11.4%, 29.4% and 59.2%; modal assignment n = 32, 81 and 167). Classification quality (entropy = 0.906) and subsample stability (median adjusted Rand index [ARI] = 0.933) were high. PAM favoured two clusters (silhouette = 0.434). The two-cluster solution agreed moderately with LCA (ARI = 0.408), whereas the three-cluster solution agreed substantially (ARI = 0.798). The classes therefore mainly reflect graded levels of overall engagement, with limited evidence for a distinct activity-specific profile. The profiles are provisional and require external validation before interpretation as driver types or crash-risk groups. These profiles can help road-safety authorities and interface designers target distraction countermeasures, and guide validation with naturalistic data.",
+  "analysis": {
+    "en": {
+      "title": "Distracted-Driving Behaviour Profiles for Sustainable Smart Mobility: A Categorical Latent Class Analysis with PAM Sensitivity Analysis",
+      "tldr": "Latent class analysis of 280 Pakistani drivers finds three distraction profiles that mainly reflect how often drivers are distracted overall, not distinct activity types; the authors call the profiles provisional.",
+      "keywords": [
+        "distracted driving",
+        "latent class analysis",
+        "road safety",
+        "Pakistan"
+      ]
+    },
+    "zh": {
+      "title": "面向可持续智能出行的分心驾驶行为类型：类别潜类别分析与PAM敏感性分析",
+      "tldr": "对280名巴基斯坦驾驶员的潜类别分析发现三类分心驾驶类型，主要反映整体分心频率的高低，而非不同的活动类型；作者认为这些类型仍属初步结果。",
+      "keywords": [
+        "分心驾驶",
+        "潜类别分析",
+        "道路安全",
+        "巴基斯坦"
+      ]
+    },
+    "zh-hant": {
+      "title": "面向永續智慧移動的分心駕駛行為類型：類別潛在類別分析與PAM敏感度分析",
+      "tldr": "對280名巴基斯坦駕駛人的潛在類別分析發現三類分心駕駛類型，主要反映整體分心頻率的高低，而非不同的活動類型；作者認為這些類型仍屬初步結果。",
+      "keywords": [
+        "分心駕駛",
+        "潛在類別分析",
+        "道路安全",
+        "巴基斯坦"
+      ]
+    },
+    "ja": {
+      "title": "持続可能なスマートモビリティのための注意散漫運転の行動プロファイル：カテゴリカル潜在クラス分析とPAM感度分析",
+      "tldr": "パキスタンの運転者280人の潜在クラス分析から3つのプロファイルが見出されましたが、主に全体的な注意散漫の頻度の差を反映しており、活動ごとの明確な型ではありませんでした。著者はこれらのプロファイルを暫定的なものとしています。",
+      "keywords": [
+        "注意散漫運転",
+        "潜在クラス分析",
+        "交通安全",
+        "パキスタン"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-05T12:40:19+00:00"
+}

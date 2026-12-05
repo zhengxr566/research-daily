@@ -1,18 +1,82 @@
 export const LANGS = ["en", "zh", "zh-hant", "ja"] as const;
 export type Lang = (typeof LANGS)[number];
 
-/** One language version of the AI analysis. Generated once in English, then translated. */
+/** Text in each site language (English first, others may be missing and fall back to English). */
+export type L<T> = Partial<Record<Lang, T>>;
+
+/**
+ * One language version of a paper summary. Daily papers carry the short form (title, tldr,
+ * keywords); older papers also carry the full nine-section analysis.
+ */
 export interface Analysis {
   title: string; // translated title (original title kept separately)
   tldr: string; // one-sentence summary
-  background: string;
-  objective: string;
-  methodology: string;
-  findings: string[];
-  contributions: string[];
-  limitations: string[];
-  commentary: string;
   keywords: string[];
+  background?: string;
+  objective?: string;
+  methodology?: string;
+  findings?: string[];
+  contributions?: string[];
+  limitations?: string[];
+  commentary?: string;
+}
+
+/** A cluster of the day's new papers that share a theme. */
+export interface Hotspot {
+  id: string;
+  title: L<string>;
+  summary: L<string>;
+  paper_ids: string[];
+}
+
+export type Region = "global" | "china" | "japan" | "asia" | "europe" | "americas" | "other";
+
+/** A news event relevant to cities, transport or landscape, linked to research. */
+export interface SocialEvent {
+  id: string;
+  title: L<string>;
+  summary: L<string>; // our own short summary, never copied text
+  link: L<string>; // how the event relates to research / the day's hotspots
+  region: Region;
+  source: string; // outlet name
+  url: string;
+  published: string; // YYYY-MM-DD
+  hotspot_ids: string[];
+}
+
+export interface DailyReport {
+  date: string;
+  overview: L<string>;
+  hotspots: Hotspot[];
+  events: SocialEvent[];
+}
+
+export type PeriodKind = "weekly" | "monthly" | "yearly";
+
+export interface PeriodSection {
+  title: string;
+  body: string;
+}
+
+/** Weekly / monthly / yearly synthesis of hotspots, events, how they connect, and research gaps. */
+export interface PeriodReview {
+  kind: PeriodKind;
+  period: string; // 2026-W49 | 2026-12 | 2026
+  start: string;
+  end: string;
+  updated: string; // monthly and yearly reviews are revised as the period goes on
+  daily_dates: string[];
+  paper_ids: string[];
+  review: L<{
+    headline: string;
+    overview: string;
+    hotspots: PeriodSection[];
+    events: PeriodSection[];
+    connections: PeriodSection[];
+    gaps: PeriodSection[];
+    outlook: string;
+  }>;
+  demo?: boolean;
 }
 
 export interface Paper {
@@ -48,16 +112,3 @@ export interface Topic {
   description: Record<Lang, string>;
 }
 
-export interface WeeklyReview {
-  week: string; // e.g. 2026-W49
-  start: string;
-  end: string;
-  paper_ids: string[];
-  review: Partial<
-    Record<
-      Lang,
-      { headline: string; overview: string; trends: { title: string; body: string }[]; outlook: string }
-    >
-  >;
-  demo?: boolean;
-}

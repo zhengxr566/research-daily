@@ -32,7 +32,7 @@ export default function PaperCard({ paper, lang, topics, featured = false }: { p
       {a && (
         <>
           {featured && <div className="summary-label">{d.summary}</div>}
-          <p style={{ margin: featured ? "0" : "6px 0 0" }}>{featured ? `${a.tldr} ${a.objective}` : a.tldr}</p>
+          <p style={{ margin: featured ? "0" : "6px 0 0" }}>{featured && a.objective ? `${a.tldr} ${a.objective}` : a.tldr}</p>
           <ul className="tags">
             {a.keywords.slice(0, featured ? 6 : 4).map((k) => (
               <li key={k} className="tag">
@@ -44,7 +44,7 @@ export default function PaperCard({ paper, lang, topics, featured = false }: { p
       )}
       <div className="card-actions">
         <Link className={featured ? "btn" : "btn ghost"} href={href}>
-          {d.readAnalysis} →
+          {a?.background ? d.readAnalysis : d.details} →
         </Link>
         <a href={paper.doi ? `https://doi.org/${paper.doi}` : paper.url} target="_blank" rel="noopener noreferrer" className="meta">
           {d.readPaper} ↗

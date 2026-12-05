@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import type { Analysis, Lang, Paper, Topic, WeeklyReview } from "./types";
+import type { Analysis, DailyReport, Lang, Paper, PeriodKind, PeriodReview, Topic } from "./types";
 
 const DATA = path.join(process.cwd(), "data");
 
@@ -34,8 +34,29 @@ export function getTopic(slug: string) {
   return getTopics().find((t) => t.slug === slug);
 }
 
+/** Every date that has a daily report or papers, newest first. */
 export function getDigestDates(): string[] {
-  return [...new Set(getAllPapers().map((p) => p.digest_date))].sort().reverse();
+  const dates = new Set([...getAllPapers().map((p) => p.digest_date), ...getDailyReports().map((r) => r.date)]);
+  return [...dates].sort().reverse();
+}
+
+let dailyCache: DailyReport[] | null = null;
+
+export function getDailyReports(): DailyReport[] {
+  if (dailyCache) return dailyCache;
+  const dir = path.join(DATA, "daily");
+  dailyCache = fs.existsSync(dir)
+    ? fs
+        .readdirSync(dir)
+        .filter((f) => f.endsWith(".json"))
+        .map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")) as DailyReport)
+        .sort((a, b) => b.date.localeCompare(a.date))
+    : [];
+  return dailyCache;
+}
+
+export function getDailyReport(date: string) {
+  return getDailyReports().find((r) => r.date === date);
 }
 
 export function getPapersByDate(date: string) {
@@ -46,14 +67,18 @@ export function getPapersByTopic(slug: string) {
   return getAllPapers().filter((p) => p.topics.includes(slug));
 }
 
-export function getWeeklyReviews(): WeeklyReview[] {
-  const dir = path.join(DATA, "weekly");
+const PERIOD_DIR: Record<PeriodKind, string> = { weekly: "weekly", monthly: "monthly", yearly: "yearly" };
+
+/** Weekly, monthly or yearly reviews, newest period first. */
+export function getReviews(kind: PeriodKind): PeriodReview[] {
+  const dir = path.join(DATA, PERIOD_DIR[kind]);
   if (!fs.existsSync(dir)) return [];
   return fs
     .readdirSync(dir)
     .filter((f) => f.endsWith(".json"))
-    .map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")) as WeeklyReview)
-    .sort((a, b) => b.week.localeCompare(a.week));
+    .map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")) as PeriodReview)
+    .filter((r) => r.kind === kind)
+    .sort((a, b) => b.period.localeCompare(a.period));
 }
 
 /** Analysis in the requested language, falling back to English. */
