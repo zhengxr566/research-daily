@@ -1,4 +1,5 @@
 import type { Lang, Region } from "./types";
+import type { TrendItem } from "@/components/TrendExplorer";
 import { analysisFor, getAllPapers, getDailyReports, getThemes } from "./data";
 
 export interface ThemeRow { slug: string; name: string; research: number; society: number }
@@ -60,7 +61,24 @@ export function getInsights(lang: Lang, regionLabel: Record<string, string>) {
       }
     : null;
 
+  // every hotspot and event, with its themes and searchable text in all languages
+  const textOf = (...xs: (Partial<Record<Lang, string>> | undefined)[]) =>
+    xs.flatMap((x) => Object.values(x ?? {})).join(" ").toLowerCase();
+  const trendItems: TrendItem[] = reports.flatMap((r) => [
+    ...r.hotspots.map((h) => ({
+      date: r.date, kind: "r" as const, themes: h.themes ?? [],
+      text: textOf(h.title, h.summary) + " " + h.paper_ids.map((id) => {
+        const p = papers.find((x) => x.id === id);
+        return p ? (p.title + " " + Object.values(p.analysis).map((a) => `${a?.title ?? ""} ${(a?.keywords ?? []).join(" ")}`).join(" ")).toLowerCase() : "";
+      }).join(" "),
+    })),
+    ...r.events.map((e) => ({ date: r.date, kind: "s" as const, themes: e.themes ?? [], text: textOf(e.title, e.summary) })),
+  ]);
+  const trendThemes = themes.map((th) => ({ slug: th.slug, name: th.name[lang], n: trendItems.filter((i) => i.themes.includes(th.slug)).length }));
+
   return {
+    trendItems,
+    trendThemes,
     totals: {
       days: reports.length,
       research: days.reduce((n, d) => n + d.research, 0),

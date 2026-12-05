@@ -5,6 +5,7 @@ import { formatDate, t } from "@/lib/i18n";
 import { getInsights } from "@/lib/insights";
 import { DailyColumns, Legend, LinkMap, RankedBars, TableView, ThemeButterfly } from "@/components/Charts";
 import VizTooltip from "@/components/VizTooltip";
+import TrendExplorer from "@/components/TrendExplorer";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang: l } = await params;
@@ -38,6 +39,9 @@ export default async function Insights({ params }: { params: Promise<{ lang: str
         <li className="kpi"><b>{ins.totals.society}</b><span>{d.society}</span></li>
         <li className="kpi"><b>{ins.totals.papers}</b><span>{d.todaysPapers.replace(/^(Today's|今日|本日の)\s?/, "") || d.papers}</span></li>
       </ul>
+
+      <div style={{ marginTop: 32 }} />
+      <TrendExplorer items={ins.trendItems} themes={ins.trendThemes} labels={d.trend} lang={lang} />
 
       <div className="section-label">{d.themesLabel}</div>
       <div className="viz-grid">
