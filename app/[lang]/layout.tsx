@@ -1,4 +1,7 @@
 import "../globals.css";
+import { Inter } from "next/font/google";
+
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { LANGS, type Lang } from "@/lib/types";
@@ -29,7 +32,7 @@ export default async function LangLayout({ children, params }: { children: React
   if (!isLang(lang)) notFound();
   const d = t(lang);
   return (
-    <html lang={HREFLANG[lang]}>
+    <html lang={HREFLANG[lang]} className={inter.variable}>
       <body>
         <Header lang={lang} />
         {children}
