@@ -1,0 +1,13 @@
+[
+  { "slug": "transit", "name": { "en": "Public transit & rail", "zh": "公共交通与轨道", "zh-hant": "大眾運輸與軌道", "ja": "公共交通・鉄道" } },
+  { "slug": "active", "name": { "en": "Walking, cycling & micromobility", "zh": "步行·骑行·微出行", "zh-hant": "步行·自行車·微型移動", "ja": "徒歩・自転車・マイクロモビリティ" } },
+  { "slug": "safety", "name": { "en": "Road safety", "zh": "交通安全", "zh-hant": "交通安全", "ja": "交通安全" } },
+  { "slug": "smart", "name": { "en": "Smart mobility & vehicles", "zh": "智能交通与新能源", "zh-hant": "智慧交通與新能源", "ja": "スマートモビリティ・車両" } },
+  { "slug": "behavior", "name": { "en": "Travel behaviour & pricing", "zh": "出行行为与价格政策", "zh-hant": "出行行為與價格政策", "ja": "移動行動・価格政策" } },
+  { "slug": "housing", "name": { "en": "Housing & urban renewal", "zh": "住房与城市更新", "zh-hant": "住房與都市更新", "ja": "住宅・都市再生" } },
+  { "slug": "green", "name": { "en": "Green space & landscape", "zh": "绿地与景观", "zh-hant": "綠地與景觀", "ja": "緑地・景観" } },
+  { "slug": "climate", "name": { "en": "Climate, heat & floods", "zh": "气候·高温·洪涝", "zh-hant": "氣候·高溫·洪澇", "ja": "気候・暑熱・水害" } },
+  { "slug": "heritage", "name": { "en": "Heritage & urban culture", "zh": "遗产与城市文化", "zh-hant": "遺產與城市文化", "ja": "遺産・都市文化" } },
+  { "slug": "health", "name": { "en": "Health & equity", "zh": "健康与公平", "zh-hant": "健康與公平", "ja": "健康・公平" } },
+  { "slug": "governance", "name": { "en": "Planning & governance", "zh": "规划与治理", "zh-hant": "規劃與治理", "ja": "計画・ガバナンス" } }
+]

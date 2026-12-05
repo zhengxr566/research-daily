@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const kinds = [...new Set(reviews.map((r) => r.kind))];
   const paths: { p: string; lastModified?: string; priority: number }[] = [
     { p: "/", lastModified: latest, priority: 1 },
+    { p: "/insights/", lastModified: latest, priority: 0.6 },
     { p: "/archive/", lastModified: latest, priority: 0.5 },
     { p: "/about/", priority: 0.4 },
     ...kinds.map((k) => ({ p: `/${k}/`, lastModified: reviews.find((r) => r.kind === k)!.updated, priority: 0.7 })),

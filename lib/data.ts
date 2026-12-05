@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import type { Analysis, DailyReport, Lang, Paper, PeriodKind, PeriodReview, Topic } from "./types";
+import type { Analysis, DailyReport, Lang, Paper, PeriodKind, PeriodReview, Theme, Topic } from "./types";
 
 const DATA = path.join(process.cwd(), "data");
 
@@ -53,6 +53,10 @@ export function getDailyReports(): DailyReport[] {
         .sort((a, b) => b.date.localeCompare(a.date))
     : [];
   return dailyCache;
+}
+
+export function getThemes(): Theme[] {
+  return JSON.parse(fs.readFileSync(path.join(DATA, "themes.json"), "utf8"));
 }
 
 export function getDailyReport(date: string) {

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { Lang } from "@/lib/types";
-import { getDailyReport, getDigestDates, getPapersByDate, getTopics } from "@/lib/data";
+import { getDailyReport, getDigestDates, getPapersByDate, getThemes, getTopics } from "@/lib/data";
 import { alternates } from "@/lib/site";
 import { t } from "@/lib/i18n";
 import Digest from "@/components/Digest";
@@ -21,6 +21,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
       </main>
     );
   const report = getDailyReport(date);
-  if (report) return <DailyView lang={lang} report={report} papers={getPapersByDate(date)} topics={getTopics()} isToday />;
+  if (report) return <DailyView lang={lang} report={report} papers={getPapersByDate(date)} themes={getThemes()} isToday />;
   return <Digest lang={lang} date={date} papers={getPapersByDate(date)} topics={getTopics()} isToday />;
 }

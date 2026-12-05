@@ -32,6 +32,7 @@ Vercel / Cloudflare Pages 监听 push → next build（静态导出）→ 上线
 | `/zh/date/2026-12-03/`、`/zh/archive/` | 历史存档 |
 | `/zh/search/` | 论文检索（标题/关键词/作者，按领域筛选） |
 | `/zh/keywords/` | 关键词追踪（保存在浏览器，未来可升级为 Premium 账号功能） |
+| `/zh/insights/` | 可视化：各主题研究 vs 社会、每日收录、热点–事件关联图、地区分布、高频关键词（构建时生成 SVG） |
 | `/zh/weekly/`、`/zh/monthly/`、`/zh/yearly/` | 周报 / 月报 / 年报（`data/weekly|monthly|yearly/<期>.json`） |
 | `/sitemap.xml`、`/robots.txt` | 自动生成，含所有语言版本 |
 
@@ -59,7 +60,7 @@ npm run dev            # http://localhost:3000
 
 | 指令示例 | Claude 执行的步骤 |
 |---|---|
-| “更新今日热点” | `run_daily.py --date D --topics city --export work/candidates-D.json` 抓论文；`news.py --date D` 抓 Google News（英/中/日）；阅读完整摘要和新闻标题，写 `work/daily-D.json`（3–5 个热点、3–5 个事件、论文简短摘要，四语）；`import_daily.py work/candidates-D.json work/daily-D.json` 导入 |
+| “更新今日热点” | `run_daily.py --date D --topics city --export work/candidates-D.json` 抓论文；`news.py --date D` 抓 Google News（英/中/日）；阅读完整摘要和新闻标题，写 `work/daily-D.json`（3–5 个热点、3–5 个事件，每条一句话 + 1–3 个主题标签（`data/themes.json`）；论文简短摘要，四语）；`import_daily.py work/candidates-D.json work/daily-D.json` 导入 |
 | “写本周周报” | `period_digest.py weekly 2026-W49` 汇总本周日报 → 写 `data/weekly/2026-W49.json`（热点、事件、关联、研究空白、展望，四语） |
 | “更新本月月报” | `period_digest.py monthly 2026-12` → 写/覆盖 `data/monthly/2026-12.json`，更新 `updated` 日期 |
 | “写年报” | `period_digest.py yearly 2026`（同时列出各月月报）→ 写 `data/yearly/2026.json` |

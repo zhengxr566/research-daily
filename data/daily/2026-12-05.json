@@ -1,10 +1,10 @@
 {
   "date": "2026-12-05",
   "overview": {
-    "en": "Today's papers cluster around four themes: whether prices and incentives actually change how people travel, how micromobility, delivery riders and rail stations fit into urban transport, smarter traffic management and driver distraction, and the urban landscape as heritage and as a health factor. In the news, Beijing is about to open Metro Line 22, deadly heavy rain hit Chiba, Shanghai set a December heat record, Ito starts public ride-sharing and New York expands protected bike lanes.",
-    "zh": "今天的论文集中在四个主题：价格与激励能否真正改变出行方式；微出行、外卖骑手和铁路车站如何融入城市交通；智能交通管理与驾驶分心；以及城市景观作为遗产和健康因素的作用。新闻方面，北京地铁22号线即将开通，千叶县遭遇致命暴雨，上海刷新12月最高温纪录，伊东市启动公共网约车，纽约扩建受保护自行车道。",
-    "zh-hant": "今天的論文集中在四個主題：價格與激勵能否真正改變出行方式；微型移動、外送騎手和鐵路車站如何融入城市交通；智慧交通管理與駕駛分心；以及城市景觀作為遺產和健康因素的作用。新聞方面，北京地鐵22號線即將通車，千葉縣遭遇致命豪雨，上海刷新12月最高溫紀錄，伊東市啟動公共共乘服務，紐約擴建受保護自行車道。",
-    "ja": "本日の論文は4つのテーマに集中しています。価格やインセンティブで移動行動は本当に変わるのか、マイクロモビリティ・配達員・鉄道駅は都市交通にどう組み込まれるのか、スマートな交通管理と運転中の注意散漫、そして遺産・健康要因としての都市景観です。ニュースでは、北京地下鉄22号線の開業が迫り、千葉県で死者を出す豪雨があり、上海で12月の最高気温記録が更新され、伊東市で公共ライドシェアが始まり、ニューヨークでは保護型自転車レーンが拡張されます。"
+    "en": "12 papers in 4 research hotspots and 5 social events, from Beijing Metro Line 22 to heavy rain in Chiba.",
+    "zh": "收录12篇论文、4个研究热点和5个社会事件，从北京地铁22号线到千叶暴雨。",
+    "zh-hant": "收錄12篇論文、4個研究熱點和5個社會事件，從北京地鐵22號線到千葉豪雨。",
+    "ja": "論文12本、研究ホットスポット4件、社会の出来事5件を収録。北京地下鉄22号線から千葉の豪雨まで。"
   },
   "hotspots": [
     {
@@ -16,14 +16,17 @@
         "ja": "価格とインセンティブで移動行動は変わるか"
       },
       "summary": {
-        "en": "Two papers look at money as a lever. In Sydney, a roughly 50% fuel price jump in early 2026 cut traffic only slightly and did not raise public transport use. In Shanghai, a survey-based simulation finds that carbon-inclusion rewards could lift green travel, but which scheme works best depends on income and on reducing perceived risk.",
-        "zh": "两篇论文把“钱”作为杠杆来考察。悉尼2026年初油价上涨约50%，交通量仅小幅下降，公共交通客流没有明显增加。上海的一项基于问卷的模拟研究发现，碳普惠激励可以提高绿色出行意愿，但哪种方案最有效取决于收入水平，而降低感知风险的作用最大。",
-        "zh-hant": "兩篇論文把「錢」作為槓桿來考察。雪梨2026年初油價上漲約50%，交通量僅小幅下降，大眾運輸運量沒有明顯增加。上海一項基於問卷的模擬研究發現，碳普惠激勵可以提高綠色出行意願，但哪種方案最有效取決於收入水準，而降低感知風險的作用最大。",
-        "ja": "2本の論文が「お金」を手段として検証しています。シドニーでは2026年初めに燃料価格が約50%上昇しましたが、交通量はわずかに減っただけで、公共交通の利用は増えませんでした。上海のアンケートに基づくシミュレーションでは、カーボン・インクルージョン型の報酬でグリーンな移動は増えうるものの、最も効く仕組みは所得層によって異なり、知覚リスクを下げることの効果が最も大きいとされています。"
+        "en": "Sydney's 50% fuel price jump barely cut driving; Shanghai tests carbon rewards for green travel.",
+        "zh": "悉尼油价上涨50%几乎没减少驾车；上海评估碳普惠激励对绿色出行的作用。",
+        "zh-hant": "雪梨油價上漲50%幾乎沒減少開車；上海評估碳普惠激勵對綠色出行的作用。",
+        "ja": "シドニーの燃料価格50%上昇でも運転はほぼ減らず、上海ではグリーンな移動への炭素報酬を検証。"
       },
       "paper_ids": [
         "observational-evidence-of-a-limited-driving-reduction-16e17e8a",
         "carbon-inclusion-incentives-for-green-travel-a-71477820"
+      ],
+      "themes": [
+        "behavior"
       ]
     },
     {
@@ -35,15 +38,19 @@
         "ja": "マイクロモビリティ、配達員、駅：都市交通の新たな担い手"
       },
       "summary": {
-        "en": "A review of 29 cases finds micromobility is widely promoted for first- and last-mile trips to transit, but governance is fragmented and evidence of car-trip reduction is inconclusive. An ethnography in Seville shows delivery riders keep platform logistics running through local knowledge. In Romania, car commuters blame train frequency more than the lack of a station.",
-        "zh": "一篇涵盖29个案例的综述发现，微出行被广泛用作接驳公共交通的“最后一公里”方案，但治理分散，减少小汽车出行的证据并不确定。塞维利亚的民族志研究显示，外卖骑手依靠本地知识维持平台物流运转。罗马尼亚的研究则发现，开车通勤者更多抱怨列车班次，而不是家附近没有车站。",
-        "zh-hant": "一篇涵蓋29個案例的綜述發現，微型移動被廣泛用作接駁大眾運輸的「最後一哩」方案，但治理分散，減少汽車出行的證據並不確定。塞維亞的民族誌研究顯示，外送騎手依靠在地知識維持平台物流運轉。羅馬尼亞的研究則發現，開車通勤者更多抱怨列車班次，而不是住家附近沒有車站。",
-        "ja": "29事例のレビューによると、マイクロモビリティは公共交通への「ラストワンマイル」手段として広く推進されていますが、ガバナンスは分散しており、自動車利用を減らす効果の証拠は定まっていません。セビリアのエスノグラフィーは、配達員が地域の知識でプラットフォーム物流を支えていることを示しています。ルーマニアでは、自動車通勤者は駅がないことより列車の本数の少なさを理由に挙げています。"
+        "en": "Micromobility as a link to transit, delivery riders in Seville, and rail stations in Romania.",
+        "zh": "微出行与公共交通接驳、塞维利亚外卖骑手、罗马尼亚铁路车站。",
+        "zh-hant": "微型移動與大眾運輸接駁、塞維亞外送騎手、羅馬尼亞鐵路車站。",
+        "ja": "公共交通につなぐマイクロモビリティ、セビリアの配達員、ルーマニアの鉄道駅。"
       },
       "paper_ids": [
         "the-policy-integration-of-micromobility-with-urban-c12ca526",
         "precarious-mobile-in-visible-the-rider-as-aeacb596",
         "commuting-patterns-in-metropolitan-regions-of-romania-77d96ca0"
+      ],
+      "themes": [
+        "active",
+        "transit"
       ]
     },
     {
@@ -55,15 +62,19 @@
         "ja": "スマート交通管理と運転中の注意散漫"
       },
       "summary": {
-        "en": "A systematic review maps smart traffic management around data, infrastructure integration, safety and governance. A traffic-prediction study cuts data exchange between edge servers by up to about 28% without a clear accuracy gain over random pruning. A survey of 280 Pakistani drivers finds distraction profiles differ mainly in how often drivers are distracted overall.",
-        "zh": "一篇系统综述从数据、基础设施整合、安全和治理四个方面梳理智能交通管理。一项交通预测研究将边缘服务器之间的数据交换最多减少约28%，但相比随机剪枝并无明显精度优势。一项针对280名巴基斯坦驾驶员的调查发现，分心驾驶类型的差别主要在于整体分心频率。",
-        "zh-hant": "一篇系統性綜述從資料、基礎設施整合、安全和治理四個方面梳理智慧交通管理。一項交通預測研究將邊緣伺服器之間的資料交換最多減少約28%，但相比隨機剪枝並無明顯精度優勢。一項針對280名巴基斯坦駕駛人的調查發現，分心駕駛類型的差別主要在於整體分心頻率。",
-        "ja": "システマティックレビューは、データ、インフラ統合、安全、ガバナンスの観点からスマート交通管理を整理しています。交通予測の研究は、エッジサーバー間のデータ交換を最大約28%削減しましたが、ランダムな枝刈りに比べて精度の明確な優位はありませんでした。パキスタンの運転者280人の調査では、注意散漫のタイプの違いは主に全体的な頻度の差であることが分かりました。"
+        "en": "A review of smart traffic management, leaner traffic prediction, and driver distraction profiles.",
+        "zh": "智能交通管理综述、更轻量的交通预测，以及驾驶分心类型。",
+        "zh-hant": "智慧交通管理綜述、更輕量的交通預測，以及駕駛分心類型。",
+        "ja": "スマート交通管理のレビュー、軽量な交通予測、運転中の注意散漫のタイプ。"
       },
       "paper_ids": [
         "traffic-management-in-smart-cities-requirements-taxonomy-201ee33b",
         "adaptive-graph-pruning-with-sudden-event-evaluation-072b5454",
         "distracted-driving-behaviour-profiles-for-sustainable-smart-3aaa944a"
+      ],
+      "themes": [
+        "smart",
+        "safety"
       ]
     },
     {
@@ -75,16 +86,21 @@
         "ja": "遺産として、健康要因としての都市景観"
       },
       "summary": {
-        "en": "Two papers treat the built landscape as heritage: a preventive-care framework for public sculpture on Porto's main civic avenue, and a metropolitan-scale survey of Asia Minor refugee neighbourhoods in Athens. Two others link urban space to health: parks in Kraków carry a different airborne microbe mix from a built-up square, and a review finds walkability, active travel and food access are associated with children's activity and diet.",
-        "zh": "两篇论文把建成景观视为遗产：一篇为波尔图主要市民大道上的公共雕塑提出预防性管理框架，另一篇在大都市尺度上调查雅典的小亚细亚难民街区。另外两篇将城市空间与健康联系起来：克拉科夫公园空气中的微生物构成与建成区广场不同；一篇综述指出，步行友好度、主动出行和食物可达性与儿童的活动量和饮食有关。",
-        "zh-hant": "兩篇論文把建成景觀視為遺產：一篇為波爾圖主要市民大道上的公共雕塑提出預防性管理框架，另一篇在大都會尺度上調查雅典的小亞細亞難民街區。另外兩篇將城市空間與健康連結起來：克拉科夫公園空氣中的微生物組成與建成區廣場不同；一篇綜述指出，步行友善度、主動出行和食物可及性與兒童的活動量和飲食有關。",
-        "ja": "2本の論文は建造された景観を遺産として扱っています。ポルトの主要な市民大通りにある公共彫刻の予防的管理の枠組みと、アテネの小アジア難民居住地の大都市スケールの調査です。他の2本は都市空間と健康を結びつけています。クラクフの公園の空気中の微生物構成は市街地の広場と異なり、レビューでは歩きやすさ、アクティブな移動、食料へのアクセスが子どもの活動量や食生活と関連しているとされています。"
+        "en": "Public sculpture in Porto, refugee neighbourhoods in Athens, park air in Kraków, and children's health.",
+        "zh": "波尔图公共雕塑、雅典难民街区、克拉科夫公园空气，以及儿童健康。",
+        "zh-hant": "波爾圖公共雕塑、雅典難民街區、克拉科夫公園空氣，以及兒童健康。",
+        "ja": "ポルトの公共彫刻、アテネの難民居住地、クラクフの公園の空気、子どもの健康。"
       },
       "paper_ids": [
         "integrating-public-art-into-sustainable-urban-heritage-b9485258",
         "from-displacement-to-urban-heritage-towards-an-e71e068a",
         "airborne-microbial-communities-in-urban-green-spaces-7202a543",
         "the-urban-environment-as-a-modifiable-determinant-2be75983"
+      ],
+      "themes": [
+        "heritage",
+        "green",
+        "health"
       ]
     }
   ],
@@ -98,16 +114,10 @@
         "ja": "北京地下鉄22号線が開業間近、平谷から市中心部まで53分"
       },
       "summary": {
-        "en": "Reports say Beijing Metro Line 22 will open soon, cutting the trip from outlying Pinggu district to the city centre to about 53 minutes. Commentators described the line as bringing the district closer to the city, and local events promoted it as a boost for rural revitalisation.",
-        "zh": "报道称，北京地铁22号线即将开通，远郊平谷区到城区的时间将缩短至约53分钟。评论人士认为这条线路拉近了平谷与城市的距离，当地活动也将其作为推动乡村振兴的契机进行宣传。",
-        "zh-hant": "報導指出，北京地鐵22號線即將通車，遠郊平谷區到城區的時間將縮短至約53分鐘。評論人士認為這條路線拉近了平谷與城市的距離，當地活動也將其作為推動鄉村振興的契機進行宣傳。",
-        "ja": "報道によると、北京地下鉄22号線がまもなく開業し、郊外の平谷区から市中心部までの所要時間が約53分に短縮されます。評論家はこの路線が平谷と都市の距離を縮めると評し、地元のイベントでも農村振興の契機として宣伝されています。"
-      },
-      "link": {
-        "en": "The Romanian station study is a useful caution: a new station does not bring benefits automatically, and frequency, timetables and connections at the station matter more to commuters. How Line 22 is integrated with local buses and land use in Pinggu will decide its effect.",
-        "zh": "罗马尼亚车站研究提供了一个提醒：新车站并不会自动带来效益，通勤者更看重班次、时刻表和车站接驳。22号线的效果将取决于它与平谷本地公交和土地利用的衔接。",
-        "zh-hant": "羅馬尼亞車站研究提供了一個提醒：新車站並不會自動帶來效益，通勤者更看重班次、時刻表和車站接駁。22號線的效果將取決於它與平谷在地公車和土地利用的銜接。",
-        "ja": "ルーマニアの駅の研究は一つの注意点を示しています。新しい駅が自動的に効果をもたらすわけではなく、通勤者にとっては本数、時刻表、駅での乗り継ぎの方が重要です。22号線の効果は、平谷の地域バスや土地利用との連携にかかっています。"
+        "en": "The new line will cut the trip from outlying Pinggu to central Beijing to about 53 minutes.",
+        "zh": "新线开通后，远郊平谷到北京城区约需53分钟。",
+        "zh-hant": "新線通車後，遠郊平谷到北京城區約需53分鐘。",
+        "ja": "新線の開業で、郊外の平谷から北京中心部まで約53分になります。"
       },
       "region": "china",
       "source": "上观新闻",
@@ -115,6 +125,9 @@
       "published": "2026-12-05",
       "hotspot_ids": [
         "h2"
+      ],
+      "themes": [
+        "transit"
       ]
     },
     {
@@ -131,17 +144,14 @@
         "zh-hant": "據報導，日本千葉縣豪雨已造成10人死亡、1人失蹤，約1500棟建築淹水。",
         "ja": "報道によると、千葉県の豪雨で10人が死亡、1人が行方不明となり、約1500棟が浸水しました。"
       },
-      "link": {
-        "en": "None of today's papers address urban flooding, which is itself a gap. Earlier papers on this site on nature-based solutions and flood risk (4 December) are relevant, but evidence on evacuation behaviour during pluvial floods in dense Japanese suburbs is thin.",
-        "zh": "今天的论文中没有涉及城市内涝的研究，这本身就是一个空白。本站12月4日收录的基于自然的解决方案与洪涝风险论文与此相关，但关于日本高密度郊区内涝时避难行为的证据仍然很少。",
-        "zh-hant": "今天的論文中沒有涉及都市內水氾濫的研究，這本身就是一個缺口。本站12月4日收錄的基於自然的解決方案與洪災風險論文與此相關，但關於日本高密度郊區內水氾濫時避難行為的證據仍然很少。",
-        "ja": "本日の論文には都市の内水氾濫を扱ったものがなく、それ自体が研究の空白です。本サイトが12月4日に掲載した自然を基盤とした解決策と洪水リスクの論文が関連しますが、日本の高密度な郊外での内水氾濫時の避難行動に関する証拠はまだ乏しい状況です。"
-      },
       "region": "japan",
       "source": "山陽新聞",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Eaklva0FEd2lOZE9nSVVQd0NMS2JXOEJ5RDVuc0RwREZsUVZuandnT1h4UGt6NDAybU1kT2VqX1F5amNHVTNyYWhZcXM5d1E5X3dnbWM4OEVNZWhBTHBXRDlHYw?oc=5",
       "published": "2026-12-05",
-      "hotspot_ids": []
+      "hotspot_ids": [],
+      "themes": [
+        "climate"
+      ]
     },
     {
       "id": "e3",
@@ -152,16 +162,10 @@
         "ja": "上海で12月の観測史上最高の25.2℃"
       },
       "summary": {
-        "en": "Shanghai recorded 25.2°C, a new high for December, according to reports, ahead of a sharp temperature drop forecast across southern China.",
-        "zh": "据报道，上海气温达到25.2℃，刷新12月历史最高纪录；随后中国南方多地预计将出现急剧降温。",
-        "zh-hant": "據報導，上海氣溫達到25.2℃，刷新12月歷史最高紀錄；隨後中國南方多地預計將出現急遽降溫。",
-        "ja": "報道によると、上海で気温が25.2℃に達し、12月の最高記録を更新しました。その後、中国南部の各地で急激な気温低下が予想されています。"
-      },
-      "link": {
-        "en": "Unusual warmth outside summer widens the period in which urban green space matters for comfort and health. The Kraków study shows parks change the air people breathe in ways that shift with the season, a reminder that green-space benefits should be studied across seasons, not only in summer heat.",
-        "zh": "非夏季的异常高温延长了城市绿地对舒适与健康发挥作用的时段。克拉科夫的研究表明，公园会改变人们呼吸的空气，而且这种影响随季节变化，提示我们应在不同季节研究绿地的效益，而不只关注夏季高温。",
-        "zh-hant": "非夏季的異常高溫延長了城市綠地對舒適與健康發揮作用的時段。克拉科夫的研究表明，公園會改變人們呼吸的空氣，而且這種影響隨季節變化，提醒我們應在不同季節研究綠地的效益，而不只關注夏季高溫。",
-        "ja": "夏以外の異常な暖かさは、都市の緑地が快適性や健康に関わる期間を広げます。クラクフの研究は、公園が人々の吸う空気を季節によって異なる形で変えることを示しており、緑地の効果は夏の暑さだけでなく季節を通して研究すべきだと示唆しています。"
+        "en": "Shanghai reached 25.2°C, a new December high, before a sharp cool-down.",
+        "zh": "上海气温达25.2℃，刷新12月纪录，随后将急剧降温。",
+        "zh-hant": "上海氣溫達25.2℃，刷新12月紀錄，隨後將急遽降溫。",
+        "ja": "上海で25.2℃を記録し12月の最高を更新。その後は急激に冷え込む見込み。"
       },
       "region": "china",
       "source": "新浪财经",
@@ -169,6 +173,9 @@
       "published": "2026-12-05",
       "hotspot_ids": [
         "h4"
+      ],
+      "themes": [
+        "climate"
       ]
     },
     {
@@ -180,16 +187,10 @@
         "ja": "伊東市で公共ライドシェアが7日開始"
       },
       "summary": {
-        "en": "The city of Ito in Shizuoka Prefecture will begin a public ride-sharing service on 7 December, according to local reports. Japan has been expanding municipality-run ride-sharing to fill gaps left by taxi and bus driver shortages.",
-        "zh": "据当地报道，静冈县伊东市将于12月7日启动公共网约车服务。为弥补出租车和公交司机短缺造成的服务空缺，日本近年来在扩大由地方政府运营的网约车服务。",
-        "zh-hant": "據當地報導，靜岡縣伊東市將於12月7日啟動公共共乘服務。為彌補計程車和公車司機短缺造成的服務缺口，日本近年來持續擴大由地方政府營運的共乘服務。",
-        "ja": "地元の報道によると、静岡県伊東市で12月7日から公共ライドシェアが始まります。日本ではタクシーやバスの運転手不足を補うため、自治体が運営するライドシェアが広がっています。"
-      },
-      "link": {
-        "en": "Like micromobility, public ride-sharing is pitched as a first- and last-mile fix. The micromobility review warns that such services rarely have standard evaluation indicators; small Japanese cities adopting ride-sharing are a chance to build that evidence from the start.",
-        "zh": "与微出行一样，公共网约车也被定位为解决“最后一公里”的方案。微出行综述指出，这类服务很少有统一的评估指标；日本中小城市引入公共网约车，正是从一开始就积累评估证据的机会。",
-        "zh-hant": "與微型移動一樣，公共共乘也被定位為解決「最後一哩」的方案。微型移動綜述指出，這類服務很少有統一的評估指標；日本中小城市導入公共共乘，正是從一開始就累積評估證據的機會。",
-        "ja": "マイクロモビリティと同様に、公共ライドシェアも「ラストワンマイル」の解決策と位置づけられています。マイクロモビリティのレビューは、こうしたサービスには標準的な評価指標がほとんどないと指摘しており、日本の中小都市での導入は、最初から証拠を蓄積する好機です。"
+        "en": "The Shizuoka city launches a municipality-run ride-sharing service.",
+        "zh": "静冈县伊东市启动由市政府运营的网约车服务。",
+        "zh-hant": "靜岡縣伊東市啟動由市政府營運的共乘服務。",
+        "ja": "静岡県伊東市で自治体運営のライドシェアが始まります。"
       },
       "region": "japan",
       "source": "静岡新聞DIGITAL",
@@ -197,6 +198,9 @@
       "published": "2026-12-04",
       "hotspot_ids": [
         "h2"
+      ],
+      "themes": [
+        "transit"
       ]
     },
     {
@@ -213,12 +217,6 @@
         "zh-hant": "紐約市宣布在布魯克林市中心的Court Street擴建受保護自行車道，並進行安全改善。",
         "ja": "ニューヨーク市は、ブルックリン中心部のコート・ストリートで保護型自転車レーンの拡張と安全対策の強化を発表しました。"
       },
-      "link": {
-        "en": "Protected lanes address two barriers named in today's papers: the safety concerns that hold back micromobility, and the infrastructure limits that stop it from feeding public transport. Before-and-after evaluation of corridors like this is what the review says is often missing.",
-        "zh": "受保护自行车道回应了今天论文中提到的两个障碍：制约微出行的安全顾虑，以及阻碍其接驳公共交通的基础设施不足。综述指出，像这样的通道改造往往缺少改造前后的评估。",
-        "zh-hant": "受保護自行車道回應了今天論文中提到的兩個障礙：制約微型移動的安全顧慮，以及阻礙其接駁大眾運輸的基礎設施不足。綜述指出，像這樣的廊道改造往往缺少改造前後的評估。",
-        "ja": "保護型レーンは、本日の論文で挙げられた2つの障壁に応えるものです。マイクロモビリティを妨げる安全面の懸念と、公共交通との接続を阻むインフラの不足です。レビューは、こうした路線整備の前後比較評価がしばしば欠けていると指摘しています。"
-      },
       "region": "americas",
       "source": "NYC.gov",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX1VUWFpVeGYzbzRqN094RWpXMnFsX05RQVIwbV9ZVDJfZmx6ODRhWXdwTDJuZWN4Q2NFLXJxalNoV1B6b2lJWkhPaTV1ZzlxWGVRRHlKLW5TdDNOZ3BwenJpR2hZRDFINjBVU1lLZ0U4NXk4R0hGSVo2aEFxaEMxTHV6eEcxQ25hLXh1QVdJQUM2NkgwaEo1UmFTbE5VY2lkT3lSRmNubm5mSHFCQ0NNUQ?oc=5",
@@ -226,6 +224,10 @@
       "hotspot_ids": [
         "h2",
         "h3"
+      ],
+      "themes": [
+        "active",
+        "safety"
       ]
     }
   ]

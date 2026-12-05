@@ -9,11 +9,13 @@ daily-D.json:
 {
   "date": "2026-12-05",
   "overview": {"en": "...", "zh": "...", "zh-hant": "...", "ja": "..."},
-  "hotspots": [{"id": "h1", "title": {...}, "summary": {...}, "paper_ids": ["<candidate id>", ...]}],
-  "events": [{"id": "e1", "title": {...}, "summary": {...}, "link": {...}, "region": "china",
+  "hotspots": [{"id": "h1", "title": {...}, "summary": {...}, "themes": ["transit"], "paper_ids": ["<candidate id>", ...]}],
+  "events": [{"id": "e1", "title": {...}, "summary": {...}, "themes": ["climate"], "region": "china",
               "source": "Outlet", "url": "https://...", "published": "2026-12-05", "hotspot_ids": ["h1"]}],
   "papers": {"<candidate id>": {"en": {"title": "...", "tldr": "...", "keywords": [...]}, "zh": {...}, "zh-hant": {...}, "ja": {...}}}
 }
+Keep it brief: one-sentence summaries; "link" (a one-line research note) is optional.
+themes: 1-3 slugs from data/themes.json, used by the insights charts.
 Writes data/papers/<id>.json (topics ["city"]) and data/daily/<date>.json.
 """
 from __future__ import annotations
@@ -46,6 +48,7 @@ def main() -> None:
     d = json.loads(Path(args.daily).read_text(encoding="utf-8"))
     papers = d.get("papers", {})
     existing = {p.stem for p in (ROOT / "data" / "papers").glob("*.json")}
+    theme_slugs = {t["slug"] for t in json.loads((ROOT / "data" / "themes.json").read_text(encoding="utf-8"))}
 
     errors: list[str] = []
     date = d.get("date", "")
@@ -57,12 +60,18 @@ def main() -> None:
         hids.add(h["id"])
         check_l(errors, f"hotspot {h['id']} title", h.get("title"))
         check_l(errors, f"hotspot {h['id']} summary", h.get("summary"))
+        if not h.get("themes") or set(h["themes"]) - theme_slugs:
+            errors.append(f"hotspot {h['id']}: themes must be 1-3 of {sorted(theme_slugs)}")
         for pid in h.get("paper_ids", []):
             if pid not in papers and pid not in existing:
                 errors.append(f"hotspot {h['id']}: paper {pid} has no summary and is not published")
     for e in d.get("events", []):
-        for k in ("title", "summary", "link"):
+        for k in ("title", "summary"):
             check_l(errors, f"event {e['id']} {k}", e.get(k))
+        if e.get("link"):
+            check_l(errors, f"event {e['id']} link", e.get("link"))
+        if not e.get("themes") or set(e["themes"]) - theme_slugs:
+            errors.append(f"event {e['id']}: themes must be 1-3 of {sorted(theme_slugs)}")
         if e.get("region") not in REGIONS:
             errors.append(f"event {e['id']}: region must be one of {sorted(REGIONS)}")
         for k in ("source", "url", "published"):

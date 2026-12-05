@@ -27,6 +27,7 @@ export interface Hotspot {
   title: L<string>;
   summary: L<string>;
   paper_ids: string[];
+  themes?: string[]; // slugs from data/themes.json
 }
 
 export type Region = "global" | "china" | "japan" | "asia" | "europe" | "americas" | "other";
@@ -36,12 +37,13 @@ export interface SocialEvent {
   id: string;
   title: L<string>;
   summary: L<string>; // our own short summary, never copied text
-  link: L<string>; // how the event relates to research / the day's hotspots
+  link?: L<string>; // optional one-line note on the research connection
   region: Region;
   source: string; // outlet name
   url: string;
   published: string; // YYYY-MM-DD
   hotspot_ids: string[];
+  themes?: string[];
 }
 
 export interface DailyReport {
@@ -103,6 +105,11 @@ export interface Paper {
   model?: string;
   generated_at?: string;
   demo?: boolean;
+}
+
+export interface Theme {
+  slug: string;
+  name: Record<Lang, string>;
 }
 
 export interface Topic {

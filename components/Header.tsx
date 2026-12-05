@@ -12,6 +12,7 @@ export default function Header({ lang }: { lang: Lang }) {
     { href: "/weekly/", label: d.nav.weekly },
     { href: "/monthly/", label: d.nav.monthly },
     { href: "/yearly/", label: d.nav.yearly },
+    { href: "/insights/", label: d.nav.insights },
     { href: "/archive/", label: d.nav.archive },
     { href: "/search/", label: d.nav.search },
     { href: "/keywords/", label: d.nav.keywords },
