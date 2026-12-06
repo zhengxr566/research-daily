@@ -1,0 +1,75 @@
+{
+  "id": "alleviating-forgetting-in-fine-grained-urban-flow-2e3da7bc",
+  "title": "Alleviating Forgetting in Fine-Grained Urban Flow Inference via Incremental Neural Operator",
+  "authors": [
+    "Qiang Gao",
+    "Xiaolong Song",
+    "Li Huang",
+    "Goce Trajcevski",
+    "Fan Zhou",
+    "Xueqin Chen"
+  ],
+  "venue": "ACM Transactions on Intelligent Systems and Technology",
+  "published": "2026-12-03",
+  "doi": "10.1145/3856800",
+  "url": "https://doi.org/10.1145/3856800",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856800?download=true",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7220716233",
+    "s2": "292664744"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-06",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 23.06,
+  "journal_h_index": 115,
+  "abstract_source": "In the realm of intelligent transportation, fine-grained urban flow inference (FUFI), which entails inferring fine-grained flow maps from their coarse-grained counterparts, has garnered considerable interest in the domain of sustainable urban traffic management. To tackle the FUFI, existing solutions primarily focus on exploring spatial dependencies, introducing external factors, reducing excessive memory costs, and so on, while the challenge of effectively handling the diverse nature of urban traffic flow has not been fully addressed. These efforts rarely consider the catastrophic forgetting (CF) problem, which arises when previously learned knowledge is overwritten/forgotten as new knowledge is added. We propose an Urban Neural Operator solution with Incremental learning (UNOI) inspired by recent advances in operator learning, which aims to learn grained-invariant solutions for FUFI in addition to addressing CF. Specifically, within the architecture of UNOI, we develop an urban neural operator (UNO) to capture spatial correlations more flexibly by treating the different-grained flows as continuous functions, learning mappings between approximation spaces more effectively. Furthermore, the phenomenon of CF behind time-related flows could hinder the capture of flow dynamics. Therefore, UNOI mitigates CF concerns as well as privacy issues by placing UNO blocks in two incremental settings, i.e., flow-related and task-related. In the end, our extensive experiments on large-scale real-world datasets demonstrate that our proposed solution consistently outperforms strong baselines.",
+  "analysis": {
+    "en": {
+      "title": "Alleviating forgetting in fine-grained urban flow inference via incremental neural operator",
+      "tldr": "An urban neural operator with incremental learning infers fine-grained traffic flow maps from coarse ones without forgetting earlier patterns, outperforming strong baselines on large real-world datasets.",
+      "keywords": [
+        "urban flow inference",
+        "neural operator",
+        "incremental learning",
+        "intelligent transportation"
+      ]
+    },
+    "zh": {
+      "title": "基于增量神经算子缓解细粒度城市流量推断中的遗忘问题",
+      "tldr": "提出带增量学习的城市神经算子，从粗粒度数据推断细粒度交通流量图，并避免遗忘已学模式；在大规模真实数据上优于现有方法。",
+      "keywords": [
+        "城市流量推断",
+        "神经算子",
+        "增量学习",
+        "智能交通"
+      ]
+    },
+    "zh-hant": {
+      "title": "基於增量神經算子緩解細粒度城市流量推斷中的遺忘問題",
+      "tldr": "提出帶增量學習的城市神經算子，從粗粒度資料推斷細粒度交通流量圖，並避免遺忘已學模式；在大規模真實資料上優於現有方法。",
+      "keywords": [
+        "城市流量推斷",
+        "神經算子",
+        "增量學習",
+        "智慧交通"
+      ]
+    },
+    "ja": {
+      "title": "増分ニューラルオペレーターによる細粒度都市フロー推定の忘却緩和",
+      "tldr": "増分学習を組み込んだ都市ニューラルオペレーターで、粗い交通流データから細かな流量マップを推定し、過去のパターンの忘却を防ぎます。大規模な実データで既存手法を上回りました。",
+      "keywords": [
+        "都市フロー推定",
+        "ニューラルオペレーター",
+        "増分学習",
+        "ITS"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T05:48:53+00:00"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "the-accessibility-return-on-subsidy-re-evaluating-9c30af0f",
+  "title": "The accessibility return on subsidy: re-evaluating the Mohring effect through access and sufficiency",
+  "authors": [
+    "Gregorio Luz"
+  ],
+  "venue": "Transportation Research Part A: Policy and Practice",
+  "published": "2026-12-04",
+  "doi": "10.1016/j.tra.2026.105399",
+  "url": "https://doi.org/10.1016/j.tra.2026.105399",
+  "pdf_url": "https://doi.org/10.1016/j.tra.2026.105399",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7164022299"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-06",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 9.41,
+  "journal_h_index": 257,
+  "abstract_source": "Public transport is subsidized on efficiency and equity grounds. The Mohring effect, an old efficiency argument, underlies a rule that sets frequency and subsidy at the welfare optimum. Because the rule sums monetized time savings across riders, it cannot show how much access the subsidy buys, for whom, or whether it leaves people below a sufficiency threshold and at risk of transport-related social exclusion. I re-evaluate the Mohring subsidy through accessibility and sufficiency by proposing two metrics that apply to public spending on accessibility. The accessibility return on subsidy and the sufficiency return on subsidy are the changes in accessibility and accessibility poverty per unit of public money. In Belo Horizonte, Brazil, I compare three bus frequency rules, measuring cumulative job accessibility across the day and travel-time cutoffs. Evaluated by access and sufficiency, the rules reverse their ranking at longer cutoffs. The welfare-optimal frequency is the worst by access and raises accessibility poverty among the poorest, most in the evening and at night. The rule weighs riders rather than reach, so it cuts long peripheral lines and late service, and its welfare advantage comes from spending less public money than the alternatives, not from serving riders better. A short cutoff or peak-hour analysis can obscure these losses. Frequency alone moves access substantially. A maximum headway set by the regulator protects access only partly and is an imperfect guarantee of it. Because the normative case for subsidizing public transit rests on access, subsidies should be judged in transport planning by the access they buy, against a sufficiency threshold.",
+  "analysis": {
+    "en": {
+      "title": "The accessibility return on subsidy: re-evaluating the Mohring effect through access and sufficiency",
+      "tldr": "In Belo Horizonte, the welfare-optimal bus frequency rule turns out worst for job access and raises accessibility poverty among the poorest, especially at night, so subsidies should be judged by the access they buy.",
+      "keywords": [
+        "public transport subsidy",
+        "accessibility",
+        "transport equity",
+        "bus frequency"
+      ]
+    },
+    "zh": {
+      "title": "补贴的可达性回报：从可达性与充足性重新评估莫林效应",
+      "tldr": "在巴西贝洛奥里藏特，福利最优的公交班次规则在就业可达性上表现最差，并加剧最贫困人群（尤其是夜间）的可达性贫困；公交补贴应按其带来的可达性来评价。",
+      "keywords": [
+        "公交补贴",
+        "可达性",
+        "交通公平",
+        "公交班次"
+      ]
+    },
+    "zh-hant": {
+      "title": "補貼的可及性回報：從可及性與充足性重新評估莫林效應",
+      "tldr": "在巴西貝洛奧里藏特，福利最適的公車班次規則在就業可及性上表現最差，並加劇最貧困人群（尤其夜間）的可及性貧困；大眾運輸補貼應依其帶來的可及性評價。",
+      "keywords": [
+        "大眾運輸補貼",
+        "可及性",
+        "交通公平",
+        "公車班次"
+      ]
+    },
+    "ja": {
+      "title": "補助のアクセシビリティ・リターン：アクセスと充足性からモーリング効果を再評価",
+      "tldr": "ベロオリゾンテでは、厚生最適とされるバス運行頻度ルールが雇用アクセスで最も劣り、最貧層（特に夜間）のアクセス貧困を悪化させました。補助はもたらすアクセスで評価すべきだとしています。",
+      "keywords": [
+        "公共交通補助",
+        "アクセシビリティ",
+        "交通の公平性",
+        "運行頻度"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T05:48:53+00:00"
+}

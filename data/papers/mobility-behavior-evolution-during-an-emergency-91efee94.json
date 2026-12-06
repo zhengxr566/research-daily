@@ -1,0 +1,71 @@
+{
+  "id": "mobility-behavior-evolution-during-an-emergency-91efee94",
+  "title": "Mobility behavior evolution during an emergency",
+  "authors": [
+    "Omid Armantalab",
+    "Jason Hawkins",
+    "Wissam Kontar"
+  ],
+  "venue": "Transportation Research Interdisciplinary Perspectives",
+  "published": "2026-12-04",
+  "doi": "10.1016/j.trip.2026.102386",
+  "url": "https://doi.org/10.1016/j.trip.2026.102386",
+  "pdf_url": "https://doi.org/10.1016/j.trip.2026.102386",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W4415203784"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-06",
+  "citations": 1,
+  "open_access": true,
+  "journal_impact": 7.58,
+  "journal_h_index": 95,
+  "abstract_source": "Understanding human mobility during emergencies is critical for strengthening urban preparedness and guiding emergency management. This study examines two commonly used mobility behavior types: returners, who repeatedly visit a limited set of locations, and explorers, who travel across broader destinations. We analyze how individuals shift between these types over a 15-day emergency period in a densely populated metropolitan region using the YJMob100K dataset. Beyond static comparisons, we analyze how mobility evolves over time under normal and emergency conditions, across weekdays and weekends, and inside versus outside neighborhood boundaries. Results show that about 13 days of data are needed to detect clear behavioral shifts beyond essential locations from normal to emergency in this case study. During prolonged emergencies, individuals resume visits to non-essential locations more slowly than under normal conditions. Compared with shifts between normal periods, explorers moved toward returner behavior during the emergency more than returners moved the other way. Additionally, explorers markedly reduce long distance travel, while weekends and holidays consistently exhibit returner-like, short distance patterns. Results also show that residents of low Points of Interest (POI) density neighborhoods, averaging roughly 61 POIs, travel to POI rich areas averaging 80 to 108 POIs in both normal and emergency periods.",
+  "analysis": {
+    "en": {
+      "title": "Mobility behaviour evolution during an emergency",
+      "tldr": "Tracking returners and explorers over a 15-day emergency in a large metropolitan region, the study finds about 13 days of data are needed to detect shifts, and explorers cut long trips and act more like returners.",
+      "keywords": [
+        "human mobility",
+        "emergency",
+        "travel behaviour",
+        "disaster preparedness"
+      ]
+    },
+    "zh": {
+      "title": "紧急状态下出行行为的演变",
+      "tldr": "在大都市区 15 天紧急状态期间追踪“回访者”和“探索者”，发现约需 13 天数据才能识别行为变化，探索者大幅减少远途出行、趋向回访者模式。",
+      "keywords": [
+        "人类移动",
+        "紧急状态",
+        "出行行为",
+        "防灾准备"
+      ]
+    },
+    "zh-hant": {
+      "title": "緊急狀態下出行行為的演變",
+      "tldr": "在大都會區 15 天緊急狀態期間追蹤「回訪者」和「探索者」，發現約需 13 天資料才能識別行為變化，探索者大幅減少遠途出行、趨向回訪者模式。",
+      "keywords": [
+        "人類移動",
+        "緊急狀態",
+        "出行行為",
+        "防災準備"
+      ]
+    },
+    "ja": {
+      "title": "緊急時における移動行動の変化",
+      "tldr": "大都市圏の15日間の緊急期間に「リターナー」と「エクスプローラー」を追跡し、変化の検出には約13日分のデータが必要で、エクスプローラーは遠距離移動を減らしリターナー型に近づくことを示しました。",
+      "keywords": [
+        "人の移動",
+        "緊急時",
+        "移動行動",
+        "防災"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T05:48:53+00:00"
+}

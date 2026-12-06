@@ -1,0 +1,76 @@
+{
+  "id": "vioagent-llm-powered-logical-bug-detection-in-2afa472d",
+  "title": "VioAgent: LLM-Powered Logical Bug Detection in Autonomous Driving System",
+  "authors": [
+    "Zongan Huang",
+    "Zhiyi Yin",
+    "Jiarun Dai",
+    "Jiayi Zhao",
+    "Zhile Chen",
+    "Jingren Huang",
+    "Yuan Zhang",
+    "Min Yang"
+  ],
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "published": "2026-12-04",
+  "doi": "10.1145/3872273",
+  "url": "https://doi.org/10.1145/3872273",
+  "pdf_url": null,
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7242591889"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-06",
+  "citations": 0,
+  "open_access": false,
+  "journal_impact": 14.34,
+  "journal_h_index": 148,
+  "abstract_source": "Although autonomous driving systems (ADS) technology is continuously advancing, traffic accidents involving ADS remain frequent, with the most prominent issues being logical bugs. These bugs generally do not cause system failures (e.g., module crashes) but can lead to illegal or unsafe driving behaviors (e.g., traffic violations) under specific driving conditions or malicious attacks, thereby posing a threat to road safety. However, most ADS testing methods test ADS in a black-box manner, failing to effectively trigger such logical bugs (e.g., limited guidance for generating violation scenarios). In light of this, we introduced VioAgent, a white-box technique powered by large language models (LLM) to detect ADS violations caused by these logical bugs. To be specific, from a white-box perspective, we can infer the potential violation conditions (i.e., the required scenario modifications) from the runtime internal code states (e.g., the execution of violation-sensitive code) of the ADS, as this information can tell the reasons why the ADS did not make a violation decision (e.g., which code branches are not triggered). Guided by this information, VioAgent can iteratively perform the deterministic scenario adjustments in a fine-grained manner until violations are triggered. To evaluate VioAgent, we compiled a dataset of 45 traffic regulations from China and three states in the United States, and conducted experiments on Baidu Apollo, a widely used high-level ADS stack. Through experimental evaluation, VioAgent successfully triggered violations in 41 out of 45 traffic regulations, with an average time of under 10 minutes per violation, significantly exceeding current state-of-the-art methods.",
+  "analysis": {
+    "en": {
+      "title": "VioAgent: LLM-powered detection of logical bugs in autonomous driving systems",
+      "tldr": "Using the system's internal code states to guide scenario changes, an LLM agent triggered traffic-rule violations in Baidu Apollo for 41 of 45 regulations from China and three US states, in under 10 minutes each on average.",
+      "keywords": [
+        "autonomous driving",
+        "software testing",
+        "large language models",
+        "traffic regulations"
+      ]
+    },
+    "zh": {
+      "title": "VioAgent：基于大语言模型的自动驾驶系统逻辑缺陷检测",
+      "tldr": "利用系统内部代码状态引导场景调整，大语言模型智能体在百度 Apollo 上针对中国和美国三州的 45 条交通法规触发了其中 41 条的违规行为，平均每条不到 10 分钟。",
+      "keywords": [
+        "自动驾驶",
+        "软件测试",
+        "大语言模型",
+        "交通法规"
+      ]
+    },
+    "zh-hant": {
+      "title": "VioAgent：基於大型語言模型的自動駕駛系統邏輯缺陷檢測",
+      "tldr": "利用系統內部程式狀態引導場景調整，大型語言模型代理在百度 Apollo 上針對中國和美國三州的 45 條交通法規觸發了其中 41 條的違規行為，平均每條不到 10 分鐘。",
+      "keywords": [
+        "自動駕駛",
+        "軟體測試",
+        "大型語言模型",
+        "交通法規"
+      ]
+    },
+    "ja": {
+      "title": "VioAgent：大規模言語モデルによる自動運転システムの論理バグ検出",
+      "tldr": "システム内部のコード状態を手がかりにシナリオを調整するLLMエージェントが、Baidu Apolloで中国と米3州の交通法規45件中41件の違反を、平均10分未満で引き起こしました。",
+      "keywords": [
+        "自動運転",
+        "ソフトウェアテスト",
+        "大規模言語モデル",
+        "交通法規"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T05:48:53+00:00"
+}

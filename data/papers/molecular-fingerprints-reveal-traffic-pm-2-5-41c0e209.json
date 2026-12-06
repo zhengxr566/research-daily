@@ -1,0 +1,77 @@
+{
+  "id": "molecular-fingerprints-reveal-traffic-pm-2-5-41c0e209",
+  "title": "Molecular fingerprints reveal traffic PM 2.5 complexity beyond a controlled gasoline tailpipe molecular profile",
+  "authors": [
+    "Lijuan Li",
+    "Hongmei Xu",
+    "Xin Zhang",
+    "Qiyuan Wang",
+    "Hui Su",
+    "Fengxian Liu",
+    "Yang Chen",
+    "Yuemei Han",
+    "Junji Cao"
+  ],
+  "venue": "Atmospheric Chemistry and Physics",
+  "published": "2026-12-04",
+  "doi": "10.5194/acp-26-17407-2026",
+  "url": "https://doi.org/10.5194/acp-26-17407-2026",
+  "pdf_url": "https://doi.org/10.5194/acp-26-17407-2026",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7203869730"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-06",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.12,
+  "journal_h_index": 359,
+  "abstract_source": "Controlled gasoline tailpipe profiles may not fully represent traffic particulate matter with aerodynamic diameter ≤ 2.5 µm (PM 2.5) under real-road conditions. The molecular compositions of tunnel PM 2.5 and tailpipe PM 2.5 from one gasoline passenger car under three steady conditions were compared using high-resolution mass spectrometry. Common formulas were concentrated at low m/z and low to intermediate carbon numbers and dominated by CHO and CHON. In contrast, formulas detected only in tunnel samples had higher proportions of CHOS and CHONS than those detected only in the controlled tailpipe profile. Tailpipe coverage ratios were high for CHO and CHON formulas in both ionization modes (0.77–0.82 and 0.84–0.92, respectively) but much lower for the combined CHOS and CHONS class (0.10–0.15). Hierarchical clustering of selected formulas showed that tunnel-only formulas contributed 33 %–41 % of the signal of the dominant shared CHO/CHON baseline and formed most of two smaller groups concentrated in tunnel samples, characterized respectively by sulfur-containing formulas and by formulas associated with tire wear reference formulas together with a low-molecular-mass CHN response in positive-ion mode. These findings show class- and mode-dependent coverage of tunnel aerosol by the controlled tailpipe profile and identify sulfur-rich and other compositionally distinct groups. Molecular reference profiles for traffic PM 2.5 should therefore combine controlled tailpipe measurements, tunnel or on-road profiles, and reference materials from lubricants, tire wear and road dust, while oxidation, gas–particle partitioning and secondary formation need to be assessed separately.",
+  "analysis": {
+    "en": {
+      "title": "Molecular fingerprints reveal traffic PM2.5 complexity beyond a gasoline tailpipe profile",
+      "tldr": "Comparing tunnel and tailpipe PM2.5, the study finds sulfur-rich and tire-wear-related compounds missing from tailpipe profiles, so traffic source profiles should also include on-road, lubricant, tire and road-dust samples.",
+      "keywords": [
+        "traffic emissions",
+        "PM2.5",
+        "tire wear",
+        "air quality"
+      ]
+    },
+    "zh": {
+      "title": "分子指纹揭示交通 PM2.5 比汽油尾气谱更复杂",
+      "tldr": "对比隧道与尾气中的 PM2.5，发现尾气谱缺少富硫和与轮胎磨损相关的成分；交通源谱应同时纳入道路实测、润滑油、轮胎和道路扬尘样本。",
+      "keywords": [
+        "交通排放",
+        "PM2.5",
+        "轮胎磨损",
+        "空气质量"
+      ]
+    },
+    "zh-hant": {
+      "title": "分子指紋揭示交通 PM2.5 比汽油尾氣譜更複雜",
+      "tldr": "對比隧道與尾氣中的 PM2.5，發現尾氣譜缺少富硫和與輪胎磨耗相關的成分；交通源譜應同時納入道路實測、潤滑油、輪胎和道路揚塵樣本。",
+      "keywords": [
+        "交通排放",
+        "PM2.5",
+        "輪胎磨耗",
+        "空氣品質"
+      ]
+    },
+    "ja": {
+      "title": "分子指紋が示す、ガソリン排気プロファイルを超える交通由来PM2.5の複雑さ",
+      "tldr": "トンネル内と排気管のPM2.5を比べ、硫黄を多く含む成分やタイヤ摩耗関連の成分が排気プロファイルに欠けていることを発見。交通の発生源プロファイルには道路実測やタイヤ、路面粉じんなども含めるべきだとしています。",
+      "keywords": [
+        "交通排出",
+        "PM2.5",
+        "タイヤ摩耗",
+        "大気質"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T05:48:53+00:00"
+}

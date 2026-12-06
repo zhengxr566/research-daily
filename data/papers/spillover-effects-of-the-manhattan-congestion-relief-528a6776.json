@@ -1,0 +1,71 @@
+{
+  "id": "spillover-effects-of-the-manhattan-congestion-relief-528a6776",
+  "title": "Spillover Effects of the Manhattan Congestion Relief Zone on Northern Manhattan Corridors: Implications for Sustainable and Efficient Urban Mobility",
+  "authors": [
+    "Camille Kamga",
+    "Arian Golrokh Amin",
+    "Patricio Vicuna"
+  ],
+  "venue": "Sustainability",
+  "published": "2026-12-04",
+  "doi": "10.3390/su182312395",
+  "url": "https://doi.org/10.3390/su182312395",
+  "pdf_url": "https://www.mdpi.com/2071-1050/18/23/12395/pdf",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7242651262"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-06",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.33,
+  "journal_h_index": 395,
+  "abstract_source": "In an effort to reduce traffic congestion, generate revenue for public transit, and lower vehicular pollution, New York City introduced the Congestion Relief Zone (CRZ) on 5 January 2025. The program tolls vehicles entering Manhattan below 60th Street. Whether tolls push congestion onto nearby untolled roads, undermining their sustainability benefits, remains unclear. This study examines six Northern Manhattan corridors (12 directional movements) using monthly StreetLight probe-vehicle data from January 2023 to August 2026. Movements were compared with matched Bronx corridors using difference-in-differences, with placebo, trend, seasonality and baseline-sensitivity checks. Port Authority crossing counts were compared with Staten Island bridges. Most movements showed no detectable relative change in all-day speed. Southbound Henry Hudson Parkway speeds rose, but a similar gain appeared in 2024. Only West 165th Street, the most congested corridor before tolling, slowed significantly in all-day analysis: 3.1–3.9%, or 2–3 s per trip. This estimate held across controls and seasonal adjustment, but not with 2022 in the baseline; nearby roadway changes cannot be ruled out. Exploratory time-of-day estimates also showed daytime slowdowns on eastbound West 158th Street. Automobile crossings fell 7.7% at the Lincoln Tunnel and 3.4% at the Holland Tunnel relative to controls, with no detectable relative change at the George Washington Bridge.",
+  "analysis": {
+    "en": {
+      "title": "Spillover effects of the Manhattan Congestion Relief Zone on Northern Manhattan corridors",
+      "tldr": "Probe-vehicle data show most Northern Manhattan corridors saw no measurable slowdown after congestion tolling began; only West 165th Street slowed by 3–4%, while Lincoln and Holland Tunnel car crossings fell.",
+      "keywords": [
+        "congestion pricing",
+        "traffic spillover",
+        "New York",
+        "difference-in-differences"
+      ]
+    },
+    "zh": {
+      "title": "曼哈顿拥堵费区对北曼哈顿道路的溢出效应",
+      "tldr": "浮动车数据显示，拥堵收费实施后北曼哈顿多数道路车速无明显下降，仅西 165 街减慢 3%–4%；林肯隧道和荷兰隧道的汽车通行量下降。",
+      "keywords": [
+        "拥堵收费",
+        "交通溢出",
+        "纽约",
+        "双重差分"
+      ]
+    },
+    "zh-hant": {
+      "title": "曼哈頓擁擠稅區對北曼哈頓道路的外溢效應",
+      "tldr": "浮動車資料顯示，擁擠收費實施後北曼哈頓多數道路車速無明顯下降，僅西 165 街減慢 3%–4%；林肯隧道和荷蘭隧道的汽車通行量下降。",
+      "keywords": [
+        "擁擠收費",
+        "交通外溢",
+        "紐約",
+        "雙重差分"
+      ]
+    },
+    "ja": {
+      "title": "マンハッタン渋滞課金ゾーンが北部マンハッタンの道路に与える波及効果",
+      "tldr": "プローブ車両データでは、課金開始後も北部マンハッタンの多くの道路で速度低下は見られず、西165丁目のみ3〜4%遅くなりました。リンカーン・ホランド両トンネルの自動車通行は減少しました。",
+      "keywords": [
+        "渋滞課金",
+        "交通の波及",
+        "ニューヨーク",
+        "差の差分析"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T05:48:53+00:00"
+}

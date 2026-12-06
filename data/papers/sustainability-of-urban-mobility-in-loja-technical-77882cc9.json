@@ -1,0 +1,75 @@
+{
+  "id": "sustainability-of-urban-mobility-in-loja-technical-77882cc9",
+  "title": "Sustainability of Urban Mobility in Loja: Technical-Economic Impact of Implementing Wind-Based Green Hydrogen as an Energy Vector",
+  "authors": [
+    "Milton Quinga",
+    "Darwin Socasi",
+    "Ana Flores",
+    "Katherine Guzmán",
+    "Diana Chamorro",
+    "Patricia Gutiérrez",
+    "Raquel Zúñiga"
+  ],
+  "venue": "Sustainability",
+  "published": "2026-12-04",
+  "doi": "10.3390/su182312422",
+  "url": "https://doi.org/10.3390/su182312422",
+  "pdf_url": "https://doi.org/10.3390/su182312422",
+  "source": "Crossref + OpenAlex",
+  "source_ids": {
+    "openalex": "W7213352014"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-06",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.33,
+  "journal_h_index": 395,
+  "abstract_source": "Decarbonizing public transport calls for renewable energy solutions that can cope with variations in energy availability without compromising fuel supply. This study assesses the potential of an off-grid, wind-powered green hydrogen system to serve a hypothetical fleet of 50 fuel-cell electric buses in Loja, Ecuador, requiring 1500 kg H2/day. The analysis was conducted in HOMER Pro using a synthetic seasonal wind profile adjusted to the annual mean derived from local data for Villonaco. Economic assumptions include a 25-year project lifetime, an 8% nominal discount rate, and 2% inflation. The configuration with the lowest net present cost combines 24 MW of wind capacity, a 12 MW PEM electrolyzer, 3 MWh of battery storage, a 6000 kg hydrogen tank, and a 162 kW converter. The system generates 58.202 GWh annually and produces 549,620 kg H2/year, with an electricity consumption of 56.3 kWh/kg H2. The estimated net present cost is USD 97.07 million, and hydrogen production costs 13.7 USD/kg H2, varying between 11.6 and 16.6 USD/kg H2 under ±10% wind-resource scenarios. Although annual fleet demand is met in the simulation, implementation would require local wind-resource validation and assessment of infrastructure and vehicle costs excluded from the model.",
+  "analysis": {
+    "en": {
+      "title": "Urban mobility in Loja, Ecuador: techno-economic impact of wind-based green hydrogen for buses",
+      "tldr": "A simulated off-grid wind-hydrogen system could fuel 50 fuel-cell buses at about 13.7 USD per kg of hydrogen, though local wind data and vehicle and infrastructure costs still need checking.",
+      "keywords": [
+        "green hydrogen",
+        "fuel-cell buses",
+        "public transport",
+        "wind energy"
+      ]
+    },
+    "zh": {
+      "title": "厄瓜多尔洛哈的城市交通：风电绿氢用于公交的技术经济评估",
+      "tldr": "模拟显示，离网风电制氢系统可为 50 辆燃料电池公交车供氢，氢气成本约每公斤 13.7 美元；但仍需验证当地风资源并计入车辆和设施成本。",
+      "keywords": [
+        "绿氢",
+        "燃料电池公交",
+        "公共交通",
+        "风电"
+      ]
+    },
+    "zh-hant": {
+      "title": "厄瓜多洛哈的城市交通：風電綠氫用於公車的技術經濟評估",
+      "tldr": "模擬顯示，離網風電製氫系統可為 50 輛燃料電池公車供氫，氫氣成本約每公斤 13.7 美元；但仍需驗證當地風資源並計入車輛和設施成本。",
+      "keywords": [
+        "綠氫",
+        "燃料電池公車",
+        "大眾運輸",
+        "風電"
+      ]
+    },
+    "ja": {
+      "title": "エクアドル・ロハの都市交通：風力由来グリーン水素をバスに使う技術経済評価",
+      "tldr": "オフグリッドの風力水素システムで燃料電池バス50台に水素を供給でき、コストは1kgあたり約13.7ドルと試算。ただし現地の風況や車両・設備費の検証が必要です。",
+      "keywords": [
+        "グリーン水素",
+        "燃料電池バス",
+        "公共交通",
+        "風力発電"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T05:48:53+00:00"
+}

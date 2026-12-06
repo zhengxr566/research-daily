@@ -1,0 +1,71 @@
+{
+  "id": "exploring-attitudinal-cluster-behaviour-for-ev-enabled-04ace0cf",
+  "title": "Exploring attitudinal cluster behaviour for EV-enabled actions during emergencies",
+  "authors": [
+    "Mohamad Ali Khalil",
+    "Mohammad Hossein Babaei",
+    "Stephen D. Wong"
+  ],
+  "venue": "Transportation Research Part D: Transport and Environment",
+  "published": "2026-12-04",
+  "doi": "10.1016/j.trd.2026.105761",
+  "url": "https://doi.org/10.1016/j.trd.2026.105761",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1361920926005535/pdf",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7242645629"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-06",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 10.88,
+  "journal_h_index": 214,
+  "abstract_source": "The increasing frequency of major disasters presents a critical challenge for energy resilience. While electric vehicles (EVs) offer potential resilience strategies, their usage during emergencies remains underexplored. This study examines the behavioural aspects of EV use during power outages in emergencies, including for back-up power and mobility (i.e., travel). Using a stated-behavioural intention survey of 1,366 residents in Canada, we employed exploratory factor analysis (EFA) and k -means clustering to segment the population by attitudinal drivers. We identified four personas: (1) Proactive and Engaged Individuals, who exhibit a high willingness to conduct EV-enabled actions and mobility; (2) Bystander Individuals, characterized by neutral attitudes toward EV usage and assistance to others; (3) Community-Oriented Individuals, who express pro-social behaviour, yet will not conduct EV-enabled actions and mobility; and (4) Mobility-First Individuals, who prioritize EV-enabled mobility. This study provides policymakers with a framework for tailoring resilience strategies to the diverse motivations of the public.",
+  "analysis": {
+    "en": {
+      "title": "Attitudinal clusters for using electric vehicles during emergencies",
+      "tldr": "A survey of 1,366 Canadian residents identifies four groups by willingness to use EVs for back-up power and travel during power outages, offering a basis for tailored resilience policy.",
+      "keywords": [
+        "electric vehicles",
+        "emergencies",
+        "energy resilience",
+        "attitudes"
+      ]
+    },
+    "zh": {
+      "title": "紧急情况下电动汽车使用意愿的态度聚类",
+      "tldr": "对 1366 名加拿大居民的调查按停电时用电动汽车供电和出行的意愿划分出四类人群，为有针对性的韧性政策提供依据。",
+      "keywords": [
+        "电动汽车",
+        "紧急情况",
+        "能源韧性",
+        "态度"
+      ]
+    },
+    "zh-hant": {
+      "title": "緊急情況下電動車使用意願的態度分群",
+      "tldr": "對 1366 名加拿大居民的調查依停電時以電動車供電和出行的意願分出四類人群，為有針對性的韌性政策提供依據。",
+      "keywords": [
+        "電動車",
+        "緊急情況",
+        "能源韌性",
+        "態度"
+      ]
+    },
+    "ja": {
+      "title": "緊急時のEV活用に関する意識のクラスター分析",
+      "tldr": "カナダの住民1,366人の調査から、停電時にEVを非常用電源や移動に使う意向で4つの層を特定し、層に応じたレジリエンス政策の枠組みを示しました。",
+      "keywords": [
+        "電気自動車",
+        "緊急時",
+        "エネルギーレジリエンス",
+        "意識"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T05:48:53+00:00"
+}

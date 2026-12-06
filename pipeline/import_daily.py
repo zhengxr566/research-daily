@@ -18,7 +18,7 @@ daily-D.json:
 Keep it brief: one-sentence summaries; "link" (a one-line research note) is optional.
 themes: 1-3 slugs from data/themes.json, used by the insights charts.
 criteria (social hotspot rule S3, at least one): "outlets" (2+ independent outlets), "casualty"
-(deaths/injuries or a major disaster), "official" (government policy/plan, or a major
+(multiple deaths or a major disaster), "official" (government policy/plan, or a major
 infrastructure opening/launch). outlets: distinct outlets for the story in news-D.json.
 --news stores the day's search coverage (and paper coverage from the candidates) in the report.
 Writes data/papers/<id>.json (topics ["city"]) and data/daily/<date>.json.

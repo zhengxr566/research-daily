@@ -1,0 +1,70 @@
+{
+  "id": "domain-adaptive-relation-extraction-model-for-the-76ce03c2",
+  "title": "Domain-Adaptive Relation Extraction Model for the Identification of Railway Safety Risk",
+  "authors": [
+    "Di Wu",
+    "Guowei Wang",
+    "Wei She",
+    "Zhao Tian"
+  ],
+  "venue": "Technologies",
+  "published": "2026-12-04",
+  "doi": "10.3390/technologies14120826",
+  "url": "https://doi.org/10.3390/technologies14120826",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-06",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 9.94,
+  "journal_h_index": 81,
+  "abstract_source": "Identification of railway safety risk (IRSR) aims to discover safety hazards in advance to ensure the safe operation of railway transportation systems. However, most existing models fail to fully explore the interconnection of safety risk factors, usually taking them as independent factors. In addition, the severe lack of domain semantics makes it hard for these models to represent domain data, which directly impairs the final performance. To solve these challenging problems, we introduce the triple knowledge of knowledge graph to model the railway safety risk and recast the IRSR as a relation extraction task. Afterwards, we propose a novel and effective Domain-Adaptive Relation Extraction (DARE) model to extract the triple knowledge from railway text data. Specifically, a domain-adaptive two-stream self-attention mechanism is designed to bridge the serious gap between universal semantics and domain semantics, and thus enhance the representations of railway text data. We further integrate piecewise convolutional networks to capture fine-grained features contained in the structure of triple knowledge. With the above mechanisms, our DARE can automatically adapt to the Chinese railway corpus and guarantee satisfactory results. Finally, experimental results on two real-world railway safety datasets demonstrate the effectiveness of the proposed DARE model.",
+  "analysis": {
+    "en": {
+      "title": "A domain-adaptive relation extraction model for identifying railway safety risks",
+      "tldr": "Recasting railway safety-risk identification as knowledge-graph relation extraction, a domain-adapted model reads Chinese railway texts and performs well on two real safety datasets.",
+      "keywords": [
+        "railway safety",
+        "risk identification",
+        "knowledge graph",
+        "relation extraction"
+      ]
+    },
+    "zh": {
+      "title": "用于识别铁路安全风险的领域自适应关系抽取模型",
+      "tldr": "将铁路安全风险识别转化为知识图谱关系抽取任务，领域自适应模型可处理中文铁路文本，在两个真实安全数据集上表现良好。",
+      "keywords": [
+        "铁路安全",
+        "风险识别",
+        "知识图谱",
+        "关系抽取"
+      ]
+    },
+    "zh-hant": {
+      "title": "用於識別鐵路安全風險的領域自適應關係抽取模型",
+      "tldr": "將鐵路安全風險識別轉化為知識圖譜關係抽取任務，領域自適應模型可處理中文鐵路文本，在兩個真實安全資料集上表現良好。",
+      "keywords": [
+        "鐵路安全",
+        "風險識別",
+        "知識圖譜",
+        "關係抽取"
+      ]
+    },
+    "ja": {
+      "title": "鉄道の安全リスク特定のためのドメイン適応型関係抽出モデル",
+      "tldr": "鉄道の安全リスク特定を知識グラフの関係抽出として捉え直し、中国語の鉄道文書に適応したモデルが2つの実データで良好な結果を示しました。",
+      "keywords": [
+        "鉄道安全",
+        "リスク特定",
+        "知識グラフ",
+        "関係抽出"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T05:48:53+00:00"
+}

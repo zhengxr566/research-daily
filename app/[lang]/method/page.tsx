@@ -43,8 +43,8 @@ const COPY: Record<Lang, {
       list: [
         "S1 — In scope: found by a vocabulary search and about cities, transport or landscape (crime or business news that only mentions a keyword is excluded).",
         "S2 — Recent: published in the last 48 hours.",
-        "S3 — Significant: at least one of (a) reported by 2 or more outlets; (b) deaths or injuries, or a major disaster; (c) a government policy or plan, or the opening or launch of major infrastructure or services.",
-        "Selection: every story meeting (b) is included; then stories meeting (c) with 2+ outlets; the rest are ranked by number of outlets. Usually 3–6 per day. Each event shows its outlet count and the criteria it meets.",
+        "S3 — Significant: at least one of (a) reported by 2 or more outlets; (b) multiple deaths, or a major disaster (a routine single-victim crash does not count); (c) a government policy or plan, or the opening or launch of major infrastructure or services.",
+        "Selection: every story meeting (b) is included; then stories meeting (c) with 2+ outlets; the rest are ranked by number of outlets. A story already listed on an earlier day is repeated only with a new development. Usually 3–6 per day. Each event shows its outlet count and the criteria it meets.",
       ],
     },
     coverage: {
@@ -91,8 +91,8 @@ const COPY: Record<Lang, {
       list: [
         "S1 相关：由词表检索得到，且与城市、交通或景观有关（只是提到关键词的刑事或商业新闻不算）。",
         "S2 时效：48 小时内发布。",
-        "S3 重要性：至少满足其一——（a）2 家及以上媒体报道；（b）有人员伤亡或重大灾害；（c）政府政策或规划，或重大基础设施、服务的开通或启动。",
-        "选取：满足（b）的事件全部收录；其次是满足（c）且有 2 家以上媒体报道的事件；其余按媒体数排序。通常每天 3–6 个。每个事件标注媒体数和所满足的条件。",
+        "S3 重要性：至少满足其一——（a）2 家及以上媒体报道；（b）多人死亡或重大灾害（常见的单人交通事故不算）；（c）政府政策或规划，或重大基础设施、服务的开通或启动。",
+        "选取：满足（b）的事件全部收录；其次是满足（c）且有 2 家以上媒体报道的事件；其余按媒体数排序。前几天已收录的事件，除非有新进展，不重复收录。通常每天 3–6 个。每个事件标注媒体数和所满足的条件。",
       ],
     },
     coverage: {
@@ -139,8 +139,8 @@ const COPY: Record<Lang, {
       list: [
         "S1 相關：由詞表檢索得到，且與城市、交通或景觀有關（只是提到關鍵詞的刑事或商業新聞不算）。",
         "S2 時效：48 小時內發布。",
-        "S3 重要性：至少滿足其一——（a）2 家及以上媒體報導；（b）有人員傷亡或重大災害；（c）政府政策或規劃，或重大基礎設施、服務的開通或啟動。",
-        "選取：滿足（b）的事件全部收錄；其次是滿足（c）且有 2 家以上媒體報導的事件；其餘按媒體數排序。通常每天 3–6 個。每個事件標註媒體數和所滿足的條件。",
+        "S3 重要性：至少滿足其一——（a）2 家及以上媒體報導；（b）多人死亡或重大災害（常見的單人交通事故不算）；（c）政府政策或規劃，或重大基礎設施、服務的開通或啟動。",
+        "選取：滿足（b）的事件全部收錄；其次是滿足（c）且有 2 家以上媒體報導的事件；其餘按媒體數排序。前幾天已收錄的事件，除非有新進展，不重複收錄。通常每天 3–6 個。每個事件標註媒體數和所滿足的條件。",
       ],
     },
     coverage: {
@@ -187,8 +187,8 @@ const COPY: Record<Lang, {
       list: [
         "S1 対象範囲：キーワード検索で見つかり、都市・交通・景観に関わること（キーワードに触れるだけの事件・企業ニュースは除外）。",
         "S2 新しさ：48時間以内に公開。",
-        "S3 重要性：次のいずれか——(a) 2つ以上の媒体が報道、(b) 死傷者や大規模災害、(c) 政府の政策・計画、または大型インフラ・サービスの開業や開始。",
-        "選定：(b) を満たすものはすべて掲載し、次に (c) を満たし2媒体以上が報じたもの、残りは媒体数順。通常1日3〜6件。各出来事に媒体数と満たした条件を表示します。",
+        "S3 重要性：次のいずれか——(a) 2つ以上の媒体が報道、(b) 複数の死者や大規模災害（よくある1人の交通事故は含めない）、(c) 政府の政策・計画、または大型インフラ・サービスの開業や開始。",
+        "選定：(b) を満たすものはすべて掲載し、次に (c) を満たし2媒体以上が報じたもの、残りは媒体数順。前日までに掲載した出来事は、新たな展開がない限り再掲しません。通常1日3〜6件。各出来事に媒体数と満たした条件を表示します。",
       ],
     },
     coverage: {

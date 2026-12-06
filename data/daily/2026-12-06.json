@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-06",
+  "overview": {
+    "en": "12 papers in 4 research hotspots and 6 social hotspots, from a fatal New York subway attack to Japan's gasoline subsidy phase-out.",
+    "zh": "收录12篇论文、4个研究热点和6个社会热点，从纽约地铁致命袭击到日本汽油补贴缩减。",
+    "zh-hant": "收錄12篇論文、4個研究熱點和6個社會熱點，從紐約地鐵致命襲擊到日本汽油補貼縮減。",
+    "ja": "論文12本、研究ホットスポット4件、社会のホットスポット6件。NY地下鉄の死亡事件から日本のガソリン補助金縮小まで。"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "themes": [
+        "smart",
+        "safety"
+      ],
+      "paper_ids": [
+        "alleviating-forgetting-in-fine-grained-urban-flow-2e3da7bc",
+        "multimodal-visual-decision-system-for-autonomous-vehicles-8cea0587",
+        "vioagent-llm-powered-logical-bug-detection-in-2afa472d"
+      ],
+      "title": {
+        "en": "AI for autonomous driving and traffic flow",
+        "zh": "自动驾驶与交通流的人工智能方法",
+        "zh-hant": "自動駕駛與交通流的人工智慧方法",
+        "ja": "自動運転と交通流のためのAI"
+      },
+      "summary": {
+        "en": "Three papers apply AI to traffic: inferring fine-grained flows, fusing sensors for driving decisions, and using LLMs to find rule-breaking bugs in driving software.",
+        "zh": "三篇论文将人工智能用于交通：推断细粒度流量、融合传感器做驾驶决策，以及用大语言模型查找驾驶软件中的违规缺陷。",
+        "zh-hant": "三篇論文將人工智慧用於交通：推斷細粒度流量、融合感測器做駕駛決策，以及用大型語言模型找出駕駛軟體中的違規缺陷。",
+        "ja": "交通へのAI応用を扱う3本：細かな交通流の推定、センサー融合による運転判断、LLMで運転ソフトの法規違反バグを見つける手法。"
+      }
+    },
+    {
+      "id": "h2",
+      "themes": [
+        "transit",
+        "behavior"
+      ],
+      "paper_ids": [
+        "the-accessibility-return-on-subsidy-re-evaluating-9c30af0f",
+        "spillover-effects-of-the-manhattan-congestion-relief-528a6776",
+        "domain-adaptive-relation-extraction-model-for-the-76ce03c2",
+        "sustainability-of-urban-mobility-in-loja-technical-77882cc9"
+      ],
+      "title": {
+        "en": "Paying for and running transport: subsidies, tolls and safety",
+        "zh": "交通的投入与运营：补贴、收费与安全",
+        "zh-hant": "交通的投入與營運：補貼、收費與安全",
+        "ja": "交通の費用と運営：補助・課金・安全"
+      },
+      "summary": {
+        "en": "Studies judge bus subsidies by the access they buy, find limited traffic spillover from Manhattan's congestion toll, cost hydrogen buses, and extract railway safety risks from text.",
+        "zh": "研究按可达性评价公交补贴，发现曼哈顿拥堵费的交通溢出有限，测算氢燃料公交成本，并从文本中抽取铁路安全风险。",
+        "zh-hant": "研究依可及性評價公車補貼，發現曼哈頓擁擠稅的交通外溢有限，估算氫燃料公車成本，並從文本中抽取鐵路安全風險。",
+        "ja": "バス補助をアクセスで評価する研究、マンハッタン渋滞課金の波及は限定的とする分析、水素バスのコスト試算、文書から鉄道の安全リスクを抽出する手法。"
+      }
+    },
+    {
+      "id": "h3",
+      "themes": [
+        "climate",
+        "behavior"
+      ],
+      "paper_ids": [
+        "exploring-attitudinal-cluster-behaviour-for-ev-enabled-04ace0cf",
+        "mobility-behavior-evolution-during-an-emergency-91efee94",
+        "advancing-urban-heat-vulnerability-assessment-through-sar-0c0085a4"
+      ],
+      "title": {
+        "en": "Cities and mobility under emergencies and heat",
+        "zh": "紧急状态与高温下的城市和出行",
+        "zh-hant": "緊急狀態與高溫下的城市和出行",
+        "ja": "緊急時と暑熱のもとでの都市と移動"
+      },
+      "summary": {
+        "en": "How people would use EVs in outages, how travel patterns shift during a prolonged emergency, and where heat vulnerability concentrates in Dhaka.",
+        "zh": "停电时人们如何使用电动汽车、长期紧急状态中出行模式如何变化，以及达卡的高温脆弱区分布。",
+        "zh-hant": "停電時人們如何使用電動車、長期緊急狀態中出行模式如何變化，以及達卡的高溫脆弱區分布。",
+        "ja": "停電時のEV活用意向、長期の緊急時における移動パターンの変化、ダッカで暑熱に弱い地域の分布。"
+      }
+    },
+    {
+      "id": "h4",
+      "themes": [
+        "health"
+      ],
+      "paper_ids": [
+        "transportation-noise-pollution-valuation-research-and-policy-6f64155b",
+        "molecular-fingerprints-reveal-traffic-pm-2-5-41c0e209"
+      ],
+      "title": {
+        "en": "Transport pollution: noise and particles",
+        "zh": "交通污染：噪声与颗粒物",
+        "zh-hant": "交通污染：噪音與懸浮微粒",
+        "ja": "交通による汚染：騒音と粒子"
+      },
+      "summary": {
+        "en": "An airport closure puts a price on aviation noise, and tunnel samples show traffic PM2.5 is more complex than tailpipe profiles suggest.",
+        "zh": "机场关闭为航空噪声定价；隧道样本显示交通 PM2.5 比尾气谱所反映的更复杂。",
+        "zh-hant": "機場關閉為航空噪音定價；隧道樣本顯示交通 PM2.5 比尾氣譜所反映的更複雜。",
+        "ja": "空港閉鎖が航空機騒音の価値を示し、トンネルの試料は交通由来PM2.5が排気プロファイルより複雑であることを示します。"
+      }
+    }
+  ],
+  "events": [
+    {
+      "title": {
+        "en": "Chinese chef killed in New York subway attack; thousands march for justice",
+        "zh": "华人厨师在纽约地铁遭围殴身亡，上万人游行要求公正",
+        "zh-hant": "華人廚師在紐約地鐵遭圍毆身亡，上萬人遊行要求公正",
+        "ja": "NY地下鉄で中国系の料理人が暴行受け死亡、数千人がデモ"
+      },
+      "summary": {
+        "en": "A 42-year-old Chinese chef died after being attacked by three teenagers in the New York subway; more than 10,000 people marched and a rider group declared a subway \"state of emergency\".",
+        "zh": "42 岁华人厨师在纽约地铁遭 3 名未成年人攻击身亡；超过一万人上街游行，乘客权益团体宣布地铁进入“紧急状态”。",
+        "zh-hant": "42 歲華人廚師在紐約地鐵遭 3 名未成年人攻擊身亡；超過一萬人上街遊行，乘客權益團體宣布地鐵進入「緊急狀態」。",
+        "ja": "NYの地下鉄で42歳の中国系の料理人が10代3人に襲われ死亡。1万人超がデモ行進し、利用者団体は地下鉄の「非常事態」を宣言しました。"
+      },
+      "region": "americas",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQnZrRGdhOFBwdnVON1pzQktLZURmUGo5MjJUSmFpVlVfZ1d3ZGVsY1ppYktZSTRqM2tGanVRSThVWU4wWWQ0SHl2UThfSk9KRl9EYlJJVTlKOVdXM1NTZTBRZFNYV3ZNU2l5bnllQkRuT1Q1cFdfdU9yN3hGOFhYQ2psbnJoclZpVExwWk9Iaw?oc=5",
+      "published": "2026-12-06",
+      "hotspot_ids": [],
+      "themes": [
+        "transit",
+        "safety"
+      ],
+      "outlets": 8,
+      "criteria": [
+        "outlets"
+      ],
+      "id": "e1"
+    },
+    {
+      "title": {
+        "en": "Unexploded bomb disposal halts parts of two Nagoya subway lines",
+        "zh": "名古屋处理未爆弹，两条地铁线部分区段停运",
+        "zh-hant": "名古屋處理未爆彈，兩條地鐵線部分區段停駛",
+        "ja": "名古屋で不発弾処理、地下鉄2路線が一部運休"
+      },
+      "summary": {
+        "en": "Disposal of an unexploded bomb in Higashi-ku suspended sections of the Higashiyama and Sakura-dori lines and diverted city buses; service resumed after the work ended in the afternoon.",
+        "zh": "名古屋东区处理未爆弹，地铁东山线和樱通线部分区段停运、市营巴士绕行；作业于下午结束后恢复运行。",
+        "zh-hant": "名古屋東區處理未爆彈，地鐵東山線和櫻通線部分區段停駛、市營公車繞行；作業於下午結束後恢復行駛。",
+        "ja": "東区での不発弾処理で地下鉄東山線と桜通線の一部区間が運休し、市バスも迂回。午後に作業が終わり運転を再開しました。"
+      },
+      "region": "japan",
+      "source": "中日新聞Web",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90RG55X0pJVE1NT0FRc2hBNHcwTlZIODVFWkpjbzZ2SGExQV9PbEZ2dEJBYVJWV0hrMmdOcnBvNnJnczVENTBsYnFGNHlDLVptZmZzaw?oc=5",
+      "published": "2026-12-06",
+      "hotspot_ids": [],
+      "themes": [
+        "transit"
+      ],
+      "outlets": 6,
+      "criteria": [
+        "outlets"
+      ],
+      "id": "e2"
+    },
+    {
+      "title": {
+        "en": "Japan begins phasing out its gasoline subsidy",
+        "zh": "日本开始分阶段缩减汽油补贴",
+        "zh-hant": "日本開始分階段縮減汽油補貼",
+        "ja": "ガソリン補助金、段階的縮小が始まる"
+      },
+      "summary": {
+        "en": "The subsidy starts shrinking in stages today, with pump prices set to rise by about 5 yen a month.",
+        "zh": "汽油补贴从今天起分阶段缩减，油价预计每月上涨约 5 日元。",
+        "zh-hant": "汽油補貼從今天起分階段縮減，油價預計每月上漲約 5 日圓。",
+        "ja": "補助金はきょうから段階的に縮小され、価格は毎月5円ずつ引き上げられる見通しです。"
+      },
+      "region": "japan",
+      "source": "KAB 熊本朝日放送",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VYWpDM1h2Vkw1TDBWblA1ZFFHSy10VVVKeWxTOTJoRGxSOG1GUGkyeUVDSWtfRnhpTko3LXRlMllZUE5vM2RNM0lPUHZTaThMSFZSalRB?oc=5",
+      "published": "2026-12-06",
+      "hotspot_ids": [
+        "h2"
+      ],
+      "themes": [
+        "behavior"
+      ],
+      "outlets": 3,
+      "criteria": [
+        "official",
+        "outlets"
+      ],
+      "id": "e3"
+    },
+    {
+      "title": {
+        "en": "Chinese regions roll out new intelligent connected vehicle policies",
+        "zh": "多地出台智能网联汽车产业新政",
+        "zh-hant": "多地出台智慧網聯汽車產業新政",
+        "ja": "中国各地で知能化コネクテッドカーの新政策"
+      },
+      "summary": {
+        "en": "Several local governments issued new policies for intelligent connected vehicles, speeding up plans for Level 3 and Level 4 autonomous driving.",
+        "zh": "多地出台智能网联汽车产业新政，加速布局 L3、L4 级高阶自动驾驶。",
+        "zh-hant": "多地出台智慧網聯汽車產業新政，加速布局 L3、L4 級高階自動駕駛。",
+        "ja": "複数の地方政府が知能化コネクテッドカーの新政策を打ち出し、レベル3・4の自動運転の導入を加速させています。"
+      },
+      "region": "china",
+      "source": "大河财立方",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIUlNFbGZmdnN6c2c1RzZENXJoWFoyUGN5OTR1aEt0TFR3eEY0SHVJc1hhVFlDNElpWVlfemhJS0I0UFVVbG9LdU0tamlEUVlUemRZ?oc=5",
+      "published": "2026-12-06",
+      "hotspot_ids": [
+        "h1"
+      ],
+      "themes": [
+        "smart"
+      ],
+      "outlets": 2,
+      "criteria": [
+        "official",
+        "outlets"
+      ],
+      "id": "e4"
+    },
+    {
+      "title": {
+        "en": "Evacuation orders in parts of Fukuoka and Saga; trains suspended or delayed",
+        "zh": "日本福冈、佐贺部分地区发布避难指示，铁路停运或延误",
+        "zh-hant": "日本福岡、佐賀部分地區發布避難指示，鐵路停駛或延誤",
+        "ja": "福岡・佐賀の一部に避難指示 鉄道も運転見合わせや遅れ"
+      },
+      "summary": {
+        "en": "Heavy rain led to evacuation orders in parts of Fukuoka and Saga prefectures, with some rail services suspended or delayed.",
+        "zh": "强降雨导致福冈县和佐贺县部分地区发布避难指示，部分铁路停运或延误。",
+        "zh-hant": "強降雨導致福岡縣和佐賀縣部分地區發布避難指示，部分鐵路停駛或延誤。",
+        "ja": "大雨で福岡県と佐賀県の一部に避難指示が出され、鉄道の一部が運転見合わせや遅れとなりました。"
+      },
+      "region": "japan",
+      "source": "テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13aWZLQ0RaeXlxWlpVREhvVTZNQ2xGdlR6RFV5UVJsd0lfRXdDSU83UzdQSnFLWVd2VXZ2b2lCMVlYQkVTTzY0WUI1TVZMQl9oR0R4QUwxa0xJR3JYQkxPNEt3ZDhRSnpzaUhOa1RoUDA2dw?oc=5",
+      "published": "2026-12-06",
+      "hotspot_ids": [
+        "h3"
+      ],
+      "themes": [
+        "climate",
+        "transit"
+      ],
+      "outlets": 2,
+      "criteria": [
+        "outlets"
+      ],
+      "id": "e5"
+    },
+    {
+      "title": {
+        "en": "Over 3 trillion yuan invested in urban renewal and old-compound upgrades",
+        "zh": "超3万亿元投资助力城市更新与老旧小区改造",
+        "zh-hant": "超3兆元投資助力城市更新與老舊社區改造",
+        "ja": "都市更新に3兆元超の投資、古い住宅団地を改修"
+      },
+      "summary": {
+        "en": "More than 3 trillion yuan of investment is supporting urban renewal in China, including the renovation of old residential compounds.",
+        "zh": "超过 3 万亿元投资助力城市更新提质增效，其中包括老旧小区改造。",
+        "zh-hant": "超過 3 兆元投資助力城市更新提質增效，其中包括老舊社區改造。",
+        "ja": "中国では3兆元を超える投資が都市更新を後押しし、古い住宅団地の改修も進んでいます。"
+      },
+      "region": "china",
+      "source": "大河财立方",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3RVZERVlCSUZtVVFOQVNQcFNPc0lTQU0zMDVJZTkwQjExd0w4S0Nza085amRDOFBBTjF3ZWZhTmdOZHQwXzBRSmN4ajJQa3hnTEE?oc=5",
+      "published": "2026-12-06",
+      "hotspot_ids": [],
+      "themes": [
+        "housing"
+      ],
+      "outlets": 2,
+      "criteria": [
+        "outlets"
+      ],
+      "id": "e6"
+    }
+  ],
+  "coverage": {
+    "queries": 99,
+    "failed": [],
+    "items": 911,
+    "stories": 856,
+    "multi_outlet_stories": 41,
+    "papers_candidates": 199,
+    "papers_selected": 12,
+    "by_theme": {
+      "transit": {
+        "stories": 111,
+        "papers": 4
+      },
+      "active": {
+        "stories": 79,
+        "papers": 0
+      },
+      "safety": {
+        "stories": 83,
+        "papers": 3
+      },
+      "smart": {
+        "stories": 79,
+        "papers": 3
+      },
+      "behavior": {
+        "stories": 65,
+        "papers": 7
+      },
+      "housing": {
+        "stories": 80,
+        "papers": 0
+      },
+      "green": {
+        "stories": 70,
+        "papers": 0
+      },
+      "climate": {
+        "stories": 80,
+        "papers": 3
+      },
+      "heritage": {
+        "stories": 54,
+        "papers": 0
+      },
+      "health": {
+        "stories": 83,
+        "papers": 2
+      },
+      "governance": {
+        "stories": 79,
+        "papers": 0
+      }
+    }
+  }
+}

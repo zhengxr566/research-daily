@@ -1,0 +1,70 @@
+{
+  "id": "transportation-noise-pollution-valuation-research-and-policy-6f64155b",
+  "title": "Transportation noise-pollution valuation: research and policy implications from a quasi-natural experiment of airport closure",
+  "authors": [
+    "Sotirios Thanos",
+    "Jean Dubé"
+  ],
+  "venue": "Transportation Research Part A: Policy and Practice",
+  "published": "2026-12-04",
+  "doi": "10.1016/j.tra.2026.105396",
+  "url": "https://doi.org/10.1016/j.tra.2026.105396",
+  "pdf_url": "https://doi.org/10.1016/j.tra.2026.105396",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7169713811"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-06",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 9.41,
+  "journal_h_index": 257,
+  "abstract_source": "The expansion, opening or closure of an international airport is an ‘ideal’, but very rare, external shock for monetising aviation noise. There are only a hand-full of quasi-experimental studies on the valuation of aviation noise, and none that employ a complete airport closure to estimate marginal (per decibel) values of noise nuisance. This paper exploits the closure of a major international airport in Greece as a quasi-natural experiment on noise removal. We propose an extension of the difference-in-differences hedonic pricing to include a ‘differenced Comparable Sales’ approach inspired by a type of first-difference transformation widely employed in real estate industry. This approach treats omitted variable bias without requiring any small-area fixed-effects, which is especially useful in cases of sparse and challenging data. We contribute to the literature by estimating a marginal willingness to pay of 0.74% price increase per decibel of noise reduction from an airport closure quasi-natural experiment. The airport closure results on average to a 5.4% price increase, which provides a tentative estimate of over €1 billion benefits from aircraft noise removal capitalised in the local housing market. We also find that noise reductions are not valued linearly above 65 decibels.",
+  "analysis": {
+    "en": {
+      "title": "Valuing transport noise: evidence from a quasi-natural experiment of airport closure",
+      "tldr": "After a major Greek airport closed, nearby home prices rose 0.74% per decibel of noise reduction, about 5.4% on average, suggesting over €1 billion in benefits capitalised in housing.",
+      "keywords": [
+        "aviation noise",
+        "hedonic pricing",
+        "housing market",
+        "natural experiment"
+      ]
+    },
+    "zh": {
+      "title": "交通噪声价值评估：来自机场关闭准自然实验的证据",
+      "tldr": "希腊一座大型国际机场关闭后，周边房价每降低 1 分贝噪声上涨 0.74%，平均上涨 5.4%，相当于超过 10 亿欧元的效益体现在房价中。",
+      "keywords": [
+        "航空噪声",
+        "特征价格法",
+        "住房市场",
+        "自然实验"
+      ]
+    },
+    "zh-hant": {
+      "title": "交通噪音價值評估：來自機場關閉準自然實驗的證據",
+      "tldr": "希臘一座大型國際機場關閉後，周邊房價每降低 1 分貝噪音上漲 0.74%，平均上漲 5.4%，相當於超過 10 億歐元的效益反映在房價中。",
+      "keywords": [
+        "航空噪音",
+        "特徵價格法",
+        "住房市場",
+        "自然實驗"
+      ]
+    },
+    "ja": {
+      "title": "交通騒音の価値評価：空港閉鎖という準自然実験から",
+      "tldr": "ギリシャの大規模国際空港の閉鎖後、周辺住宅価格は騒音1デシベル低下ごとに0.74%、平均5.4%上昇し、10億ユーロ超の便益が住宅価格に反映されたと推計されます。",
+      "keywords": [
+        "航空機騒音",
+        "ヘドニック法",
+        "住宅市場",
+        "自然実験"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T05:48:53+00:00"
+}

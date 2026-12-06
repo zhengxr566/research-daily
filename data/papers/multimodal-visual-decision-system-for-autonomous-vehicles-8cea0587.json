@@ -1,0 +1,70 @@
+{
+  "id": "multimodal-visual-decision-system-for-autonomous-vehicles-8cea0587",
+  "title": "Multimodal visual-decision system for autonomous vehicles using enhanced residual fusion and reinforcement learning",
+  "authors": [
+    "Guangwei Chen"
+  ],
+  "venue": "Discover Internet of Things",
+  "published": "2026-12-04",
+  "doi": "10.1007/s43926-026-00547-9",
+  "url": "https://doi.org/10.1007/s43926-026-00547-9",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s43926-026-00547-9.pdf",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7242597792",
+    "s2": "296932127"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-06",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 15.21,
+  "journal_h_index": 42,
+  "abstract_source": "This study develops a multimodal perception and decision-making system for autonomous driving. The system combines camera images and millimeter-wave radar point clouds to improve detection accuracy and decision reliability in complex scenes. A modified ResNet-50 extracts image features, while a cylindrical encoder preserves the polar structure of radar points. The fused features are passed to a PER-enhanced DQN for longitudinal decision-making. On nuScenes, the system achieves 90.1% mAP and 0.76 m positioning error; in CARLA, it obtains an 8.3 rationality score and 0.31 s response latency.",
+  "analysis": {
+    "en": {
+      "title": "A multimodal perception and decision system for autonomous vehicles using residual fusion and reinforcement learning",
+      "tldr": "Fusing camera images with millimetre-wave radar and a reinforcement-learning decision module, the system reaches 90.1% mAP on nuScenes and a 0.31 s response latency in CARLA simulation.",
+      "keywords": [
+        "autonomous driving",
+        "sensor fusion",
+        "radar",
+        "reinforcement learning"
+      ]
+    },
+    "zh": {
+      "title": "基于残差融合与强化学习的自动驾驶多模态感知决策系统",
+      "tldr": "融合摄像头图像与毫米波雷达点云，并用强化学习做纵向决策；在 nuScenes 上 mAP 达 90.1%，在 CARLA 仿真中响应时延 0.31 秒。",
+      "keywords": [
+        "自动驾驶",
+        "多传感器融合",
+        "毫米波雷达",
+        "强化学习"
+      ]
+    },
+    "zh-hant": {
+      "title": "基於殘差融合與強化學習的自動駕駛多模態感知決策系統",
+      "tldr": "融合攝影機影像與毫米波雷達點雲，並以強化學習做縱向決策；在 nuScenes 上 mAP 達 90.1%，在 CARLA 模擬中反應延遲 0.31 秒。",
+      "keywords": [
+        "自動駕駛",
+        "多感測器融合",
+        "毫米波雷達",
+        "強化學習"
+      ]
+    },
+    "ja": {
+      "title": "残差融合と強化学習による自動運転のマルチモーダル認識・判断システム",
+      "tldr": "カメラ画像とミリ波レーダーを融合し、強化学習で縦方向の判断を行うシステム。nuScenesでmAP 90.1%、CARLAシミュレーションで応答遅延0.31秒を達成しました。",
+      "keywords": [
+        "自動運転",
+        "センサーフュージョン",
+        "ミリ波レーダー",
+        "強化学習"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T05:48:53+00:00"
+}
