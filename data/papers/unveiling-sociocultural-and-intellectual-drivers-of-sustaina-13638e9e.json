@@ -1,0 +1,75 @@
+{
+  "id": "unveiling-sociocultural-and-intellectual-drivers-of-sustaina-13638e9e",
+  "title": "Unveiling sociocultural and intellectual drivers of sustainability in 15-minute cities: boundary effects on sustainable outcomes",
+  "authors": [
+    "Abdul Ghaffar",
+    "Naeem Akhtar",
+    "Dariusz Cichoń",
+    "Tahir Islam",
+    "Марек Дудек",
+    "Dariusz Sala"
+  ],
+  "venue": "Journal of Intellectual Capital",
+  "published": "2026-12-07",
+  "doi": "10.1108/jic-09-2025-0395",
+  "url": "https://doi.org/10.1108/jic-09-2025-0395",
+  "pdf_url": null,
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7242606877",
+    "s2": "297232007"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-07",
+  "citations": 0,
+  "open_access": false,
+  "journal_impact": 11.62,
+  "journal_h_index": 190,
+  "abstract_source": "Purpose The rapid expansion of 15-min cities has necessitated an energetic plan for systematic municipal sustainability by highlighting homegrown or district natural philosophy, resident lifestyle green orientation and devolved authority. Leveraging sociotechnical systems (STS) theory, this study uncovers how important sociocultural inclinations within walkable town environments require modern strategies, contributes to the growth of business groups’ staff green intellect in the modern era, acts as a potential mediating mechanism linking these sociocultural factors to organizational-level sustainability outcomes. Organizational dynamic capabilities and urban environmental governance act as moderating constructs and manipulate the power of these underlying mechanism processes. Design/methodology/approach We used an online survey to collect data from 450 respondents by applying a purposive sampling technique. We tested the postulated relationships using partial least squares structural equation model (PLS-SEM) via SmartPLS 4.0. Findings Results indicated that sociocultural attributes positively influence the green intellectual capital. Green intellectual capital has a significant positive effect on sustainable outcomes (i.e. environmental performance, social cohesion and green innovation capability). Green intellectual capital significantly mediates the relationships between sociocultural attributes and sustainable outcomes. Urban environmental governance and organizational dynamic capabilities positively moderate the proposed relationships. Originality/value This study’s findings reveal an exceptional scholarly and applied underpinning of how incorporeal cultural and knowledge resources advance sustainability within urban systems through green intellectual capital. It delivers a comprehensive contribution by empirically illustrating an underlying mechanism for organizations and 15-min cities to accomplish complete, knowledge-led and culturally participatory sustainability transitions.",
+  "analysis": {
+    "en": {
+      "title": "Sociocultural and intellectual drivers of sustainability in 15-minute cities",
+      "tldr": "A survey of 450 respondents finds sociocultural attributes raise green intellectual capital, which in turn improves environmental performance, social cohesion and green innovation.",
+      "keywords": [
+        "15-minute city",
+        "sustainability",
+        "green intellectual capital",
+        "urban governance"
+      ]
+    },
+    "zh": {
+      "title": "15 分钟城市可持续发展的社会文化与智力驱动因素",
+      "tldr": "对 450 名受访者的调查发现，社会文化特征提升绿色智力资本，进而改善环境绩效、社会凝聚力和绿色创新能力。",
+      "keywords": [
+        "15分钟城市",
+        "可持续发展",
+        "绿色智力资本",
+        "城市治理"
+      ]
+    },
+    "zh-hant": {
+      "title": "15 分鐘城市永續發展的社會文化與智力驅動因素",
+      "tldr": "對 450 名受訪者的調查發現，社會文化特徵提升綠色智慧資本，進而改善環境績效、社會凝聚力和綠色創新能力。",
+      "keywords": [
+        "15分鐘城市",
+        "永續發展",
+        "綠色智慧資本",
+        "城市治理"
+      ]
+    },
+    "ja": {
+      "title": "15分都市の持続可能性を支える社会文化的・知的要因",
+      "tldr": "450人の調査で、社会文化的な特性がグリーン知的資本を高め、それが環境パフォーマンス、社会的結束、グリーンイノベーションを向上させることが示されました。",
+      "keywords": [
+        "15分都市",
+        "持続可能性",
+        "グリーン知的資本",
+        "都市ガバナンス"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T23:24:55+00:00"
+}

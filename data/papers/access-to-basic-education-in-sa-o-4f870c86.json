@@ -1,0 +1,74 @@
+{
+  "id": "access-to-basic-education-in-sa-o-4f870c86",
+  "title": "Access to basic education in São Paulo through the lens of care mobility: A gender and race perspective",
+  "authors": [
+    "Fabio Sinai",
+    "Monaliza Pinheiro",
+    "Diego Tomasiello",
+    "Mariana Giannotti",
+    "Mateus Humberto",
+    "Orlando Strambi"
+  ],
+  "venue": "Journal of Transport Geography",
+  "published": "2026-12-05",
+  "doi": "10.1016/j.jtrangeo.2026.104923",
+  "url": "https://doi.org/10.1016/j.jtrangeo.2026.104923",
+  "pdf_url": "https://doi.org/10.1016/j.jtrangeo.2026.104923",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7243065453"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-07",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.62,
+  "journal_h_index": 222,
+  "abstract_source": "Access to basic education is a constitutional right and a fundamental tool for advancing social equity. However, in cities characterized by pronounced socio-spatial inequalities, this right is frequently constrained by territorial and economic barriers that hinder its full realization. This study analyzes access to basic education in São Paulo from the perspective of care mobility, highlighting how socio-spatial, gender, and racial inequalities are linked to barriers in exercising this right. To explore these dynamics, the research draws on stated data from the, 2023 Origin-Destination Survey, the 2022 Demographic Census, and the 2022 School Census. It combines cluster analysis, global and local spatial association indicators (Moran and LISA), and accessibility metrics to assess the distribution and quality of schools in relation to children's escort trips. The results reveal that peripheral areas of São Paulo, which have a higher concentration of black population, exhibit lower levels of access to higher-quality schools. On average, these areas reach 0.38 high-quality schools within a 15-min walking distance, whereas in zones where the white population is the majority, the average reaches 1.2 schools. Furthermore, women, particularly black women, face greater accessibility barriers and represent 66% of school accompaniment trips. The findings demonstrate how socio-spatial segregation amplifies inequalities in access to education. The intersectional approach and the techniques employed demonstrate their potential to understand the complex interactions between urban mobility and social variables, contributing to the planning of more inclusive public policies.",
+  "analysis": {
+    "en": {
+      "title": "Access to basic education in São Paulo through the lens of care mobility: a gender and race perspective",
+      "tldr": "Peripheral, mostly Black areas reach 0.38 high-quality schools within a 15-minute walk versus 1.2 in mostly white areas, and women, especially Black women, make 66% of school escort trips.",
+      "keywords": [
+        "care mobility",
+        "accessibility",
+        "education",
+        "gender and race"
+      ]
+    },
+    "zh": {
+      "title": "从照护出行视角看圣保罗的基础教育可达性：性别与种族视角",
+      "tldr": "以黑人为主的边缘地区步行 15 分钟内平均只能到达 0.38 所优质学校，白人为主地区为 1.2 所；接送上学的出行中 66% 由女性（尤其是黑人女性）承担。",
+      "keywords": [
+        "照护出行",
+        "可达性",
+        "教育",
+        "性别与种族"
+      ]
+    },
+    "zh-hant": {
+      "title": "從照護出行視角看聖保羅的基礎教育可及性：性別與種族視角",
+      "tldr": "以黑人為主的邊緣地區步行 15 分鐘內平均只能到達 0.38 所優質學校，白人為主地區為 1.2 所；接送上學的出行中 66% 由女性（尤其是黑人女性）承擔。",
+      "keywords": [
+        "照護出行",
+        "可及性",
+        "教育",
+        "性別與種族"
+      ]
+    },
+    "ja": {
+      "title": "ケア・モビリティから見たサンパウロの基礎教育へのアクセス：ジェンダーと人種の視点",
+      "tldr": "黒人が多い周縁部では徒歩15分圏の質の高い学校が平均0.38校、白人が多い地区では1.2校。通学の送迎の66%を女性、特に黒人女性が担っています。",
+      "keywords": [
+        "ケア・モビリティ",
+        "アクセシビリティ",
+        "教育",
+        "ジェンダーと人種"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T23:24:55+00:00"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "is-seeing-believing-testing-the-role-of-2db1bffb",
+  "title": "Is seeing believing? Testing the role of visualisation and explaining public acceptance of road space reallocation using the Integrative public policy acceptance (IPAC) framework",
+  "authors": [
+    "Sarah Toy",
+    "Lorraine E. Whitmarsh",
+    "Yixian Sun"
+  ],
+  "venue": "Transportation Research Part A: Policy and Practice",
+  "published": "2026-12-05",
+  "doi": "10.1016/j.tra.2026.105381",
+  "url": "https://doi.org/10.1016/j.tra.2026.105381",
+  "pdf_url": "https://doi.org/10.1016/j.tra.2026.105381",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7155168406"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-07",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 9.41,
+  "journal_h_index": 257,
+  "abstract_source": "Public resistance often hinders implementation of schemes to reallocate road space away from private cars towards active travel, public transport and greening. While much research has focused on technical and distributive effects of such interventions, there is less evidence on how communication strategies shape policy acceptance. This study examines the psychological and contextual determinants of acceptance and investigates whether a visual representation of a road space reallocation scheme influences public support. We conducted a preregistered online survey with London residents (N = 384) to (a) apply the Integrative Public-Policy Acceptance (IPAC) framework to predict support for road space reallocation; and (b) experimentally assess the role of visualisation and spatial proximity. Participants were provided either: text description with no image (control), or text with an image of comparable schemes in either London (proximal) or Amsterdam (distal). We found psychological factors, particularly attitudes, explained most variance in policy support. In line with the IPAC framework, desire for government support partially mediated problem awareness and policy acceptance. Participants who saw an image showed slightly higher policy acceptance but the location of the image had no significant effect. Taken together, the findings suggest that public acceptance of road space reallocation policies is shaped less by structural characteristics such as car ownership and more by how individuals evaluate and emotionally respond to such policies. Transport communication strategies should include imagery that helps convey the benefits of road space reallocation to all users and foster positive attitudes towards street redesign interventions.",
+  "analysis": {
+    "en": {
+      "title": "Is seeing believing? Visualisation and public acceptance of road space reallocation",
+      "tldr": "In a London experiment (N = 384), attitudes explained most support for reallocating road space from cars; showing an image raised acceptance slightly, whether it showed London or Amsterdam.",
+      "keywords": [
+        "road space reallocation",
+        "public acceptance",
+        "visualisation",
+        "London"
+      ]
+    },
+    "zh": {
+      "title": "眼见为实？可视化与公众对道路空间再分配的接受度",
+      "tldr": "伦敦实验（N = 384）显示，个人态度最能解释对把道路空间从汽车转给其他用途的支持；展示图片会略微提高接受度，图片是伦敦还是阿姆斯特丹并无差别。",
+      "keywords": [
+        "道路空间再分配",
+        "公众接受度",
+        "可视化",
+        "伦敦"
+      ]
+    },
+    "zh-hant": {
+      "title": "眼見為憑？視覺化與公眾對道路空間重新分配的接受度",
+      "tldr": "倫敦實驗（N = 384）顯示，個人態度最能解釋對把道路空間從汽車轉給其他用途的支持；展示圖片會略微提高接受度，圖片是倫敦還是阿姆斯特丹並無差別。",
+      "keywords": [
+        "道路空間重新分配",
+        "公眾接受度",
+        "視覺化",
+        "倫敦"
+      ]
+    },
+    "ja": {
+      "title": "見れば納得する？道路空間の再配分に対する受容と可視化の役割",
+      "tldr": "ロンドンの実験（N = 384）では、車から道路空間を再配分する施策への支持は主に態度で説明され、画像を見せると受容がわずかに高まりました。画像がロンドンかアムステルダムかは影響しませんでした。",
+      "keywords": [
+        "道路空間の再配分",
+        "社会的受容",
+        "可視化",
+        "ロンドン"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T23:24:55+00:00"
+}

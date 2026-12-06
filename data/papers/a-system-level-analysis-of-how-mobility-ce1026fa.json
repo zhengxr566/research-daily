@@ -1,0 +1,72 @@
+{
+  "id": "a-system-level-analysis-of-how-mobility-ce1026fa",
+  "title": "A system-level analysis of how mobility trends jointly reshape public transport financing",
+  "authors": [
+    "Clara Soler",
+    "Sergi Saurí",
+    "Jordi Pons‐Prats",
+    "Cristofor Garcia Gil"
+  ],
+  "venue": "Transportation Research Interdisciplinary Perspectives",
+  "published": "2026-12-05",
+  "doi": "10.1016/j.trip.2026.102413",
+  "url": "https://doi.org/10.1016/j.trip.2026.102413",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590198226005786/pdf",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7242568135"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-07",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 7.58,
+  "journal_h_index": 95,
+  "abstract_source": "Public transport financing is increasingly exposed to long-term trends affecting mobility, yet existing research typically examines these trends in isolation and offers limited insight into how they jointly shape financial sustainability. In particular, there is no structured understanding of how their effects on mobility systems translate into public transport financing dynamics. This paper shows that long-term trends affecting mobility influence public transport financing in fundamentally different ways. The study contributes a finance-centred, system-level framework for analysing how multiple trends jointly shape public transport financing by linking them to their effects on mobility systems and examining how these effects interact with key variables shaping costs, revenues, and funding mechanisms. Building on literature-derived evidence, the study combines expert-based prioritisation using fuzzy analytic hierarchy process with qualitative system dynamics modelling. FAHP ranks ageing population (0.0747), vehicle electrification (0.0738), ICT (0.0723), emission reduction commitments (0.0716), and natural disasters (0.0645) highest; the top seven trends account for approximately 50% of total prioritisation weight. The integrated analysis reveals distinct financing roles: ageing populations and natural disasters act mainly as cost pressures; ICT and multimodality improve efficiency and reduce costs; emission reduction commitments and sustainable finance reshape demand and funding capacity; and vehicle electrification combines higher capital with lower operating costs. These findings highlight the need to move beyond isolated analyses towards a system-level understanding of how multiple trends jointly reshape public transport financing and provide policy-relevant insights for developing resilient funding strategies.",
+  "analysis": {
+    "en": {
+      "title": "A system-level analysis of how mobility trends jointly reshape public transport financing",
+      "tldr": "Expert ranking and system dynamics show ageing and natural disasters mainly raise costs, digital tools and multimodality cut them, and electrification trades higher capital for lower operating costs.",
+      "keywords": [
+        "public transport financing",
+        "mobility trends",
+        "system dynamics",
+        "ageing"
+      ]
+    },
+    "zh": {
+      "title": "出行趋势如何共同重塑公共交通财政：系统层面分析",
+      "tldr": "专家排序与系统动力学分析显示：老龄化和自然灾害主要推高成本，信息技术和多模式出行降低成本，车辆电动化则以更高的资本投入换取更低的运营成本。",
+      "keywords": [
+        "公共交通财政",
+        "出行趋势",
+        "系统动力学",
+        "老龄化"
+      ]
+    },
+    "zh-hant": {
+      "title": "出行趨勢如何共同重塑大眾運輸財政：系統層面分析",
+      "tldr": "專家排序與系統動力學分析顯示：高齡化和自然災害主要推高成本，資訊科技和多模式出行降低成本，車輛電動化則以更高的資本投入換取更低的營運成本。",
+      "keywords": [
+        "大眾運輸財政",
+        "出行趨勢",
+        "系統動力學",
+        "高齡化"
+      ]
+    },
+    "ja": {
+      "title": "移動のトレンドが公共交通の財源をどう変えるか：システムレベルの分析",
+      "tldr": "専門家評価とシステムダイナミクスにより、高齢化と自然災害は主にコストを押し上げ、ICTとマルチモーダル化はコストを下げ、電動化は資本費増と運営費減を伴うことを示しました。",
+      "keywords": [
+        "公共交通の財源",
+        "移動トレンド",
+        "システムダイナミクス",
+        "高齢化"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T23:24:55+00:00"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "perception-of-avian-mediated-ecosystem-services-across-25695c7f",
+  "title": "Perception of avian-mediated ecosystem services across the urban landscape organization gradient",
+  "authors": [
+    "Lucía Izquierdo",
+    "Anna Ramos-Chernenko",
+    "Jukka Jokimäki",
+    "Piotr Tryjanowski",
+    "Juan Diego Ibáñez‐Álamo"
+  ],
+  "venue": "Ecosystem Services",
+  "published": "2026-12-05",
+  "doi": "10.1016/j.ecoser.2026.101943",
+  "url": "https://doi.org/10.1016/j.ecoser.2026.101943",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2212041626001312/pdf",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7243415001"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-07",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 10.47,
+  "journal_h_index": 172,
+  "abstract_source": "People interact with nature and wildlife daily, determining their attitudes towards nature and conservation. Positive perceptions are related to the benefits that wildlife (e.g. birds) provides (i.e. ecosystem services or ES) while negative ones refer to the harms (i.e. ecosystem disservices or ED). These perceptions may vary based on several personal and socio-demographic factors, as well as with the place of residence (e.g. urban areas). In this sense, cities can be developed in a gradient ranging from a compact or land-sparing form to a sprawled one or land-sharing form. Bird communities and human-nature interactions vary along this gradient, which may influence how people perceive avian-mediated ES and ED. Thus, we hypothesized that people's perception differs across the gradient and its landscape feature variables. To investigate this hypothesis and the possible influence on people's experiences of avian ES and ED, we conducted 818 face-to-face surveys in nine European cities and applied structural equation modelling. While the urban landscape organization gradient did not significantly affect perceptions of ES and ED, some of its feature variables did (e.g. people perceived more ES in greener squares). Also, other factors such as nature connectedness, bird knowledge, and socio-demographics played a crucial role. Our findings offer new insights into how perceptions are formed and highlight the importance of fostering connection with nature to enhance positive attitudes towards urban wildlife while mitigating negative interactions. This knowledge is essential for developing strategies that reverse the growing disconnection between people and nature in cities.",
+  "analysis": {
+    "en": {
+      "title": "Perception of bird-mediated ecosystem services across the urban landscape gradient",
+      "tldr": "Surveys of 818 people in nine European cities find that compact versus sprawled form did not shape views of birds' benefits and harms, but greener squares, nature connectedness and bird knowledge did.",
+      "keywords": [
+        "urban birds",
+        "ecosystem services",
+        "urban form",
+        "nature connectedness"
+      ]
+    },
+    "zh": {
+      "title": "城市景观梯度上公众对鸟类生态系统服务的感知",
+      "tldr": "在欧洲九座城市对 818 人的调查发现，城市紧凑或蔓延形态并不影响人们对鸟类益处与危害的看法，但更绿的广场、自然联结感和鸟类知识会产生影响。",
+      "keywords": [
+        "城市鸟类",
+        "生态系统服务",
+        "城市形态",
+        "自然联结"
+      ]
+    },
+    "zh-hant": {
+      "title": "城市景觀梯度上公眾對鳥類生態系統服務的感知",
+      "tldr": "在歐洲九座城市對 818 人的調查發現，城市緊湊或蔓延形態並不影響人們對鳥類益處與危害的看法，但更綠的廣場、自然連結感和鳥類知識會產生影響。",
+      "keywords": [
+        "城市鳥類",
+        "生態系統服務",
+        "城市形態",
+        "自然連結"
+      ]
+    },
+    "ja": {
+      "title": "都市景観の構成の違いと、鳥がもたらす生態系サービスの認識",
+      "tldr": "欧州9都市の818人への調査では、コンパクトか拡散かという都市形態は鳥の恩恵・害の認識に影響せず、緑の多い広場や自然とのつながり、鳥の知識が影響していました。",
+      "keywords": [
+        "都市の鳥類",
+        "生態系サービス",
+        "都市形態",
+        "自然とのつながり"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T23:24:55+00:00"
+}

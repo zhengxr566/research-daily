@@ -1,0 +1,73 @@
+{
+  "id": "from-bystander-to-upstander-violence-on-public-5a8e80b7",
+  "title": "From bystander to upstander: violence on public transport, bystander action & practice-ready strategies",
+  "authors": [
+    "Kirsten J. Tilleman",
+    "Subeh Chowdhury",
+    "Theunis F. P. Henning",
+    "Jessica McLay"
+  ],
+  "venue": "Transport Policy",
+  "published": "2026-12-04",
+  "doi": "10.1016/j.tranpol.2026.104591",
+  "url": "https://doi.org/10.1016/j.tranpol.2026.104591",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0967070X26006013/pdf",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7242378952",
+    "s2": "297234369"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-07",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.18,
+  "journal_h_index": 196,
+  "abstract_source": "Public transport (PT) safety concerns reduce mobility and disproportionately affect marginalised riders, including women, LGBTQI+, and younger adults. Despite growing interest, evidence on bystander action in real-world incidents remains limited. This study examines experiences of violence on PT, the extent and effects of bystander help, and riders’ preferences for future assistance and anti-violence measures. Methods : An anonymous online questionnaire was completed by 862 New Zealand PT riders. The survey measured lifetime experiences of non-verbal, verbal, physical, and biased violence, bystander responses, perceived effects on safety and confidence, and priorities for future anti-violence strategies. Descriptive statistics, cross-tabulations, Fisher’s exact tests, and logistic regression were used to analyse per-participant responses. Results : Out of all participants, 73% reported experiencing violence as a witness and/or target, and 75% reported increased fear after such experiences. Bystander help was reported by 47% of those who witnessed violence and 32% of those targeted. Most bystander actions were associated with improved or stopped harmful behaviour, with indirect actions such as checking in and getting help showing the lowest escalation risk and the strongest links to increased safety and future helping confidence. Nearly all participants wanted help if targeted by future violence, especially those who had previously experienced violence. Participants most often prioritised defining harassment, accessible reporting options, and help buttons, alongside support from vehicle operators, other passengers, and staff. Conclusion : Findings indicate that active bystander programmes, combined with clear conduct standards, accessible reporting, and trained frontline staff, align with rider preferences and may strengthen community-based safety on PT.",
+  "analysis": {
+    "en": {
+      "title": "From bystander to upstander: violence on public transport, bystander action and practice-ready strategies",
+      "tldr": "Of 862 New Zealand riders, 73% had witnessed or experienced violence on public transport; indirect bystander help such as checking in carried the least escalation risk, and riders want clear rules, easy reporting and help buttons.",
+      "keywords": [
+        "public transport safety",
+        "harassment",
+        "bystander intervention",
+        "New Zealand"
+      ]
+    },
+    "zh": {
+      "title": "从旁观者到干预者：公共交通中的暴力、旁观者行动与可行对策",
+      "tldr": "862 名新西兰乘客中 73% 曾目睹或遭遇公共交通暴力；询问关心等间接干预升级风险最低，乘客希望有明确的行为准则、便捷的举报渠道和求助按钮。",
+      "keywords": [
+        "公共交通安全",
+        "骚扰",
+        "旁观者干预",
+        "新西兰"
+      ]
+    },
+    "zh-hant": {
+      "title": "從旁觀者到介入者：大眾運輸中的暴力、旁觀者行動與可行對策",
+      "tldr": "862 名紐西蘭乘客中 73% 曾目睹或遭遇大眾運輸暴力；詢問關心等間接介入升級風險最低，乘客希望有明確的行為準則、便捷的檢舉管道和求助按鈕。",
+      "keywords": [
+        "大眾運輸安全",
+        "騷擾",
+        "旁觀者介入",
+        "紐西蘭"
+      ]
+    },
+    "ja": {
+      "title": "傍観者から行動する人へ：公共交通での暴力、周囲の介入と実践的な対策",
+      "tldr": "ニュージーランドの利用者862人の73%が公共交通での暴力を目撃または経験。声かけなど間接的な介入はエスカレートの危険が最も低く、利用者は明確な行動規範、通報手段、非常ボタンを望んでいます。",
+      "keywords": [
+        "公共交通の安全",
+        "ハラスメント",
+        "傍観者介入",
+        "ニュージーランド"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T23:24:55+00:00"
+}

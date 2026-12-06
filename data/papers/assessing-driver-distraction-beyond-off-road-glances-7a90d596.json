@@ -1,0 +1,73 @@
+{
+  "id": "assessing-driver-distraction-beyond-off-road-glances-7a90d596",
+  "title": "Assessing driver distraction beyond off-road glances: Context-dependent gaze transitions in manual and partially automated driving",
+  "authors": [
+    "Katharina Kummerer",
+    "Sebastian Hergeth",
+    "Christian Gold",
+    "Josef F. Krems"
+  ],
+  "venue": "Transportation Research Part F: Traffic Psychology and Behaviour",
+  "published": "2026-12-04",
+  "doi": "10.1016/j.trf.2026.103891",
+  "url": "https://doi.org/10.1016/j.trf.2026.103891",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1369847826003864/pdf",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7242563074",
+    "s2": "297249298"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-07",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 6.72,
+  "journal_h_index": 178,
+  "abstract_source": "Current test methods for evaluating driver distraction primarily rely on off-road glance measures, although driver assistance systems may alter gaze behavior, secondary task engagement, and the relevance of different areas of interest (AOIs). We conducted a driving simulator study to examine gaze behavior during rear-end conflict events while participants ( N = 60) performed self-paced and system-paced target-search tasks as well as a reference reading task during manual driving (SAE L0; n = 29) or partial driving automation (SAE L2; n = 31). Across 175 analyzed braking events of the lead vehicle, 16 were classified as (near-)crashes and 159 as non-critical events. The reference task, reflecting typical in-vehicle infotainment interaction, showed recurring, but inconsistent, patterns of sustained or recurrent secondary-task attention and less frequent redirection toward the instrument cluster than the self- and system-paced tasks. During L2 driving, greater involvement of the instrument cluster in gaze transition patterns emphasized the relevance of context-dependent AOIs. Non-critical events were associated with higher pooled windshield-sampling rates than (near-)crashes in the event-related analysis window around braking onset (OR inverted = 1.50), although this association was not statistically significant in the strictly pre-onset sensitivity analysis. Overall, the findings suggest that an enhanced test method for driver distraction and inattention should consider attentional dynamics and context-dependent areas of interest beyond aggregate off-road glance measures.",
+  "analysis": {
+    "en": {
+      "title": "Assessing driver distraction beyond off-road glances: gaze transitions in manual and partially automated driving",
+      "tldr": "A simulator study of 60 drivers finds that with Level 2 automation the instrument cluster matters more in gaze patterns, so distraction tests should look at attention dynamics, not only off-road glances.",
+      "keywords": [
+        "driver distraction",
+        "partial automation",
+        "eye tracking",
+        "road safety"
+      ]
+    },
+    "zh": {
+      "title": "超越视线离开道路的指标：手动与部分自动驾驶中的视线转移与分心评估",
+      "tldr": "60 名驾驶员的模拟器研究发现，L2 部分自动驾驶下仪表盘在视线转移中更为重要；分心测试应关注注意力动态，而不只是视线离开道路的次数。",
+      "keywords": [
+        "驾驶分心",
+        "部分自动驾驶",
+        "眼动追踪",
+        "道路安全"
+      ]
+    },
+    "zh-hant": {
+      "title": "超越視線離開道路的指標：手動與部分自動駕駛中的視線轉移與分心評估",
+      "tldr": "60 名駕駛人的模擬器研究發現，L2 部分自動駕駛下儀表板在視線轉移中更為重要；分心測試應關注注意力動態，而不只是視線離開道路的次數。",
+      "keywords": [
+        "駕駛分心",
+        "部分自動駕駛",
+        "眼動追蹤",
+        "道路安全"
+      ]
+    },
+    "ja": {
+      "title": "視線の逸脱を超えた運転者の注意散漫評価：手動運転と部分自動運転の視線遷移",
+      "tldr": "60人のシミュレーター実験で、レベル2運転ではメーター類が視線パターンでより重要になることが判明。注意散漫の試験は道路外への視線だけでなく注意の動きを見るべきだとしています。",
+      "keywords": [
+        "注意散漫",
+        "部分自動運転",
+        "視線計測",
+        "交通安全"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T23:24:55+00:00"
+}

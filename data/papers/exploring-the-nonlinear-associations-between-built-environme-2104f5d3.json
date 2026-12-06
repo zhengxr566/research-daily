@@ -1,0 +1,74 @@
+{
+  "id": "exploring-the-nonlinear-associations-between-built-environme-2104f5d3",
+  "title": "Exploring the Nonlinear Associations Between Built Environment and Traffic Congestion Using PCA-GWRF and SHAP Analysis",
+  "authors": [
+    "Bozhao Li",
+    "Lingqi Shi",
+    "Zhengjia Niu",
+    "Zhongliang Cai",
+    "Shiliang Su",
+    "Lu TAO"
+  ],
+  "venue": "Journal of Urban Management",
+  "published": "2026-12-05",
+  "doi": "10.1016/j.jum.2026.100620",
+  "url": "https://doi.org/10.1016/j.jum.2026.100620",
+  "pdf_url": "https://doi.org/10.1016/j.jum.2026.100620",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7243867550"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-07",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 7.21,
+  "journal_h_index": 61,
+  "abstract_source": "Urban traffic congestion significantly affects travel efficiency, quality of life and environmental sustainability in cities worldwide. Although existing research has explored congestion identification, prediction, safety and emissions, there remains a gap in the systematic analysis of the complex factors contributing to traffic congestion and their interactions. To address these issues, this study uses the traffic analysis zones (TAZs) of the core urban area of Hangzhou as the research units, and develops a comprehensive 7D built environment indicator system for congestion analysis. Additionally, a principal component geographically weighted random forest (PCA-GWRF) model is proposed to examine nonlinear associations and spatially heterogeneous model contributions, where principal component analysis (PCA) is used for dimensionality reduction and multicollinearity control, random forest regression (RF) and SHAP interpreters are used to assess the global importance of factors, and the spatial heterogeneity of influencing factors is captured through the geographically weighted RF (GWRF) model and local SHAP values. Furthermore, the affinity propagation (AP) clustering method is used to identify different congestion patterns across TAZs. Results reveal that density- and design- related indicators make the largest contributions to model predictions. Based on these findings, targeted congestion mitigation strategies are proposed to improve traffic management, which also suggest directions for future digital-twin scenario development and validation.",
+  "analysis": {
+    "en": {
+      "title": "Nonlinear associations between the built environment and traffic congestion using PCA-GWRF and SHAP",
+      "tldr": "Across traffic zones in central Hangzhou, density and design indicators contribute most to congestion, with effects that vary across space; the study proposes zone-specific mitigation strategies.",
+      "keywords": [
+        "traffic congestion",
+        "built environment",
+        "machine learning",
+        "Hangzhou"
+      ]
+    },
+    "zh": {
+      "title": "基于 PCA-GWRF 与 SHAP 的建成环境与交通拥堵非线性关联研究",
+      "tldr": "对杭州核心区交通小区的分析显示，密度和设计类指标对拥堵贡献最大，且影响存在空间差异；研究据此提出分区缓堵策略。",
+      "keywords": [
+        "交通拥堵",
+        "建成环境",
+        "机器学习",
+        "杭州"
+      ]
+    },
+    "zh-hant": {
+      "title": "基於 PCA-GWRF 與 SHAP 的建成環境與交通壅塞非線性關聯研究",
+      "tldr": "對杭州核心區交通小區的分析顯示，密度和設計類指標對壅塞貢獻最大，且影響存在空間差異；研究據此提出分區緩解策略。",
+      "keywords": [
+        "交通壅塞",
+        "建成環境",
+        "機器學習",
+        "杭州"
+      ]
+    },
+    "ja": {
+      "title": "PCA-GWRFとSHAPによる建造環境と交通渋滞の非線形関係の分析",
+      "tldr": "杭州中心部の交通ゾーンを分析し、密度とデザインの指標が渋滞に最も寄与し、その影響は場所によって異なることを示しました。ゾーン別の緩和策を提案しています。",
+      "keywords": [
+        "交通渋滞",
+        "建造環境",
+        "機械学習",
+        "杭州"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T23:24:55+00:00"
+}

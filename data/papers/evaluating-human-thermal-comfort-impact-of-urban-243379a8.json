@@ -1,0 +1,73 @@
+{
+  "id": "evaluating-human-thermal-comfort-impact-of-urban-243379a8",
+  "title": "Evaluating human thermal comfort impact of urban tree pruning using TLS, QSM and solar radiation simulation",
+  "authors": [
+    "Szu-Yi Lee",
+    "Chi-Kuei Wang",
+    "Chung-Cheng Lee",
+    "Tzu-Ping Lin"
+  ],
+  "venue": "Scientific Reports",
+  "published": "2026-12-04",
+  "doi": "10.1038/s41598-026-83127-9",
+  "url": "https://doi.org/10.1038/s41598-026-83127-9",
+  "pdf_url": "https://www.nature.com/articles/s41598-026-83127-9_reference.pdf",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7223948413",
+    "s2": "297237470"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-07",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 6.63,
+  "journal_h_index": 493,
+  "abstract_source": "Urban trees mitigate thermal stress through shading, evapotranspiration, and airflow, with cooling benefits strongly influenced by canopy structure. However, pruning, a routine practice in urban tree management, alters canopy structure and shading, yet its effects on human thermal comfort remain insufficiently understood. Existing simulations often oversimplify tree structure and cannot adequately represent pruning changes. This study developed an automated workflow integrating Terrestrial Laser Scanning (TLS), Quantitative Structure Models (QSM), and solar radiation simulation to evaluate human thermal comfort effects of pruning. A rain tree was scanned to generate a structural model, from which pruning scenarios were developed based on pruning principles. Solar radiation changes beneath the canopy were then translated into Physiological Equivalent Temperature (PET) reductions. During the summer solstice peak period (12:00–13:00), the original canopy reduced PET by 8.0 °C relative to the unshaded area. This cooling effect decreased to 6.2–6.7 °C under form maintaining in conical crown angle (88.5–93.1% wood volume retention) and 5.6–4.9 °C following crown rebalancing (85–80% retention). These findings highlight the importance of considering thermal comfort alongside tree structural safety and health when determining pruning intensity. The proposed workflow provides a quantitative approach to evaluating pruning changes in urban tree cooling benefits.",
+  "analysis": {
+    "en": {
+      "title": "Evaluating the thermal comfort impact of urban tree pruning with laser scanning and solar radiation simulation",
+      "tldr": "A scanned rain tree cut perceived temperature (PET) by 8.0 °C at summer noon; pruning scenarios reduced this cooling to 4.9–6.7 °C, so pruning intensity should weigh thermal comfort too.",
+      "keywords": [
+        "street trees",
+        "pruning",
+        "thermal comfort",
+        "urban heat"
+      ]
+    },
+    "zh": {
+      "title": "基于激光扫描和太阳辐射模拟评估城市树木修剪对人体热舒适的影响",
+      "tldr": "扫描的一棵雨树在夏至正午使生理等效温度（PET）降低 8.0 °C；不同修剪方案使降温效果减至 4.9–6.7 °C，修剪强度也应考虑热舒适。",
+      "keywords": [
+        "行道树",
+        "修剪",
+        "热舒适",
+        "城市高温"
+      ]
+    },
+    "zh-hant": {
+      "title": "基於雷射掃描和太陽輻射模擬評估城市樹木修剪對人體熱舒適的影響",
+      "tldr": "掃描的一棵雨豆樹在夏至正午使生理等效溫度（PET）降低 8.0 °C；不同修剪方案使降溫效果減至 4.9–6.7 °C，修剪強度也應考慮熱舒適。",
+      "keywords": [
+        "行道樹",
+        "修剪",
+        "熱舒適",
+        "城市高溫"
+      ]
+    },
+    "ja": {
+      "title": "レーザースキャンと日射シミュレーションによる街路樹剪定の温熱快適性への影響評価",
+      "tldr": "計測したアメリカネムノキは夏至の正午に体感温度（PET）を8.0 °C下げましたが、剪定シナリオでは冷却効果が4.9〜6.7 °Cに低下。剪定の強さは温熱快適性も考慮すべきだとしています。",
+      "keywords": [
+        "街路樹",
+        "剪定",
+        "温熱快適性",
+        "都市の暑熱"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T23:24:55+00:00"
+}

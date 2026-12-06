@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-07",
+  "overview": {
+    "en": "12 papers in 4 research hotspots and 6 social hotspots, from a new station at JR Nakano to unseasonal rain in Japan and snow in Beijing.",
+    "zh": "收录12篇论文、4个研究热点和6个社会热点，从JR中野新站启用到日本罕见冬雨和北京暴雪。",
+    "zh-hant": "收錄12篇論文、4個研究熱點和6個社會熱點，從JR中野新站啟用到日本罕見冬雨和北京暴雪。",
+    "ja": "論文12本、研究ホットスポット4件、社会のホットスポット6件。JR中野駅の新駅舎から季節外れの大雨、北京の大雪まで。"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "themes": [
+        "transit",
+        "health"
+      ],
+      "paper_ids": [
+        "a-system-level-analysis-of-how-mobility-ce1026fa",
+        "from-bystander-to-upstander-violence-on-public-5a8e80b7",
+        "access-to-basic-education-in-sa-o-4f870c86"
+      ],
+      "title": {
+        "en": "Public transport: funding, safety and fair access",
+        "zh": "公共交通：资金、安全与公平可达",
+        "zh-hant": "大眾運輸：資金、安全與公平可及",
+        "ja": "公共交通：財源・安全・公平なアクセス"
+      },
+      "summary": {
+        "en": "How long-term trends strain transit budgets, how riders respond to violence on board, and who bears the burden of escorting children to school in São Paulo.",
+        "zh": "长期趋势如何影响公交财政、乘客如何应对车内暴力，以及在圣保罗由谁承担接送孩子上学的负担。",
+        "zh-hant": "長期趨勢如何影響大眾運輸財政、乘客如何因應車內暴力，以及在聖保羅由誰承擔接送孩子上學的負擔。",
+        "ja": "長期的なトレンドが公共交通の財源に与える圧力、車内の暴力への利用者の対応、サンパウロで子どもの送迎を担うのは誰か。"
+      }
+    },
+    {
+      "id": "h2",
+      "themes": [
+        "active",
+        "safety"
+      ],
+      "paper_ids": [
+        "is-seeing-believing-testing-the-role-of-2db1bffb",
+        "assessing-driver-distraction-beyond-off-road-glances-7a90d596",
+        "influence-of-urban-roundabout-characteristics-on-roadside-dd77c5a0"
+      ],
+      "title": {
+        "en": "Streets and drivers: reallocation, attention and emissions",
+        "zh": "街道与驾驶：空间再分配、注意力与排放",
+        "zh-hant": "街道與駕駛：空間重新分配、注意力與排放",
+        "ja": "街路と運転：空間再配分・注意・排出"
+      },
+      "summary": {
+        "en": "Public acceptance of giving road space to people, driver gaze under partial automation, and how roundabout size relates to roadside CO2.",
+        "zh": "公众对把道路空间让给行人和公交的接受度、部分自动驾驶下的驾驶员视线，以及环岛尺寸与路边 CO2 的关系。",
+        "zh-hant": "公眾對把道路空間讓給行人和公車的接受度、部分自動駕駛下的駕駛人視線，以及圓環尺寸與路邊 CO2 的關係。",
+        "ja": "道路空間を人に振り向ける施策の受容、部分自動運転時の視線、ラウンドアバウトの規模と沿道CO2の関係。"
+      }
+    },
+    {
+      "id": "h3",
+      "themes": [
+        "green",
+        "health"
+      ],
+      "paper_ids": [
+        "urban-park-legibility-and-older-adults-emotional-203da063",
+        "perception-of-avian-mediated-ecosystem-services-across-25695c7f",
+        "evaluating-human-thermal-comfort-impact-of-urban-243379a8"
+      ],
+      "title": {
+        "en": "Urban green for people: parks, birds and shade",
+        "zh": "为人服务的城市绿色：公园、鸟类与树荫",
+        "zh-hant": "為人服務的城市綠色：公園、鳥類與樹蔭",
+        "ja": "人のための都市の緑：公園・鳥・木陰"
+      },
+      "summary": {
+        "en": "Legible parks support older adults' wellbeing, greener squares shape how people see urban birds, and pruning reduces a tree's cooling effect.",
+        "zh": "易识别的公园有助于老年人身心健康，更绿的广场影响人们对城市鸟类的看法，修剪会削弱树木的降温效果。",
+        "zh-hant": "易識別的公園有助於高齡者身心健康，更綠的廣場影響人們對城市鳥類的看法，修剪會削弱樹木的降溫效果。",
+        "ja": "わかりやすい公園は高齢者の心身を支え、緑の多い広場は都市の鳥の見方に影響し、剪定は樹木の冷却効果を弱めます。"
+      }
+    },
+    {
+      "id": "h4",
+      "themes": [
+        "governance",
+        "behavior"
+      ],
+      "paper_ids": [
+        "tidal-city-intelligence-a-conceptual-framework-for-676413e5",
+        "unveiling-sociocultural-and-intellectual-drivers-of-sustaina-13638e9e",
+        "exploring-the-nonlinear-associations-between-built-environme-2104f5d3"
+      ],
+      "title": {
+        "en": "Planning frameworks: tidal cities, 15-minute cities and congestion",
+        "zh": "规划框架：潮汐城市、15 分钟城市与拥堵",
+        "zh-hant": "規劃框架：潮汐城市、15 分鐘城市與壅塞",
+        "ja": "計画の枠組み：潮汐都市・15分都市・渋滞"
+      },
+      "summary": {
+        "en": "A framework for cities whose population swings by season, drivers of sustainability in 15-minute cities, and built-environment causes of congestion in Hangzhou.",
+        "zh": "面向人口季节性波动城市的治理框架、15 分钟城市可持续发展的驱动因素，以及杭州建成环境与拥堵的关系。",
+        "zh-hant": "面向人口季節性波動城市的治理框架、15 分鐘城市永續發展的驅動因素，以及杭州建成環境與壅塞的關係。",
+        "ja": "季節で人口が変動する都市の統治枠組み、15分都市の持続可能性の要因、杭州の建造環境と渋滞の関係。"
+      }
+    }
+  ],
+  "events": [
+    {
+      "title": {
+        "en": "New JR Nakano station building and north-south passage open in Tokyo",
+        "zh": "东京 JR 中野站新站房和南北通道启用",
+        "zh-hant": "東京 JR 中野站新站房和南北通道啟用",
+        "ja": "JR中野駅に新駅舎と南北通路が開業"
+      },
+      "summary": {
+        "en": "A new station building and passage across the tracks opened on the west side of Nakano Station, adding a barrier-free route into the area as tower redevelopment continues nearby.",
+        "zh": "中野站西侧的新站房和跨越铁轨的南北通道启用，为周边提供无障碍路线，附近的高层住宅再开发仍在推进。",
+        "zh-hant": "中野站西側的新站房和跨越鐵軌的南北通道啟用，為周邊提供無障礙路線，附近的高層住宅再開發仍在推進。",
+        "ja": "中野駅西側に新駅舎と線路をまたぐ南北通路が開業し、まちへのバリアフリールートが確保されました。周辺ではタワーマンションの再開発が進んでいます。"
+      },
+      "region": "japan",
+      "source": "FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZaVNhdkp4amJ0WFloMUZYWURrSWU0Vk12MU1MeC0tTm1lLUxheFE2eWhTbFpYdS1nbVdscGJuR1ZvWlprYnlQQjNHLUhZZw?oc=5",
+      "published": "2026-12-06",
+      "hotspot_ids": [],
+      "themes": [
+        "transit",
+        "health"
+      ],
+      "outlets": 4,
+      "criteria": [
+        "official",
+        "outlets"
+      ],
+      "id": "e1"
+    },
+    {
+      "title": {
+        "en": "Changsha police keep motorcycle ban, citing accident risk",
+        "zh": "长沙公安回应“禁摩”：暂不解禁",
+        "zh-hant": "長沙公安回應「禁摩」：暫不解禁",
+        "ja": "長沙市公安、バイク禁止を当面維持"
+      },
+      "summary": {
+        "en": "Responding to calls to lift the ban, Changsha police said motorcycles are the main vehicle type involved in crashes and the ban will stay for now.",
+        "zh": "针对网友取消禁摩的建议，长沙公安回应称摩托车是引发事故的主要车种，暂不解禁。",
+        "zh-hant": "針對網友取消禁摩的建議，長沙公安回應稱機車是引發事故的主要車種，暫不解禁。",
+        "ja": "禁止解除を求める声に対し、長沙市の公安は事故を起こす主な車種がバイクだとして、当面は解禁しないと回答しました。"
+      },
+      "region": "china",
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUYlJCR0QweXhoZDFFb1MyS3B5Q0pYdkpYeDFYT3FidTBXMXZLRG13ZXdIMlpZYzFGcEUyMjlxOTVBLV9ScWU3UzRaWWJIek9oT195Ty1zUnhuQVlVWmtDRQ?oc=5",
+      "published": "2026-12-06",
+      "hotspot_ids": [
+        "h2"
+      ],
+      "themes": [
+        "safety",
+        "active"
+      ],
+      "outlets": 2,
+      "criteria": [
+        "official",
+        "outlets"
+      ],
+      "id": "e2"
+    },
+    {
+      "title": {
+        "en": "Bus and car collide head-on in Chiba; five passengers hurt",
+        "zh": "千叶市公交车与轿车正面相撞，5 名乘客受伤",
+        "zh-hant": "千葉市公車與轎車正面相撞，5 名乘客受傷",
+        "ja": "千葉市で路線バスと乗用車が正面衝突、乗客5人けが"
+      },
+      "summary": {
+        "en": "A car driven by a man in his 60s hit a route bus on a prefectural road in Chuo-ku, Chiba; five passengers were taken to hospital with minor injuries.",
+        "zh": "一名 60 多岁男子驾驶的轿车在千叶市中央区县道上与公交车正面相撞，5 名乘客被送医，均为轻伤。",
+        "zh-hant": "一名 60 多歲男子駕駛的轎車在千葉市中央區縣道上與公車正面相撞，5 名乘客被送醫，均為輕傷。",
+        "ja": "千葉市中央区の県道で60代男性の運転する乗用車が路線バスと正面衝突し、乗客5人が搬送されました。いずれも軽いけがです。"
+      },
+      "region": "japan",
+      "source": "NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WbDBtdHM1SjVtOWc0V1BYbm1NZHNUdnlRODJDaVMtNnplYktEeFZOX0dfamw5LWNjNXFGWjc0VHhXbWF5dlg0OXJQQnBKUm52SkRrd3NEYkZxaDh0LV9R?oc=5",
+      "published": "2026-12-06",
+      "hotspot_ids": [
+        "h2"
+      ],
+      "themes": [
+        "transit",
+        "safety"
+      ],
+      "outlets": 6,
+      "criteria": [
+        "outlets"
+      ],
+      "id": "e3"
+    },
+    {
+      "title": {
+        "en": "Unseasonal December rain floods homes in Japan; near 30 °C heat",
+        "zh": "日本 12 月罕见大雨致房屋浸水，气温逼近 30℃",
+        "zh-hant": "日本 12 月罕見大雨致房屋淹水，氣溫逼近 30℃",
+        "ja": "季節外れの師走の大雨で浸水被害、12月に30℃迫る"
+      },
+      "summary": {
+        "en": "Record December rainfall flooded homes and cars in Nagasaki, with landslides reported elsewhere, while temperatures approached 30 °C.",
+        "zh": "长崎出现 12 月观测史上最多降雨，住宅和车辆浸水，其他地区也发生山体滑坡；同时气温逼近 30℃。",
+        "zh-hant": "長崎出現 12 月觀測史上最多降雨，住宅和車輛淹水，其他地區也發生土石崩塌；同時氣溫逼近 30℃。",
+        "ja": "長崎では12月の観測史上最多の雨で住宅や車が浸水し、各地で土砂崩れも。気温は30℃に迫りました。"
+      },
+      "region": "japan",
+      "source": "TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5ZkRuenEyMHJTTE00dmRxeFJpdVFEVldvSEg2ZmsybHkwZmhIWjBSVEo4dDMzX2FySkVJc3IwdjR3MXhod0pkaFIzejVEQndmYXhNaWZGbw?oc=5",
+      "published": "2026-12-06",
+      "hotspot_ids": [],
+      "themes": [
+        "climate"
+      ],
+      "outlets": 4,
+      "criteria": [
+        "outlets"
+      ],
+      "id": "e4"
+    },
+    {
+      "title": {
+        "en": "Bicycle helmet use varies sevenfold across Japan's prefectures",
+        "zh": "日本各地自行车头盔佩戴率相差 7 倍",
+        "zh-hant": "日本各地自行車安全帽配戴率相差 7 倍",
+        "ja": "自転車のヘルメット着用率、地域で7倍の格差"
+      },
+      "summary": {
+        "en": "Bicycle helmet wearing, which riders are obliged to make efforts toward, differs about sevenfold between prefectures.",
+        "zh": "被列为“努力义务”的自行车头盔佩戴率，各都道府县之间相差约 7 倍。",
+        "zh-hant": "被列為「努力義務」的自行車安全帽配戴率，各都道府縣之間相差約 7 倍。",
+        "ja": "努力義務となっている自転車のヘルメット着用率に、都道府県間で約7倍の差があります。"
+      },
+      "region": "japan",
+      "source": "下野新聞社",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaZzFacVRpVjZSZk5HLTlfWXByX2ZtMUZNOF9Sd3ZlUmZNSGZEN0wtblJNUlRsdW1aZldsa1hBTDFueUdaV2M4SEdMS1ZQYTlSVTZBRk8tdk1MdjQ?oc=5",
+      "published": "2026-12-06",
+      "hotspot_ids": [
+        "h2"
+      ],
+      "themes": [
+        "active",
+        "safety"
+      ],
+      "outlets": 3,
+      "criteria": [
+        "outlets"
+      ],
+      "id": "e5"
+    },
+    {
+      "title": {
+        "en": "Beijing raises blizzard warning to yellow; bus lines suspended",
+        "zh": "北京暴雪预警升至黄色，部分公交线路停驶",
+        "zh-hant": "北京暴雪預警升至黃色，部分公車路線停駛",
+        "ja": "北京で大雪警報が黄色に引き上げ、路線バス一部運休"
+      },
+      "summary": {
+        "en": "Beijing upgraded its blizzard warning to yellow and issued travel safety advice; reports say eight bus lines were suspended.",
+        "zh": "北京升级发布暴雪黄色预警并发布出行安全提示；有报道称 8 条公交线路停驶。",
+        "zh-hant": "北京升級發布暴雪黃色預警並發布出行安全提示；有報導稱 8 條公車路線停駛。",
+        "ja": "北京市は大雪警報を黄色に引き上げ、外出時の注意を呼びかけました。路線バス8路線が運休したとの報道もあります。"
+      },
+      "region": "china",
+      "source": "中国日报网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UVnV2cWdPTVFKV0NNMWxjUmZrQmNuOG5CaTZnMDNGUHdqMDZnV0IycndSVjdlSWlmRklTZllOekJYR1lDWG5BamxETGY1WThSNDhXUjZfM2ZXRG1hZVdRSXU5Wi1oa3VuLWlFTDRLNmxwVTJsSFk5VTM0am8?oc=5",
+      "published": "2026-12-06",
+      "hotspot_ids": [],
+      "themes": [
+        "climate",
+        "transit"
+      ],
+      "outlets": 2,
+      "criteria": [
+        "outlets"
+      ],
+      "id": "e6"
+    }
+  ],
+  "coverage": {
+    "queries": 99,
+    "failed": [],
+    "items": 880,
+    "stories": 818,
+    "multi_outlet_stories": 40,
+    "papers_candidates": 170,
+    "papers_selected": 12,
+    "by_theme": {
+      "transit": {
+        "stories": 109,
+        "papers": 3
+      },
+      "active": {
+        "stories": 76,
+        "papers": 3
+      },
+      "safety": {
+        "stories": 80,
+        "papers": 3
+      },
+      "smart": {
+        "stories": 76,
+        "papers": 0
+      },
+      "behavior": {
+        "stories": 57,
+        "papers": 3
+      },
+      "housing": {
+        "stories": 75,
+        "papers": 0
+      },
+      "green": {
+        "stories": 68,
+        "papers": 3
+      },
+      "climate": {
+        "stories": 77,
+        "papers": 0
+      },
+      "heritage": {
+        "stories": 48,
+        "papers": 0
+      },
+      "health": {
+        "stories": 81,
+        "papers": 6
+      },
+      "governance": {
+        "stories": 77,
+        "papers": 3
+      }
+    }
+  }
+}

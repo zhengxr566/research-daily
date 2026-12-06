@@ -1,0 +1,72 @@
+{
+  "id": "tidal-city-intelligence-a-conceptual-framework-for-676413e5",
+  "title": "Tidal City Intelligence: A Conceptual Framework for AI-Enabled Service Governance in Cities with Fluctuating Populations",
+  "authors": [
+    "Teenawat Sukvilaihirun",
+    "Panita Wannapiroon",
+    "Sayam Kamkhuntod",
+    "Phairoh Rachsomboon"
+  ],
+  "venue": "Smart Cities",
+  "published": "2026-12-04",
+  "doi": "10.3390/smartcities9120212",
+  "url": "https://doi.org/10.3390/smartcities9120212",
+  "pdf_url": "https://www.mdpi.com/2624-6511/9/12/212/pdf",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7225097859"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-07",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 14.31,
+  "journal_h_index": 86,
+  "abstract_source": "Many cities serve more people than their register counts, and the gap rises and falls with the seasons, holidays, pilgrimages and festivals. Municipal budgets, staffing and data systems are often sized to the register. This conceptual paper introduces the tidal city, a city whose present population swings in recurring, predictable cycles. We distinguish the concept from the service population, tourism seasonality and overtourism; propose a two-part tidal index measuring the swing’s amplitude and regularity; and offer a typology by tidal form and driver. Drawing on dynamic capabilities and adaptive governance, we set out Tidal City Intelligence, a four-layer framework (Sense, Anticipate, Adapt, Govern) describing the data, AI methods and governance that a local government needs, and derive testable propositions. In Pattaya, Thailand, published data show a high average load, at least about two to three times the register under assumed stays, while the city’s tidal status remains undetermined; waste and guest arrivals fell and recovered while the register barely changed. On its waste series, the last observed value gave the lowest error of four forecasters. The index and load ratio separate three questions: how many people a city serves on average, how far this number swings, and how reliably the swing recurs.",
+  "analysis": {
+    "en": {
+      "title": "Tidal City Intelligence: a framework for AI-enabled service governance in cities with fluctuating populations",
+      "tldr": "The paper defines \"tidal cities\" whose present population swings in recurring cycles, proposes an index of swing size and regularity, and a Sense-Anticipate-Adapt-Govern framework, tested on Pattaya data.",
+      "keywords": [
+        "population fluctuation",
+        "urban governance",
+        "artificial intelligence",
+        "public services"
+      ]
+    },
+    "zh": {
+      "title": "潮汐城市智能：人口波动城市中 AI 赋能的公共服务治理框架",
+      "tldr": "论文提出“潮汐城市”概念——实际人口按周期起伏的城市，设计衡量波动幅度和规律性的指数，以及“感知—预判—适应—治理”框架，并用芭提雅数据作了检验。",
+      "keywords": [
+        "人口波动",
+        "城市治理",
+        "人工智能",
+        "公共服务"
+      ]
+    },
+    "zh-hant": {
+      "title": "潮汐城市智慧：人口波動城市中 AI 賦能的公共服務治理框架",
+      "tldr": "論文提出「潮汐城市」概念——實際人口依週期起伏的城市，設計衡量波動幅度和規律性的指數，以及「感知—預判—適應—治理」框架，並以芭達雅資料作了檢驗。",
+      "keywords": [
+        "人口波動",
+        "城市治理",
+        "人工智慧",
+        "公共服務"
+      ]
+    },
+    "ja": {
+      "title": "タイダル・シティ・インテリジェンス：人口が変動する都市のAI活用型サービス統治の枠組み",
+      "tldr": "滞在人口が周期的に増減する「潮汐都市」を定義し、変動の大きさと規則性の指数と「感知・予測・適応・統治」の枠組みを提案。パタヤのデータで検討しています。",
+      "keywords": [
+        "人口変動",
+        "都市ガバナンス",
+        "人工知能",
+        "公共サービス"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-06T23:24:55+00:00"
+}

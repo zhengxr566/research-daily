@@ -16,6 +16,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -97,7 +98,14 @@ def main() -> None:
                 q = kw[lang][0]
                 queries += 1
                 try:
-                    got = fetch(lang, q)[: args.per_query]
+                    for attempt in range(3):  # back off on rate limits (HTTP 429)
+                        try:
+                            got = fetch(lang, q)[: args.per_query]
+                            break
+                        except urllib.error.HTTPError as e:
+                            if e.code != 429 or attempt == 2:
+                                raise
+                            time.sleep(10 * (attempt + 1))
                 except Exception as e:  # network hiccups should not stop the run
                     failed.append(f"{lang}:{q}")
                     print(f"  ! {lang} '{q}': {e}")
