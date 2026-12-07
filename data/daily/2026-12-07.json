@@ -1,10 +1,10 @@
 {
   "date": "2026-12-07",
   "overview": {
-    "en": "12 papers in 4 research hotspots and 6 social hotspots, from a new station at JR Nakano to unseasonal rain in Japan and snow in Beijing.",
-    "zh": "收录12篇论文、4个研究热点和6个社会热点，从JR中野新站启用到日本罕见冬雨和北京暴雪。",
-    "zh-hant": "收錄12篇論文、4個研究熱點和6個社會熱點，從JR中野新站啟用到日本罕見冬雨和北京暴雪。",
-    "ja": "論文12本、研究ホットスポット4件、社会のホットスポット6件。JR中野駅の新駅舎から季節外れの大雨、北京の大雪まで。"
+    "en": "12 papers in 4 research hotspots and 6 social hotspots, from a deadly bus crash in Morocco to Japan's new inland flood maps and a new station at JR Nakano.",
+    "zh": "收录12篇论文、4个研究热点和6个社会热点，从摩洛哥客车倾覆、日本新内涝地图到JR中野新站启用。",
+    "zh-hant": "收錄12篇論文、4個研究熱點和6個社會熱點，從摩洛哥客車翻覆、日本新內澇地圖到JR中野新站啟用。",
+    "ja": "論文12本、研究ホットスポット4件、社会のホットスポット6件。モロッコのバス事故、内水氾濫の新たな浸水マップ、JR中野駅の新駅舎など。"
   },
   "hotspots": [
     {
@@ -107,6 +107,34 @@
   "events": [
     {
       "title": {
+        "en": "Bus overturns in southern Morocco, killing 10",
+        "zh": "摩洛哥南部客车倾覆致 10 人死亡",
+        "zh-hant": "摩洛哥南部客車翻覆致 10 人死亡",
+        "ja": "モロッコ南部でバス横転、10人死亡"
+      },
+      "summary": {
+        "en": "A passenger bus overturned in southern Morocco, killing 10 people (China News Service).",
+        "zh": "据中国新闻网报道，摩洛哥南部一辆客车倾覆，造成 10 人死亡。",
+        "zh-hant": "據中國新聞網報導，摩洛哥南部一輛客車翻覆，造成 10 人死亡。",
+        "ja": "中国新聞網によると、モロッコ南部で乗客を乗せたバスが横転し、10人が死亡しました。"
+      },
+      "region": "other",
+      "source": "中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxS094SzAtMGlIcmlrblpvMXFDamk1SDc1eElkazc4ZE1rbFFUSFhfanZjUERlMS1VdUNUbXdHNUpZaGlybnByOWREY1hzS1ZOXzhWVjdtdEhoSk0zb2MtMzI0MHBrLU9M?oc=5",
+      "published": "2026-12-07",
+      "hotspot_ids": [],
+      "themes": [
+        "safety",
+        "transit"
+      ],
+      "outlets": 1,
+      "criteria": [
+        "casualty"
+      ],
+      "id": "e1"
+    },
+    {
+      "title": {
         "en": "New JR Nakano station building and north-south passage open in Tokyo",
         "zh": "东京 JR 中野站新站房和南北通道启用",
         "zh-hant": "東京 JR 中野站新站房和南北通道啟用",
@@ -132,7 +160,67 @@
         "official",
         "outlets"
       ],
-      "id": "e1"
+      "id": "e2"
+    },
+    {
+      "title": {
+        "en": "Japan to map inland flooding risk after the Chiba downpour",
+        "zh": "日本政府将绘制新的内涝浸水地图",
+        "zh-hant": "日本政府將繪製新的內澇淹水地圖",
+        "ja": "政府、内水氾濫の新たな浸水マップ作成へ"
+      },
+      "summary": {
+        "en": "Reviewing its approach after the Chiba heavy rain, the government will prepare new maps of inland (urban drainage) flooding by fiscal 2031 and recommend sheltering on upper floors as an option.",
+        "zh": "针对千叶暴雨后的反思，日本政府将在 2031 财年内完成新的内涝浸水地图，并建议把在建筑高层“室内避难”作为选项之一。",
+        "zh-hant": "針對千葉豪雨後的檢討，日本政府將在 2031 財年內完成新的內澇淹水地圖，並建議把在建築高樓層「室內避難」作為選項之一。",
+        "ja": "千葉豪雨を受けた見直しで、政府は31年度中に内水氾濫の新たな浸水マップを整備し、建物の上の階などでの「屋内避難」も選択肢として推奨します。"
+      },
+      "region": "japan",
+      "source": "日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwbW5SMzhWS0pnQ3ZGbHFsLTFNaTFvUWRCeXk2WFNQTzUwSmpTYk5GNXYxT2lpcDl5bUstREZ6TUo5Q05LLVd5dG4zamd1bVhOei0wcXhqOEFCMEoycmo5b3dkSDhSNURBdmhjcg?oc=5",
+      "published": "2026-12-07",
+      "hotspot_ids": [],
+      "themes": [
+        "climate",
+        "governance"
+      ],
+      "outlets": 2,
+      "criteria": [
+        "official",
+        "outlets"
+      ],
+      "id": "e3"
+    },
+    {
+      "title": {
+        "en": "China issues a risk-management standard for railway construction",
+        "zh": "国家铁路局发布《铁路建设工程风险管理标准》",
+        "zh-hant": "國家鐵路局發布《鐵路建設工程風險管理標準》",
+        "ja": "中国国家鉄路局、鉄道建設工事のリスク管理基準を公表"
+      },
+      "summary": {
+        "en": "The National Railway Administration published a standard for managing risk in railway construction projects.",
+        "zh": "国家铁路局发布《铁路建设工程风险管理标准》。",
+        "zh-hant": "國家鐵路局發布《鐵路建設工程風險管理標準》。",
+        "ja": "中国の国家鉄路局が鉄道建設工事のリスク管理に関する基準を公表しました。"
+      },
+      "region": "china",
+      "source": "中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBMjdOeEVxNFg4WFREdHVOTlRBQkRBYkRVTTNpUzZJWUpBWHhRS2hzekFBVFlkUW8wcEJwVEd0RHJXTnEzOHE5OWRfQm50TVhUN1d4Q0xSbkpYam9XUWtUY1A5aWZ0Mkhr?oc=5",
+      "published": "2026-12-07",
+      "hotspot_ids": [
+        "h1"
+      ],
+      "themes": [
+        "transit",
+        "safety"
+      ],
+      "outlets": 2,
+      "criteria": [
+        "official",
+        "outlets"
+      ],
+      "id": "e4"
     },
     {
       "title": {
@@ -163,7 +251,7 @@
         "official",
         "outlets"
       ],
-      "id": "e2"
+      "id": "e5"
     },
     {
       "title": {
@@ -193,125 +281,40 @@
       "criteria": [
         "outlets"
       ],
-      "id": "e3"
-    },
-    {
-      "title": {
-        "en": "Unseasonal December rain floods homes in Japan; near 30 °C heat",
-        "zh": "日本 12 月罕见大雨致房屋浸水，气温逼近 30℃",
-        "zh-hant": "日本 12 月罕見大雨致房屋淹水，氣溫逼近 30℃",
-        "ja": "季節外れの師走の大雨で浸水被害、12月に30℃迫る"
-      },
-      "summary": {
-        "en": "Record December rainfall flooded homes and cars in Nagasaki, with landslides reported elsewhere, while temperatures approached 30 °C.",
-        "zh": "长崎出现 12 月观测史上最多降雨，住宅和车辆浸水，其他地区也发生山体滑坡；同时气温逼近 30℃。",
-        "zh-hant": "長崎出現 12 月觀測史上最多降雨，住宅和車輛淹水，其他地區也發生土石崩塌；同時氣溫逼近 30℃。",
-        "ja": "長崎では12月の観測史上最多の雨で住宅や車が浸水し、各地で土砂崩れも。気温は30℃に迫りました。"
-      },
-      "region": "japan",
-      "source": "TBS NEWS DIG",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5ZkRuenEyMHJTTE00dmRxeFJpdVFEVldvSEg2ZmsybHkwZmhIWjBSVEo4dDMzX2FySkVJc3IwdjR3MXhod0pkaFIzejVEQndmYXhNaWZGbw?oc=5",
-      "published": "2026-12-06",
-      "hotspot_ids": [],
-      "themes": [
-        "climate"
-      ],
-      "outlets": 4,
-      "criteria": [
-        "outlets"
-      ],
-      "id": "e4"
-    },
-    {
-      "title": {
-        "en": "Bicycle helmet use varies sevenfold across Japan's prefectures",
-        "zh": "日本各地自行车头盔佩戴率相差 7 倍",
-        "zh-hant": "日本各地自行車安全帽配戴率相差 7 倍",
-        "ja": "自転車のヘルメット着用率、地域で7倍の格差"
-      },
-      "summary": {
-        "en": "Bicycle helmet wearing, which riders are obliged to make efforts toward, differs about sevenfold between prefectures.",
-        "zh": "被列为“努力义务”的自行车头盔佩戴率，各都道府县之间相差约 7 倍。",
-        "zh-hant": "被列為「努力義務」的自行車安全帽配戴率，各都道府縣之間相差約 7 倍。",
-        "ja": "努力義務となっている自転車のヘルメット着用率に、都道府県間で約7倍の差があります。"
-      },
-      "region": "japan",
-      "source": "下野新聞社",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaZzFacVRpVjZSZk5HLTlfWXByX2ZtMUZNOF9Sd3ZlUmZNSGZEN0wtblJNUlRsdW1aZldsa1hBTDFueUdaV2M4SEdMS1ZQYTlSVTZBRk8tdk1MdjQ?oc=5",
-      "published": "2026-12-06",
-      "hotspot_ids": [
-        "h2"
-      ],
-      "themes": [
-        "active",
-        "safety"
-      ],
-      "outlets": 3,
-      "criteria": [
-        "outlets"
-      ],
-      "id": "e5"
-    },
-    {
-      "title": {
-        "en": "Beijing raises blizzard warning to yellow; bus lines suspended",
-        "zh": "北京暴雪预警升至黄色，部分公交线路停驶",
-        "zh-hant": "北京暴雪預警升至黃色，部分公車路線停駛",
-        "ja": "北京で大雪警報が黄色に引き上げ、路線バス一部運休"
-      },
-      "summary": {
-        "en": "Beijing upgraded its blizzard warning to yellow and issued travel safety advice; reports say eight bus lines were suspended.",
-        "zh": "北京升级发布暴雪黄色预警并发布出行安全提示；有报道称 8 条公交线路停驶。",
-        "zh-hant": "北京升級發布暴雪黃色預警並發布出行安全提示；有報導稱 8 條公車路線停駛。",
-        "ja": "北京市は大雪警報を黄色に引き上げ、外出時の注意を呼びかけました。路線バス8路線が運休したとの報道もあります。"
-      },
-      "region": "china",
-      "source": "中国日报网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UVnV2cWdPTVFKV0NNMWxjUmZrQmNuOG5CaTZnMDNGUHdqMDZnV0IycndSVjdlSWlmRklTZllOekJYR1lDWG5BamxETGY1WThSNDhXUjZfM2ZXRG1hZVdRSXU5Wi1oa3VuLWlFTDRLNmxwVTJsSFk5VTM0am8?oc=5",
-      "published": "2026-12-06",
-      "hotspot_ids": [],
-      "themes": [
-        "climate",
-        "transit"
-      ],
-      "outlets": 2,
-      "criteria": [
-        "outlets"
-      ],
       "id": "e6"
     }
   ],
   "coverage": {
     "queries": 99,
     "failed": [],
-    "items": 880,
-    "stories": 818,
-    "multi_outlet_stories": 40,
+    "items": 888,
+    "stories": 835,
+    "multi_outlet_stories": 37,
     "papers_candidates": 170,
     "papers_selected": 12,
     "by_theme": {
       "transit": {
-        "stories": 109,
+        "stories": 113,
         "papers": 3
       },
       "active": {
-        "stories": 76,
-        "papers": 3
-      },
-      "safety": {
         "stories": 80,
         "papers": 3
       },
+      "safety": {
+        "stories": 77,
+        "papers": 3
+      },
       "smart": {
-        "stories": 76,
+        "stories": 77,
         "papers": 0
       },
       "behavior": {
-        "stories": 57,
+        "stories": 62,
         "papers": 3
       },
       "housing": {
-        "stories": 75,
+        "stories": 76,
         "papers": 0
       },
       "green": {
@@ -319,19 +322,19 @@
         "papers": 3
       },
       "climate": {
-        "stories": 77,
+        "stories": 76,
         "papers": 0
       },
       "heritage": {
-        "stories": 48,
+        "stories": 54,
         "papers": 0
       },
       "health": {
-        "stories": 81,
+        "stories": 82,
         "papers": 6
       },
       "governance": {
-        "stories": 77,
+        "stories": 70,
         "papers": 3
       }
     }
