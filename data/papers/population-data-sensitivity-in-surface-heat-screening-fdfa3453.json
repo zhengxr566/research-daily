@@ -1,0 +1,69 @@
+{
+  "id": "population-data-sensitivity-in-surface-heat-screening-fdfa3453",
+  "title": "Population Data Sensitivity in Surface Heat Screening for Sustainable Urban Planning in Shenyang China",
+  "authors": [
+    "Yixuan Xiao",
+    "Yong Huang",
+    "Xinchen Pan"
+  ],
+  "venue": "Sustainability",
+  "published": "2026-12-06",
+  "doi": "10.3390/su182312488",
+  "url": "https://doi.org/10.3390/su182312488",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-08",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.33,
+  "journal_h_index": 395,
+  "abstract_source": "Urban heat screening helps planners decide where to investigate local conditions. We combined two public 2020 population grids with six Landsat observations from 2020 and 2023 over 1931 common 500 m cells in Shenyang, China. With the list limited to 20% of cells, switching population grids replaced 24.55–32.30% of the selections, although the population totals differed by only 1.72%. In the highest temperature quartile, the two grids disagreed on 75.00% of candidates in the second built land coverage quartile and 26.36% in the highest. The 48.64 percentage point difference had a conditional spatial resampling interval of 34.80–61.13 points with 2 km blocks. The difference remained positive under symmetric eligibility, a circular boundary and an alternative rank-sum score. The observed difference fell within the range produced by population perturbations conditioned on baseline population and distance from the selection cutoff. This leaves the role of built land coverage unresolved. Adding one July 2023 image reduced common coverage to 404 cells, and the comparison on those cells yielded a smaller difference. Reporting this sensitivity alongside a shortlist helps planners verify population allocation before prioritising sites for further assessment.",
+  "analysis": {
+    "en": {
+      "title": "Population data sensitivity in surface heat screening for urban planning in Shenyang",
+      "tldr": "Swapping one public population grid for another replaced 25–32% of the top-20% heat-priority cells, though totals differed by under 2%; the authors suggest reporting this sensitivity with any shortlist.",
+      "keywords": [
+        "urban heat",
+        "population grid",
+        "screening",
+        "Shenyang"
+      ]
+    },
+    "zh": {
+      "title": "沈阳地表高温筛查中的人口数据敏感性",
+      "tldr": "更换另一套公开人口格网后，前 20% 高温优先网格中有 25%–32% 被替换，而人口总量相差不到 2%；作者建议在给出候选清单时一并报告这种敏感性。",
+      "keywords": [
+        "城市高温",
+        "人口格网",
+        "筛查",
+        "沈阳"
+      ]
+    },
+    "zh-hant": {
+      "title": "瀋陽地表高溫篩查中的人口資料敏感性",
+      "tldr": "更換另一套公開人口網格後，前 20% 高溫優先網格中有 25%–32% 被替換，而人口總量相差不到 2%；作者建議在給出候選清單時一併報告這種敏感性。",
+      "keywords": [
+        "城市高溫",
+        "人口網格",
+        "篩查",
+        "瀋陽"
+      ]
+    },
+    "ja": {
+      "title": "瀋陽の地表高温スクリーニングにおける人口データの感度",
+      "tldr": "公開人口グリッドを別のものに替えると、上位20%の高温優先セルの25〜32%が入れ替わりました（人口総数の差は2%未満）。候補リストとともにこの感度を報告するよう提案しています。",
+      "keywords": [
+        "都市の高温",
+        "人口グリッド",
+        "スクリーニング",
+        "瀋陽"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-08T05:49:04+00:00"
+}

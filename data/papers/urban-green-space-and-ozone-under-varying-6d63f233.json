@@ -1,0 +1,68 @@
+{
+  "id": "urban-green-space-and-ozone-under-varying-6d63f233",
+  "title": "Urban Green Space and Ozone Under Varying Temperature Conditions: Implications for Sustainable Urban Greening in China",
+  "authors": [
+    "Xin Wu",
+    "Lu Liu"
+  ],
+  "venue": "Sustainability",
+  "published": "2026-12-05",
+  "doi": "10.3390/su182312444",
+  "url": "https://doi.org/10.3390/su182312444",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-08",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.33,
+  "journal_h_index": 395,
+  "abstract_source": "Urban greening is a key strategy for promoting sustainable urban development and enhancing livability. However, the environmental consequences of expanding green space must be incorporated into sustainability assessments. Using a monthly city-level panel data set from Chinese cities between 2013 and 2019, this study investigates how green space area and green coverage rate are associated with ground-level ozone concentrations. We further examine interactions with temperature, potential nonlinearities, warm-season effects, and heterogeneity across different green space-to-NO2 ratio backgrounds. The results indicate that the association between green space and ozone becomes more positive as temperature increases. Warm-season measures of green space provide partial support for this finding. A quadratic term for green space area suggests a nonlinear relationship within the sample. These findings imply that sustainable urban greening planning should not equate expansion of green space with unequivocal environmental improvement. Instead, ozone impacts should be explicitly included in sustainability evaluations, and distinctions should be made based on greening metrics, temperature conditions, and local NO2 levels.",
+  "analysis": {
+    "en": {
+      "title": "Urban green space and ozone under varying temperatures: implications for urban greening in China",
+      "tldr": "A city-level panel (2013–2019) finds the link between green space and ground-level ozone becomes more positive as temperature rises, so greening should not be assumed to improve air quality everywhere.",
+      "keywords": [
+        "urban green space",
+        "ozone",
+        "temperature",
+        "China"
+      ]
+    },
+    "zh": {
+      "title": "不同气温条件下的城市绿地与臭氧：对中国城市绿化的启示",
+      "tldr": "基于 2013–2019 年城市月度面板数据，气温越高，绿地与近地面臭氧的关联越偏正；扩大绿地不应被默认为必然改善环境。",
+      "keywords": [
+        "城市绿地",
+        "臭氧",
+        "气温",
+        "中国"
+      ]
+    },
+    "zh-hant": {
+      "title": "不同氣溫條件下的城市綠地與臭氧：對中國城市綠化的啟示",
+      "tldr": "基於 2013–2019 年城市月度面板資料，氣溫越高，綠地與近地面臭氧的關聯越偏正；擴大綠地不應被預設為必然改善環境。",
+      "keywords": [
+        "城市綠地",
+        "臭氧",
+        "氣溫",
+        "中國"
+      ]
+    },
+    "ja": {
+      "title": "気温条件で変わる都市緑地とオゾンの関係：中国の都市緑化への示唆",
+      "tldr": "2013〜2019年の都市別月次パネルで、気温が高いほど緑地と地上オゾンの関係が正の方向に強まりました。緑地の拡大が常に環境改善につながるとは限りません。",
+      "keywords": [
+        "都市緑地",
+        "オゾン",
+        "気温",
+        "中国"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-08T05:49:04+00:00"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "satellite-retrievals-reveal-similar-pollution-frequencies-bu-0f737782",
+  "title": "Satellite retrievals reveal similar pollution frequencies but distinct source patterns between urban and non-urban China",
+  "authors": [
+    "Xinyu Li",
+    "Xinfeng Wang",
+    "Kui Huang",
+    "Xu Guan",
+    "Yangchun Yu",
+    "Yizhu Jiang",
+    "Jinyue Chen",
+    "Jing Wang",
+    "Li Yanwei",
+    "Qingzhu Zhang",
+    "Qiao Wang",
+    "Wenxing Wang"
+  ],
+  "venue": "npj Climate and Atmospheric Science",
+  "published": "2026-12-06",
+  "doi": "10.1038/s41612-026-01621-3",
+  "url": "https://doi.org/10.1038/s41612-026-01621-3",
+  "pdf_url": "https://www.nature.com/articles/s41612-026-01621-3_reference.pdf",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7246520049"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-08",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 11.92,
+  "journal_h_index": 102,
+  "abstract_source": "Air pollution is commonly regarded as an urban issue, yet it is increasingly prominent in non-urban areas. Here we developed a high-resolution machine-learning-based model to estimate daytime hourly near-surface air pollutant concentrations across China on a 1-km grid from 1 September 2024 to 31 August 2025, enabling the identification of high-pollution zones and comparison of urban and non-urban spatiotemporal patterns in pollution frequency, pollution type, and dominant potential source categories. Results show that non-urban high-pollution frequencies approach urban levels, with PM 2.5 and PM 10 reaching 80%–90% of urban frequencies at their January maxima. Dominant pollutant types showed similar daytime and seasonal patterns across urban and non-urban areas. Despite similar pollution occurrence, potential source associations differed regionally: the proportions of agriculture- and dust-related pollution were 18.6% and 24.7% higher in non-urban than urban Northeast and Northwest China, respectively. This snapshot supports differentiated air-quality management and equitable environmental policy.",
+  "analysis": {
+    "en": {
+      "title": "Satellite retrievals reveal similar pollution frequencies but distinct sources in urban and non-urban China",
+      "tldr": "A 1-km hourly model shows non-urban areas reach 80–90% of urban PM frequencies in January, while agriculture- and dust-related sources are larger outside cities in the Northeast and Northwest.",
+      "keywords": [
+        "air pollution",
+        "urban–rural",
+        "satellite",
+        "machine learning"
+      ]
+    },
+    "zh": {
+      "title": "卫星反演显示：中国城市与非城市地区污染频率相近，但来源不同",
+      "tldr": "1 公里逐小时模型显示，1 月非城市地区颗粒物高污染频率达到城市的 80%–90%；在东北和西北，非城市地区农业和沙尘相关来源的比例更高。",
+      "keywords": [
+        "空气污染",
+        "城乡差异",
+        "卫星遥感",
+        "机器学习"
+      ]
+    },
+    "zh-hant": {
+      "title": "衛星反演顯示：中國城市與非城市地區污染頻率相近，但來源不同",
+      "tldr": "1 公里逐小時模型顯示，1 月非城市地區懸浮微粒高污染頻率達到城市的 80%–90%；在東北和西北，非城市地區農業和沙塵相關來源的比例更高。",
+      "keywords": [
+        "空氣污染",
+        "城鄉差異",
+        "衛星遙測",
+        "機器學習"
+      ]
+    },
+    "ja": {
+      "title": "衛星推定で見る中国の都市・非都市の大気汚染：頻度は近いが発生源は異なる",
+      "tldr": "1km・1時間単位のモデルで、1月の非都市部の粒子状物質の高汚染頻度は都市の80〜90%に達し、東北・西北では非都市部で農業・砂塵由来の割合が高いことが示されました。",
+      "keywords": [
+        "大気汚染",
+        "都市と農村",
+        "衛星",
+        "機械学習"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-08T05:49:04+00:00"
+}

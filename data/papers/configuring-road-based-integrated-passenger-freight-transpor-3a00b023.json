@@ -1,0 +1,72 @@
+{
+  "id": "configuring-road-based-integrated-passenger-freight-transpor-3a00b023",
+  "title": "Configuring road-based integrated passenger-freight transport: from taxonomy to simulation-based sustainability assessment",
+  "authors": [
+    "Johannes Staritz",
+    "Marvin Auf der Landwehr",
+    "Helen Sand",
+    "Christoph von Viebahn"
+  ],
+  "venue": "Transportation Research Interdisciplinary Perspectives",
+  "published": "2026-12-05",
+  "doi": "10.1016/j.trip.2026.102396",
+  "url": "https://doi.org/10.1016/j.trip.2026.102396",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590198226005610/pdf",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7242843825"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-08",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 7.58,
+  "journal_h_index": 95,
+  "abstract_source": "The integration of passenger and freight road transport is a promising strategy to mitigate traffic-related effects, including congestion, accidents, and environmental pollution, and to reduce economic inefficiencies in public transport operations. Yet a comprehensive understanding of design alternatives, their interplay, and their combined social, ecological, and economic impacts is lacking. We address this gap through a multi-method design, combining a systematic literature review (SLR) with an international survey of 102 domain experts, yielding three contributions. First, we develop a conceptually grounded, empirically refined taxonomy capturing important design elements of road-based Integrated Passenger-Freight Transport (rIPFT). Second, we identify three archetypes illustrating combinations of attributes perceived as economically viable. Third, we establish a simulation-based configurational model providing exploratory insights into the relationships between system characteristics and relative sustainability performance under a common set of stylized assumptions. Our results advance rIPFT knowledge through a strategic comparison of promising archetypes, providing indicative sustainability implications under a stylized simulation setting.",
+  "analysis": {
+    "en": {
+      "title": "Configuring road-based integrated passenger-freight transport: from taxonomy to simulation",
+      "tldr": "A literature review and a survey of 102 experts yield a taxonomy and three viable archetypes for carrying freight on passenger road services, with an exploratory simulation of their sustainability.",
+      "keywords": [
+        "passenger-freight integration",
+        "taxonomy",
+        "public transport",
+        "sustainability"
+      ]
+    },
+    "zh": {
+      "title": "道路客货一体化运输的配置：从分类到仿真评估",
+      "tldr": "文献综述和 102 位专家调查构建了用客运道路服务捎带货物的分类体系和三种经济可行的原型，并以探索性仿真比较其可持续性。",
+      "keywords": [
+        "客货一体化",
+        "分类体系",
+        "公共交通",
+        "可持续性"
+      ]
+    },
+    "zh-hant": {
+      "title": "道路客貨一體化運輸的配置：從分類到模擬評估",
+      "tldr": "文獻綜述和 102 位專家調查建構了用客運道路服務捎帶貨物的分類體系和三種經濟可行的原型，並以探索性模擬比較其永續性。",
+      "keywords": [
+        "客貨一體化",
+        "分類體系",
+        "大眾運輸",
+        "永續性"
+      ]
+    },
+    "ja": {
+      "title": "道路の貨客混載の構成：分類からシミュレーション評価まで",
+      "tldr": "文献レビューと専門家102人の調査から、旅客道路輸送で貨物を運ぶ方式の分類と経済的に成り立つ3類型を示し、持続可能性を探索的にシミュレーションしました。",
+      "keywords": [
+        "貨客混載",
+        "分類",
+        "公共交通",
+        "持続可能性"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-08T05:49:04+00:00"
+}

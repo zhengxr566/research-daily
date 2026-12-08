@@ -1,0 +1,72 @@
+{
+  "id": "unveiling-a-w-shaped-environmental-kuznets-curve-37fa7035",
+  "title": "Unveiling a W-shaped environmental Kuznets curve in Tunisia’s transport sector through augmented econometric and decoupling analysis",
+  "authors": [
+    "Rym Belgaroui",
+    "Kaies Samet",
+    "Chokri Terzi",
+    "Nagwa Amin Abdelkawy"
+  ],
+  "venue": "Discover Sustainability",
+  "published": "2026-12-06",
+  "doi": "10.1007/s43621-026-05535-1",
+  "url": "https://doi.org/10.1007/s43621-026-05535-1",
+  "pdf_url": "https://doi.org/10.1007/s43621-026-05535-1",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7246747029"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-08",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 11.11,
+  "journal_h_index": 78,
+  "abstract_source": "This paper inspects the Environmental Transport Kuznets Curve (ETKC) hypothesis in Tunisia over the 1990–2023 period. Renewable energy, energy intensity, and urban population are integrated into an augmented framework to investigate complex non-linear relationship dynamics, specifically testing for M-shaped and inverted-M-shaped (W-shaped) patterns. Methodologically, the non-linear specifications are estimated using the non-linear least squares (NLLS) Gauss-Newton method and the limited information maximum likelihood (LIML) estimator, complemented by a structural decoupling assessment based on the Tapio framework. The empirical results validate the ETKC hypothesis, revealing a robust inverted-M-shaped quartic trajectory that signals a cyclical return to increasing transport-related carbon emissions after temporary phases of mitigation. This configuration can be structurally interpreted as a dynamic transition between two successive U-shaped curves. Crucially, a synthesis of the structural estimations and the decoupling analysis highlights an incomplete and highly fragmented environmental transition, characterized by sporadic decoupling episodes and severe sectoral rigidities. Furthermore, the statistical neutrality of renewable energy deployment and energy intensity underscores that past initiatives lacked the scale and structural penetration required to break fossil fuel dependency. To overcome these rigidities and achieve a permanent decoupling trajectory, Tunisian policymakers must transition toward aggressive, targeted interventions, prioritizing public transport electrification, mandatory energy efficiency standards, and green logistics infrastructures.",
+  "analysis": {
+    "en": {
+      "title": "A W-shaped environmental Kuznets curve in Tunisia's transport sector",
+      "tldr": "Data for 1990–2023 show transport CO2 falling only temporarily before rising again, with renewables and energy intensity having no significant effect; the authors call for transit electrification and efficiency standards.",
+      "keywords": [
+        "transport emissions",
+        "Kuznets curve",
+        "decoupling",
+        "Tunisia"
+      ]
+    },
+    "zh": {
+      "title": "突尼斯交通部门的 W 型环境库兹涅茨曲线",
+      "tldr": "1990–2023 年数据显示，交通碳排放只是阶段性下降后又回升，可再生能源和能源强度的影响不显著；作者建议推进公交电动化和能效标准。",
+      "keywords": [
+        "交通排放",
+        "库兹涅茨曲线",
+        "脱钩",
+        "突尼斯"
+      ]
+    },
+    "zh-hant": {
+      "title": "突尼西亞交通部門的 W 型環境庫茲涅茨曲線",
+      "tldr": "1990–2023 年資料顯示，交通碳排放只是階段性下降後又回升，再生能源和能源強度的影響不顯著；作者建議推進大眾運輸電動化和能效標準。",
+      "keywords": [
+        "交通排放",
+        "庫茲涅茨曲線",
+        "脫鉤",
+        "突尼西亞"
+      ]
+    },
+    "ja": {
+      "title": "チュニジア運輸部門のW字型環境クズネッツ曲線",
+      "tldr": "1990〜2023年のデータで、運輸のCO2は一時的に減ってもまた増加し、再エネやエネルギー原単位の効果は有意でありませんでした。公共交通の電動化や効率基準を求めています。",
+      "keywords": [
+        "運輸部門の排出",
+        "クズネッツ曲線",
+        "デカップリング",
+        "チュニジア"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-08T05:49:04+00:00"
+}

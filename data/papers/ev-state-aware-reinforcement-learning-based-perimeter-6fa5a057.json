@@ -1,0 +1,73 @@
+{
+  "id": "ev-state-aware-reinforcement-learning-based-perimeter-6fa5a057",
+  "title": "EV-State-Aware Reinforcement Learning-Based Perimeter Control for Traffic and Energy Efficiency in Urban Networks",
+  "authors": [
+    "Izzan Roidz Tramanti",
+    "Endra Joelianto",
+    "Faqihza Mukhlish",
+    "Lucas Elbert Suryana",
+    "Fadjar Fathurrahman",
+    "Herman Yoseph Sutarto",
+    "Azka Muji Burohman"
+  ],
+  "venue": "Sustainability",
+  "published": "2026-12-05",
+  "doi": "10.3390/su182312460",
+  "url": "https://doi.org/10.3390/su182312460",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-08",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.33,
+  "journal_h_index": 395,
+  "abstract_source": "Urban traffic congestion affects network mobility and the energy requirements of electric vehicles (EVs), particularly through repeated stopping, acceleration, and waiting. This study develops an EV-state-aware reinforcement learning (RL) perimeter controller integrated with Max-Pressure (MP) control. A Deep Q-Network (DQN) regulates network inflow using network traffic, EV queues, waiting time, and battery State of Charge (SoC). We compare Flexilink, MP, traffic-oriented RL, and EV-state-aware RL in Simulation of Urban MObility (SUMO) on a data-based Surabaya network with 20% EV penetration. Each RL configuration uses three independent 40-episode runs. Compared with traffic-oriented RL, EV-state-aware RL achieves higher mean peak flow (766.8 ± 7.6 vs. 745.6 ± 26.2 veh/h), lower mean peak density (9.60 ± 2.56 vs. 15.28 ± 5.62 veh/km), and more completed trips (291,469 ± 3050 vs. 278,668 ± 17,227). For Floating Car Data (FCD)-detected EV cohorts with completed trips, mean traction energy intensity is 174.83 ± 15.39 Wh/km, 8.7% lower than under traffic-oriented RL (191.40 ± 22.59 Wh/km). This advantage is not universal: in seed 43, EV-aware RL records 192.6 Wh/km, approximately 13.6% higher than traffic-oriented RL (169.6 Wh/km). These descriptive results concern non-vehicle-matched cohorts under the evaluated demand profile; greenhouse-gas emissions and life-cycle impacts are not quantified.",
+  "analysis": {
+    "en": {
+      "title": "EV-state-aware reinforcement learning perimeter control for traffic and energy efficiency",
+      "tldr": "On a Surabaya network with 20% EVs, a controller that also uses EV battery state raised peak flow and completed trips and lowered EV energy use by 8.7% on average, though not in every run.",
+      "keywords": [
+        "perimeter control",
+        "electric vehicles",
+        "reinforcement learning",
+        "energy efficiency"
+      ]
+    },
+    "zh": {
+      "title": "考虑电动车状态的强化学习边界控制：兼顾交通与能耗效率",
+      "tldr": "在电动车占 20% 的泗水路网上，加入电池状态的控制器提高了高峰流量和完成出行数，电动车能耗平均降低 8.7%，但并非每次运行都如此。",
+      "keywords": [
+        "边界控制",
+        "电动汽车",
+        "强化学习",
+        "能源效率"
+      ]
+    },
+    "zh-hant": {
+      "title": "考慮電動車狀態的強化學習邊界控制：兼顧交通與能耗效率",
+      "tldr": "在電動車占 20% 的泗水路網上，加入電池狀態的控制器提高了尖峰流量和完成旅次數，電動車能耗平均降低 8.7%，但並非每次運行都如此。",
+      "keywords": [
+        "邊界控制",
+        "電動車",
+        "強化學習",
+        "能源效率"
+      ]
+    },
+    "ja": {
+      "title": "EVの状態を考慮した強化学習による境界制御：交通と省エネの両立",
+      "tldr": "EV比率20%のスラバヤ道路網で、電池残量も使う制御はピーク交通量と完了トリップを増やし、EVのエネルギー消費を平均8.7%減らしましたが、すべての試行でそうなったわけではありません。",
+      "keywords": [
+        "境界制御",
+        "電気自動車",
+        "強化学習",
+        "エネルギー効率"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-08T05:49:04+00:00"
+}

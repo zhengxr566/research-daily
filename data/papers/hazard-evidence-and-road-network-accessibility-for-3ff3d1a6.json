@@ -1,0 +1,72 @@
+{
+  "id": "hazard-evidence-and-road-network-accessibility-for-3ff3d1a6",
+  "title": "Hazard evidence and road-network accessibility for post-disaster prioritization in Nepal",
+  "authors": [
+    "Chao Li",
+    "Dil Bahadur Rahut",
+    "Jie Mi",
+    "Shunsuke Managi"
+  ],
+  "venue": "npj Natural Hazards",
+  "published": "2026-12-06",
+  "doi": "10.1038/s44304-026-00307-3",
+  "url": "https://doi.org/10.1038/s44304-026-00307-3",
+  "pdf_url": "https://www.nature.com/articles/s44304-026-00307-3_reference.pdf",
+  "source": "OpenAlex",
+  "source_ids": {
+    "openalex": "W7246748002"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-08",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.98,
+  "journal_h_index": 29,
+  "abstract_source": "Mountain disasters can isolate communities beyond the directly affected area when a few road failures disrupt access to essential services. We develop an applied spatial decision framework for the 26 August 2026 rock-ice avalanche and downstream flood cascade in Nepal by linking multi-source event evidence, 767 settlements, calibrated population data, road-network disruption, and a supported-domain survey context. Within the 610 baseline-accessible settlements representing 532,382 assigned people (83.7% of the calibrated total), the primary model estimates that 13,906 people become newly isolated, 34,260 are delayed by more than 5 min, and finite accessibility loss totals 762,097 person-minutes. The 192 nominal structural combinations yield 24 settlement-vector profiles and ten aggregate profiles. Road closure and topology change graph structure but leave the three population-loss aggregates unchanged. Devighat, Bhainse, Naubisephat, and Betrawati lead the settlement priority ranking and retain their positions across eligible structural states. All four remain in the top ten under every allocation threshold. Moreover, the first three also remain at rank at most ten across all 101 population-accessibility weighting specifications. Exhaustive two-section evaluation finds six complementary pairs missed by forward selection, including a reconnection-first pair restoring access for 2888 people and another pair supplying 80,828 person-minutes of finite improvement. The results identify settlement and road-restoration candidates for field and engineering assessment.",
+  "analysis": {
+    "en": {
+      "title": "Hazard evidence and road-network accessibility for post-disaster prioritisation in Nepal",
+      "tldr": "For the August 2026 avalanche and flood cascade, a road-network model estimates about 13,900 people newly isolated and ranks settlements and road sections to restore first.",
+      "keywords": [
+        "post-disaster accessibility",
+        "road network",
+        "prioritisation",
+        "Nepal"
+      ]
+    },
+    "zh": {
+      "title": "尼泊尔灾后优先级评估：灾害证据与路网可达性",
+      "tldr": "针对 2026 年 8 月的冰岩崩及下游洪水，路网模型估计约 1.39 万人新陷入孤立，并对需优先恢复的村落和路段进行排序。",
+      "keywords": [
+        "灾后可达性",
+        "路网",
+        "优先级",
+        "尼泊尔"
+      ]
+    },
+    "zh-hant": {
+      "title": "尼泊爾災後優先順序評估：災害證據與路網可及性",
+      "tldr": "針對 2026 年 8 月的冰岩崩及下游洪水，路網模型估計約 1.39 萬人新陷入孤立，並對需優先恢復的村落和路段進行排序。",
+      "keywords": [
+        "災後可及性",
+        "路網",
+        "優先順序",
+        "尼泊爾"
+      ]
+    },
+    "ja": {
+      "title": "ネパールの災害後の優先順位付け：災害の証拠と道路網アクセシビリティ",
+      "tldr": "2026年8月の岩氷なだれと下流の洪水について、道路網モデルは約1万3900人が新たに孤立したと推計し、優先して復旧すべき集落と道路区間を順位付けしました。",
+      "keywords": [
+        "災害後のアクセス",
+        "道路網",
+        "優先順位",
+        "ネパール"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-08T05:49:04+00:00"
+}

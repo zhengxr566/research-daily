@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-08",
+  "overview": {
+    "en": "12 papers in 4 research hotspots and 6 social hotspots, from China's pledge to stabilise the property market to Guangzhou's historic districts and record rain in Tokyo.",
+    "zh": "收录12篇论文、4个研究热点和6个社会热点，从中央“稳住房地产市场”、广州历史文化街区计划到东京年降水量创纪录。",
+    "zh-hant": "收錄12篇論文、4個研究熱點和6個社會熱點，從中央「穩住房地產市場」、廣州歷史文化街區計畫到東京年降水量創紀錄。",
+    "ja": "論文12本、研究ホットスポット4件、社会のホットスポット6件。中国の不動産市場安定方針、広州の歴史文化街区計画、東京の記録的な年間降水量など。"
+  },
+  "hotspots": [
+    {
+      "id": "h1",
+      "themes": [
+        "smart",
+        "safety"
+      ],
+      "paper_ids": [
+        "an-evidence-informed-reference-framework-for-data-1d4da46f",
+        "compliance-dependent-effects-of-variable-message-sign-2839fcf5",
+        "ev-state-aware-reinforcement-learning-based-perimeter-6fa5a057"
+      ],
+      "title": {
+        "en": "Data-driven traffic control: digital twins, message signs and EVs",
+        "zh": "数据驱动的交通控制：数字孪生、情报板与电动车",
+        "zh-hant": "資料驅動的交通控制：數位孿生、資訊標誌與電動車",
+        "ja": "データ駆動の交通制御：デジタルツイン・情報板・EV"
+      },
+      "summary": {
+        "en": "What traffic digital twins report and leave out, why sign strategies depend on driver compliance, and a perimeter controller that also accounts for EV batteries.",
+        "zh": "交通数字孪生研究报告了什么、遗漏了什么，情报板策略为何取决于驾驶员遵从度，以及兼顾电动车电量的边界控制。",
+        "zh-hant": "交通數位孿生研究報告了什麼、遺漏了什麼，資訊標誌策略為何取決於駕駛人遵從度，以及兼顧電動車電量的邊界控制。",
+        "ja": "交通デジタルツイン研究が報告していること・していないこと、情報板の効果が遵守率に左右される理由、EVの電池残量も考える境界制御。"
+      }
+    },
+    {
+      "id": "h2",
+      "themes": [
+        "climate",
+        "green",
+        "health"
+      ],
+      "paper_ids": [
+        "satellite-retrievals-reveal-similar-pollution-frequencies-bu-0f737782",
+        "urban-green-space-and-ozone-under-varying-6d63f233",
+        "population-data-sensitivity-in-surface-heat-screening-fdfa3453"
+      ],
+      "title": {
+        "en": "Air and heat: pollution beyond cities, greening and ozone, heat screening",
+        "zh": "空气与高温：城外污染、绿化与臭氧、高温筛查",
+        "zh-hant": "空氣與高溫：城外污染、綠化與臭氧、高溫篩查",
+        "ja": "大気と暑さ：都市外の汚染・緑化とオゾン・高温スクリーニング"
+      },
+      "summary": {
+        "en": "Non-urban China sees pollution almost as often as cities, green space can go with more ozone in hot weather, and heat-priority lists shift with the population data used.",
+        "zh": "中国非城市地区的污染频率接近城市，高温时绿地可能伴随更多臭氧，高温优先清单会随所用人口数据而变化。",
+        "zh-hant": "中國非城市地區的污染頻率接近城市，高溫時綠地可能伴隨更多臭氧，高溫優先清單會隨所用人口資料而變化。",
+        "ja": "中国の非都市部も都市並みに汚染が発生し、暑い時期には緑地とオゾンが同時に増えることがあり、高温の優先リストは使う人口データで変わります。"
+      }
+    },
+    {
+      "id": "h3",
+      "themes": [
+        "transit",
+        "safety",
+        "climate"
+      ],
+      "paper_ids": [
+        "unveiling-a-w-shaped-environmental-kuznets-curve-37fa7035",
+        "perceived-safety-and-travel-satisfaction-a-comparison-be91a909",
+        "configuring-road-based-integrated-passenger-freight-transpor-3a00b023"
+      ],
+      "title": {
+        "en": "Transport transitions: emissions, 30 km/h and passenger-freight mixing",
+        "zh": "交通转型：排放、30 km/h 限速与客货混载",
+        "zh-hant": "交通轉型：排放、30 km/h 速限與客貨混載",
+        "ja": "交通の転換：排出・時速30km・貨客混載"
+      },
+      "summary": {
+        "en": "Tunisia's transport emissions keep rebounding, Greek road users judge a 30 km/h limit alike across modes, and ways to carry freight on passenger services.",
+        "zh": "突尼斯交通排放反复回升，希腊各类道路使用者对 30 km/h 限速的接受度相近，以及用客运服务捎带货物的方式。",
+        "zh-hant": "突尼西亞交通排放反覆回升，希臘各類道路使用者對 30 km/h 速限的接受度相近，以及用客運服務捎帶貨物的方式。",
+        "ja": "チュニジアの運輸排出は繰り返し増加し、ギリシャでは時速30km制限の受容が交通手段で変わらず、旅客サービスで貨物を運ぶ方式も検討。"
+      }
+    },
+    {
+      "id": "h4",
+      "themes": [
+        "housing",
+        "governance",
+        "health"
+      ],
+      "paper_ids": [
+        "selective-displacement-of-urban-agriculture-across-the-a848bae7",
+        "hazard-evidence-and-road-network-accessibility-for-3ff3d1a6",
+        "from-subjective-preference-to-biological-constraint-a-afe8dbb0"
+      ],
+      "title": {
+        "en": "Land, access and wellbeing: informal growth, disaster isolation, urban form",
+        "zh": "土地、可达与身心：非正规扩张、灾后孤立与城市形态",
+        "zh-hant": "土地、可及與身心：非正規擴張、災後孤立與城市形態",
+        "ja": "土地・アクセス・心身：インフォーマルな拡大・災害時の孤立・都市形態"
+      },
+      "summary": {
+        "en": "Housing absorbs urban farmland in Nairobi's informal settlements, road failures isolate villages after Nepal's avalanche, and a case that urban form affects health.",
+        "zh": "内罗毕非正规住区的住房吞并城市农地，尼泊尔冰崩后道路中断使村落孤立，以及城市形态影响健康的论证。",
+        "zh-hant": "奈洛比非正規聚落的住宅吞併城市農地，尼泊爾冰崩後道路中斷使村落孤立，以及城市形態影響健康的論證。",
+        "ja": "ナイロビのインフォーマル居住地で住宅が都市農地を飲み込み、ネパールのなだれ後に道路寸断で集落が孤立し、都市形態が健康に影響するという論考。"
+      }
+    }
+  ],
+  "events": [
+    {
+      "title": {
+        "en": "Politburo meeting pledges to 'strive to stabilise the property market'",
+        "zh": "中央政治局会议定调“努力稳住房地产市场”",
+        "zh-hant": "中央政治局會議定調「努力穩住房地產市場」",
+        "ja": "中国共産党政治局会議、「不動産市場の安定に努める」と表明"
+      },
+      "summary": {
+        "en": "The Politburo meeting set \"striving to stabilise the real estate market\" as a line for 2027 housing policy; property-related stocks rose after the announcement.",
+        "zh": "中央政治局会议提出“努力稳住房地产市场”，明确了 2027 年楼市政策主线；消息公布后地产链多只个股上涨。",
+        "zh-hant": "中央政治局會議提出「努力穩住房地產市場」，明確了 2027 年樓市政策主線；消息公布後地產鏈多檔個股上漲。",
+        "ja": "政治局会議は「不動産市場の安定に努める」とし、2027年の住宅政策の基本線を示しました。発表後、不動産関連株が上昇しました。"
+      },
+      "region": "china",
+      "source": "每日经济新闻",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zbHYtRXpsRjVZbmt2UXZHbm9CeUJiMXF1MFRJWEVBZWVNZ3NkLTdWWjZnbXV3VUZtNlp0bkNVY24zVHpCS3BuQ1ZJWUo4RE4xdHlkUVNPejlrdFdkeGJZYzhFS29Edw?oc=5",
+      "published": "2026-12-07",
+      "hotspot_ids": [],
+      "themes": [
+        "housing",
+        "governance"
+      ],
+      "outlets": 4,
+      "criteria": [
+        "official",
+        "outlets"
+      ],
+      "id": "e1"
+    },
+    {
+      "title": {
+        "en": "Guangzhou five-year plan to revitalise 22 historic districts",
+        "zh": "广州出台五年行动计划，推进 22 片历史文化街区保护利用",
+        "zh-hant": "廣州出台五年行動計畫，推進 22 片歷史文化街區保護利用",
+        "ja": "広州市、22の歴史文化街区を再生する5か年計画"
+      },
+      "summary": {
+        "en": "Guangzhou issued a five-year action plan to complete the protection and use of 22 historic and cultural districts and 163 historic buildings through organic renewal.",
+        "zh": "广州出台五年行动计划，五年内完成 22 片历史文化街区、163 处历史建筑的保护利用，推进有机更新。",
+        "zh-hant": "廣州出台五年行動計畫，五年內完成 22 片歷史文化街區、163 處歷史建築的保護利用，推進有機更新。",
+        "ja": "広州市は5か年行動計画を公表し、22の歴史文化街区と163の歴史的建築物の保護・活用を5年で終え、漸進的な再生を進めるとしました。"
+      },
+      "region": "china",
+      "source": "广州日报新花城",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNlJKcFlsSXViaTBDX0xsMjhzc1JybHpFNEFQOUNXYVFPUXE0Rl9IQldVeXVnMHhFaU9wLUdObF9rNmtISEhCdEFLdU1Gdm13V29KS05RZ2NQdVBRTUlvSms2SEV4STdrUTlVRG1LRTRnSkdEVXZ3bGZsQmNjUTdBQUFkbVUweEZNYkE?oc=5",
+      "published": "2026-12-08",
+      "hotspot_ids": [],
+      "themes": [
+        "heritage",
+        "housing"
+      ],
+      "outlets": 3,
+      "criteria": [
+        "official",
+        "outlets"
+      ],
+      "id": "e2"
+    },
+    {
+      "title": {
+        "en": "San Diego council votes to keep city beach parking free",
+        "zh": "圣迭戈市议会投票决定城市海滩继续免费停车",
+        "zh-hant": "聖地牙哥市議會投票決定城市海灘繼續免費停車",
+        "ja": "サンディエゴ市議会、市営ビーチの駐車無料を維持"
+      },
+      "summary": {
+        "en": "After a city council vote, parking at San Diego's city beaches will remain free.",
+        "zh": "经市议会投票，圣迭戈城市海滩的停车将继续免费。",
+        "zh-hant": "經市議會投票，聖地牙哥城市海灘的停車將繼續免費。",
+        "ja": "市議会の採決により、サンディエゴ市営ビーチの駐車場は引き続き無料となります。"
+      },
+      "region": "americas",
+      "source": "NBC 7 San Diego",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMW9JbUxiYnI3emhPZHJJQl94V0x3QUxVVzRsbGI1RHgya0RXa1Nna0FtTHM5aWFuMDRYX0FNNXFGSXpRZF8wRmh2ZmZmY3U2VWJSTER2eW5hd3pOU0tWX2RmOW9XUERPdlBLMWstVjR2NElKU0diazhxbDhBdzRhSnlwRklUeWJRWXNyN3RZX2hWQmRWRHN5cWtyWWFTUHdHYjNCX3pDRdIBrwFBVV95cUxQbWl5VGVpeUo4Y2lPeDRZaF9aQUFFWHRTdTdpVWpDMEY3WVo5RDctaFVVZEJLSkdSUjZxVEd2Xy1ncHY1YXVZMGNyeW45SjJabTZlVzJrVEtZMzl3bDhRaU1lS1BQTjlWWS1VZ3FrWGQzdkpvSHNDWGRDbjQ5NjdpT2hnTmZLX1RhUlhCQzZFcUhlM3psZGtPbFc5MXRPVFdrV1p2Zk1mTmNFR1NtX25z?oc=5",
+      "published": "2026-12-08",
+      "hotspot_ids": [],
+      "themes": [
+        "green",
+        "behavior"
+      ],
+      "outlets": 2,
+      "criteria": [
+        "official",
+        "outlets"
+      ],
+      "id": "e3"
+    },
+    {
+      "title": {
+        "en": "Central Tokyo's annual rainfall hits a record, the first new high in 88 years",
+        "zh": "东京都心年降水量创 1876 年以来最高纪录，88 年来首次刷新",
+        "zh-hant": "東京都心年降水量創 1876 年以來最高紀錄，88 年來首次刷新",
+        "ja": "東京都心の年間降水量、88年ぶりに最多更新"
+      },
+      "summary": {
+        "en": "Central Tokyo's annual precipitation is the highest since records began in 1876, breaking an 88-year-old record, driven by successive typhoons, stalled fronts and 37 straight days of rain.",
+        "zh": "东京都心年降水量达到 1876 年有记录以来的最高值，88 年来首次刷新纪录，原因包括台风接连来袭、锋面停滞以及连续 37 天降雨。",
+        "zh-hant": "東京都心年降水量達到 1876 年有紀錄以來的最高值，88 年來首次刷新紀錄，原因包括颱風接連來襲、鋒面滯留以及連續 37 天降雨。",
+        "ja": "東京都心の年間降水量が1876年の統計開始以降で最多となり、88年ぶりに記録を更新しました。相次ぐ台風や前線の停滞、37日連続の降雨が影響しました。"
+      },
+      "region": "japan",
+      "source": "日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3Nk1pSUFDVmxJbFdFaWR2YzJnelVaT2tBYm02Z2hSSnVwVXdJcE1Dd0w5Y3hQSEdVVnZId0hQbnlsa2Yxb2VwMmhSeEplWVVvUndTNTk4YmxHTF81bFRFeGt5T2dUVXNUbXNldw?oc=5",
+      "published": "2026-12-08",
+      "hotspot_ids": [],
+      "themes": [
+        "climate"
+      ],
+      "outlets": 4,
+      "criteria": [
+        "outlets"
+      ],
+      "id": "e4"
+    },
+    {
+      "title": {
+        "en": "Yokohama abolishes a level crossing closed up to 44 minutes at peak",
+        "zh": "横滨鹤见区废除高峰时段最长关闭 44 分钟的“开不了的道口”",
+        "zh-hant": "橫濱鶴見區廢除尖峰時段最長關閉 44 分鐘的「開不了的平交道」",
+        "ja": "横浜市鶴見区、ピーク時44分の「開かずの踏切」を廃止"
+      },
+      "summary": {
+        "en": "A level crossing in Tsurumi Ward, Yokohama, closed for up to 44 minutes at peak and where people were once left stranded, has been abolished; challenges remain until a replacement pedestrian bridge is built.",
+        "zh": "横滨市鹤见区一处高峰时最长关闭 44 分钟、曾有人被困在道口内的“开不了的道口”被废除；在替代的人行天桥建成之前仍有问题待解决。",
+        "zh-hant": "橫濱市鶴見區一處尖峰時最長關閉 44 分鐘、曾有人被困在平交道內的「開不了的平交道」被廢除；在替代的人行天橋建成之前仍有問題待解決。",
+        "ja": "ピーク時に最大44分閉まり、以前は踏切内に取り残される人もいた横浜市鶴見区の「開かずの踏切」が廃止されました。代わりの歩行者用の橋ができるまでは課題も残ります。"
+      },
+      "region": "japan",
+      "source": "日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxOFFFaDlNNG45Tk5xUml1WGFrVUhuNEU5dWExLTdpQk9xM0FfVUlFV2Zzd0FZMGlac2tIcnIwcHpZV2RuNjV4VnlSaGpQZ2xnbWNPN25lT0NqdU1xdUs0N0k5MjRxQ1Y4aUZ1SGstbDRwR2NKeTlSbUpKVkw?oc=5",
+      "published": "2026-12-07",
+      "hotspot_ids": [],
+      "themes": [
+        "active",
+        "safety"
+      ],
+      "outlets": 3,
+      "criteria": [
+        "outlets"
+      ],
+      "id": "e5"
+    },
+    {
+      "title": {
+        "en": "State Council urban renewal plan for 2026–2030 targets 115,000 old residential compounds",
+        "zh": "国务院城市更新“十五五”规划：改造老旧小区 11.5 万个",
+        "zh-hant": "國務院城市更新「十五五」規劃：改造老舊社區 11.5 萬個",
+        "ja": "国務院の都市更新「第15次5か年」計画、老朽団地11.5万か所を改修"
+      },
+      "summary": {
+        "en": "The State Council's urban renewal plan for the 15th Five-Year period sets a target of renovating 115,000 old residential compounds.",
+        "zh": "国务院城市更新“十五五”规划明确改造老旧小区 11.5 万个。",
+        "zh-hant": "國務院城市更新「十五五」規劃明確改造老舊社區 11.5 萬個。",
+        "ja": "国務院の第15次5か年期の都市更新計画は、老朽化した住宅団地11.5万か所の改修を掲げました。"
+      },
+      "region": "china",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnd0JkNVN6V0ZtRGJFUmsxNW1FbGVPQjVxLWszYWE1TEFxUS1yVmJKQW91blVLeHNMMWY2Z2c0ejdCNlVEbDE4Wld6NWpGX3R1cm1ia1VFUGdReFZTejY2Qg?oc=5",
+      "published": "2026-12-08",
+      "hotspot_ids": [],
+      "themes": [
+        "housing",
+        "governance"
+      ],
+      "outlets": 1,
+      "criteria": [
+        "official"
+      ],
+      "id": "e6"
+    }
+  ],
+  "coverage": {
+    "queries": 99,
+    "failed": [],
+    "items": 908,
+    "stories": 858,
+    "multi_outlet_stories": 36,
+    "papers_candidates": 153,
+    "papers_selected": 12,
+    "by_theme": {
+      "transit": {
+        "stories": 115,
+        "papers": 3
+      },
+      "active": {
+        "stories": 80,
+        "papers": 0
+      },
+      "safety": {
+        "stories": 84,
+        "papers": 6
+      },
+      "smart": {
+        "stories": 82,
+        "papers": 3
+      },
+      "behavior": {
+        "stories": 67,
+        "papers": 0
+      },
+      "housing": {
+        "stories": 78,
+        "papers": 3
+      },
+      "green": {
+        "stories": 71,
+        "papers": 3
+      },
+      "climate": {
+        "stories": 70,
+        "papers": 6
+      },
+      "heritage": {
+        "stories": 59,
+        "papers": 0
+      },
+      "health": {
+        "stories": 81,
+        "papers": 6
+      },
+      "governance": {
+        "stories": 74,
+        "papers": 3
+      }
+    }
+  }
+}

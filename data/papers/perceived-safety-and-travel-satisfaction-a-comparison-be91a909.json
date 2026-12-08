@@ -1,0 +1,68 @@
+{
+  "id": "perceived-safety-and-travel-satisfaction-a-comparison-be91a909",
+  "title": "Perceived Safety and Travel Satisfaction: A Comparison of Car Drivers, Public Transport Passengers and Vulnerable Road Users in Greece",
+  "authors": [
+    "Eva Michelaraki",
+    "George Yannis"
+  ],
+  "venue": "Sustainability",
+  "published": "2026-12-06",
+  "doi": "10.3390/su182312468",
+  "url": "https://doi.org/10.3390/su182312468",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-08",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.33,
+  "journal_h_index": 395,
+  "abstract_source": "Perceived safety and travel satisfaction shape how people experience urban mobility and how they respond to transport policies that aim at safer and more sustainable cities. This study compares perceived safety, travel satisfaction and attitudes towards micromobility between car drivers, public transport passengers and vulnerable road users (motorcyclists, pedestrians and cyclists) in Greece and examines how they relate to the acceptance of the city-wide 30 km/h speed limit. Data from an online survey of 800 respondents were analysed with multivariate ordered probit models of perceived safety and satisfaction with traffic conditions, public transport and parking, as well as with ordinal structural equation models. Perceptions of daily travel were rather negative, as only 23.5% of respondents felt safe, and fewer than one in six were satisfied with traffic conditions, public transport or parking. Public transport passengers felt safer and were more satisfied than car drivers, whereas motorcyclists most often felt very unsafe. No statistically detectable difference in the acceptance of the 30 km/h speed limit was found between transport modes, while pedestrians and cyclists were less likely to believe that the measure reduces crashes but also less concerned about congestion. Higher travel satisfaction was indirectly associated with higher acceptance through lower congestion concerns, while almost half of the respondents considered e-scooters unsafe. The findings suggest that lower speed limits should be combined with improvements in public transport, traffic conditions and infrastructure for vulnerable road users. The results can support national and local authorities in Greece and in other countries adopting city-wide 30 km/h speed limits in designing complementary measures and targeted communication strategies for different groups of road users, contributing to safer and more sustainable urban mobility and to the Sustainable Development Goals on road safety and sustainable cities.",
+  "analysis": {
+    "en": {
+      "title": "Perceived safety and travel satisfaction of drivers, transit riders and vulnerable road users in Greece",
+      "tldr": "In a survey of 800, only 23.5% felt safe; acceptance of a city-wide 30 km/h limit did not differ by mode, and higher satisfaction was linked to acceptance through lower congestion concerns.",
+      "keywords": [
+        "perceived safety",
+        "30 km/h",
+        "travel satisfaction",
+        "Greece"
+      ]
+    },
+    "zh": {
+      "title": "希腊驾车者、公交乘客与弱势道路使用者的安全感和出行满意度",
+      "tldr": "800 人调查中仅 23.5% 感到安全；对全市 30 km/h 限速的接受度在不同出行方式间没有差异，满意度越高的人越少担心拥堵，因而更接受限速。",
+      "keywords": [
+        "安全感",
+        "30 km/h 限速",
+        "出行满意度",
+        "希腊"
+      ]
+    },
+    "zh-hant": {
+      "title": "希臘駕車者、大眾運輸乘客與弱勢道路使用者的安全感和出行滿意度",
+      "tldr": "800 人調查中僅 23.5% 感到安全；對全市 30 km/h 速限的接受度在不同運具間沒有差異，滿意度越高的人越少擔心壅塞，因而更接受速限。",
+      "keywords": [
+        "安全感",
+        "30 km/h 速限",
+        "出行滿意度",
+        "希臘"
+      ]
+    },
+    "ja": {
+      "title": "ギリシャの自動車運転者・公共交通利用者・交通弱者の安全感と移動満足度",
+      "tldr": "800人の調査で安全と感じる人は23.5%のみ。市全域の時速30km制限の受容は交通手段で差がなく、満足度の高い人ほど渋滞への懸念が小さく受容が高い傾向でした。",
+      "keywords": [
+        "体感安全",
+        "時速30km",
+        "移動満足度",
+        "ギリシャ"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-08T05:49:04+00:00"
+}

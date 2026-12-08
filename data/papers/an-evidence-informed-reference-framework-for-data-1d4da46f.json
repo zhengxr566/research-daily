@@ -1,0 +1,71 @@
+{
+  "id": "an-evidence-informed-reference-framework-for-data-1d4da46f",
+  "title": "An Evidence-Informed Reference Framework for Data-Driven Traffic Digital Twins: A Scoping Review of Methods, Data Practices, and Traffic Optimization",
+  "authors": [
+    "Carlos Serrano",
+    "Samuel Lasso",
+    "Carmen Castaño",
+    "Ricardo Caballero",
+    "Michael Freitag"
+  ],
+  "venue": "Smart Cities",
+  "published": "2026-12-07",
+  "doi": "10.3390/smartcities9120213",
+  "url": "https://doi.org/10.3390/smartcities9120213",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-08",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 14.31,
+  "journal_h_index": 86,
+  "abstract_source": "Data-driven traffic digital twins (DTs) are increasingly used to support adaptive traffic management in smart cities, but their methodological and data practices remain fragmented. This study maps approaches and develops an operational reference framework through a scoping review conducted according to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews (PRISMA-ScR). Scopus was searched for peer-reviewed journal articles and conference papers published in English or Spanish between 2020 and 2026. The search, conducted on 10 August 2026, retrieved 1039 records, and 257 studies were included after screening and full-text assessment. Of these, 41 explicitly used DT terminology, whereas 216 contributed DT-enabling methodological evidence. Reinforcement learning (RL) dominated control (71.6%), particularly in DT-enabling studies, led by multi-agent RL, Q-learning, and DQN/Double DQN, while SUMO was the most frequently reported simulation platform (59.5%). Only 33.1% of studies reported a geographic application site, and evidence of documented synchronization, calibration, feedback-loop, and validation was limited, mostly unreported rather than out of scope. Accordingly, the review proposes a six-layer closed-loop structure organized around four analytical subsystems: perception and data acquisition, probabilistic and state modeling, simulation, and intelligent control. The framework serves as an evidence-informed methodological reference for reproducible, deployment-oriented traffic-DT research.",
+  "analysis": {
+    "en": {
+      "title": "An evidence-informed reference framework for data-driven traffic digital twins",
+      "tldr": "A scoping review of 257 studies finds reinforcement learning dominates control (71.6%) and SUMO simulation (59.5%), but few report calibration, synchronisation or validation; it proposes a six-layer closed-loop framework.",
+      "keywords": [
+        "traffic digital twin",
+        "scoping review",
+        "reinforcement learning",
+        "traffic management"
+      ]
+    },
+    "zh": {
+      "title": "数据驱动的交通数字孪生：基于证据的参考框架",
+      "tldr": "对 257 项研究的范围综述发现，控制方法以强化学习为主（71.6%），仿真平台以 SUMO 为主（59.5%），但很少报告校准、同步和验证；文章提出六层闭环框架。",
+      "keywords": [
+        "交通数字孪生",
+        "范围综述",
+        "强化学习",
+        "交通管理"
+      ]
+    },
+    "zh-hant": {
+      "title": "資料驅動的交通數位孿生：基於證據的參考框架",
+      "tldr": "對 257 項研究的範圍綜述發現，控制方法以強化學習為主（71.6%），模擬平台以 SUMO 為主（59.5%），但很少報告校準、同步和驗證；文章提出六層閉環框架。",
+      "keywords": [
+        "交通數位孿生",
+        "範圍綜述",
+        "強化學習",
+        "交通管理"
+      ]
+    },
+    "ja": {
+      "title": "データ駆動型交通デジタルツインの参照フレームワーク",
+      "tldr": "257件の研究のスコーピングレビュー。制御は強化学習（71.6%）、シミュレーションはSUMO（59.5%）が主流だが、較正・同期・検証の報告は少なく、6層の閉ループ枠組みを提案します。",
+      "keywords": [
+        "交通デジタルツイン",
+        "スコーピングレビュー",
+        "強化学習",
+        "交通管理"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-08T05:49:04+00:00"
+}

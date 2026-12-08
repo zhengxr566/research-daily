@@ -1,0 +1,69 @@
+{
+  "id": "selective-displacement-of-urban-agriculture-across-the-a848bae7",
+  "title": "Selective displacement of urban agriculture across the informal settlement continuum of Nairobi, Kenya",
+  "authors": [
+    "Silva Mgunda Namalwa",
+    "Yan Tan",
+    "Jungho Suh"
+  ],
+  "venue": "Discover Sustainability",
+  "published": "2026-12-06",
+  "doi": "10.1007/s43621-026-05107-3",
+  "url": "https://doi.org/10.1007/s43621-026-05107-3",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-08",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 11.11,
+  "journal_h_index": 78,
+  "abstract_source": "Urbanization across Sub-Saharan Africa is rapidly transforming informal settlements, yet comparative evidence on how urban agriculture (UA) is selectively displaced along the informal continuum remains scarce. This study quantifies multi-temporal Land Use Land Cover (LULC) trajectories across Nairobi’s Kangemi (peri-urban) and Dandora (consolidated inner-city) settlements from 2005 to 2025, purposefully selected to represent contrasting spatial typologies. Applying an UA-Space Pressure framework integrating Openness Pressure (OPI) and Conversion Pressure (CPI) indices, we classified Landsat imagery using hybrid ISODATA–Maximum Likelihood algorithms in ERDAS IMAGINE, with accuracy assessment and mapping in ArcGIS Pro. Results reveal divergent spatial trajectories: Kangemi followed an expansion–consolidation pattern (OPI: 0.33 to 0.10), while Dandora exhibited continuous spatial saturation (OPI: 0.35 to 0.66). By 2025, built-up coverage reached 72.5% in Kangemi and 81.2% in Dandora, corresponding to net reductions of 64% and 66% in UA–compatible land, respectively. Transition matrices demonstrate selective displacement: ground-level cultivated plots served as the primary spatial reservoir for built-up expansion in the peri-urban fringe (251.59 ha converted; CPI = 0.70), reflecting a direct social-ecological transformation as agricultural commons were progressively absorbed by residential structures. These spatial shifts coincided with rapid population growth, informal market activity, and regulatory enforcement gaps. While state-led upgrading programs (e.g., KENSUP, KISIP) and infrastructure investments have operated, market-based spatial reorganization has progressively reshaped the built footprint. Future research should prioritize socio-economic impact evaluations, sub-meter remote sensing, ecological tipping points, predictive scenario modelling, and longitudinal policy monitoring. Addressing these dynamics ultimately requires broadening upgrading frameworks toward integrated spatial governance, space-efficient agro-architecture, and protective zoning alongside SDGs 11 and 15.",
+  "analysis": {
+    "en": {
+      "title": "Selective displacement of urban agriculture across Nairobi's informal settlements",
+      "tldr": "Landsat analysis of Kangemi and Dandora (2005–2025) shows built-up land reaching 72–81% and land suited to urban farming shrinking by about two-thirds, with cultivated plots absorbed first on the fringe.",
+      "keywords": [
+        "urban agriculture",
+        "informal settlements",
+        "land use change",
+        "Nairobi"
+      ]
+    },
+    "zh": {
+      "title": "内罗毕非正规住区中城市农业的选择性流失",
+      "tldr": "对 Kangemi 和 Dandora 两个住区 2005–2025 年 Landsat 影像的分析显示，建成区比例达到 72%–81%，适合城市农业的土地减少约三分之二，城郊的耕地最先被住房占用。",
+      "keywords": [
+        "城市农业",
+        "非正规住区",
+        "土地利用变化",
+        "内罗毕"
+      ]
+    },
+    "zh-hant": {
+      "title": "奈洛比非正規聚落中城市農業的選擇性流失",
+      "tldr": "對 Kangemi 和 Dandora 兩個聚落 2005–2025 年 Landsat 影像的分析顯示，建成區比例達到 72%–81%，適合城市農業的土地減少約三分之二，城郊的耕地最先被住宅占用。",
+      "keywords": [
+        "城市農業",
+        "非正規聚落",
+        "土地利用變化",
+        "奈洛比"
+      ]
+    },
+    "ja": {
+      "title": "ナイロビのインフォーマル居住地で選択的に失われる都市農業",
+      "tldr": "Kangemi と Dandora の2005〜2025年のLandsat解析で、市街地は72〜81%に達し、都市農業に使える土地は約3分の2減少。郊外では耕作地が真っ先に住宅に置き換わりました。",
+      "keywords": [
+        "都市農業",
+        "インフォーマル居住地",
+        "土地利用変化",
+        "ナイロビ"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-08T05:49:04+00:00"
+}

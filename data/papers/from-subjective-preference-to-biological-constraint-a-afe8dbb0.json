@@ -1,0 +1,69 @@
+{
+  "id": "from-subjective-preference-to-biological-constraint-a-afe8dbb0",
+  "title": "From subjective preference to biological constraint: a neuroscience perspective of urban form",
+  "authors": [
+    "Alexandros A. Lavdas"
+  ],
+  "venue": "Urban Informatics",
+  "published": "2026-12-07",
+  "doi": "10.1007/s44212-026-00120-3",
+  "url": "https://doi.org/10.1007/s44212-026-00120-3",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s44212-026-00120-3.pdf",
+  "source": "Crossref",
+  "source_ids": {
+    "s2": "297292804"
+  },
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-08",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.14,
+  "journal_h_index": 22,
+  "abstract_source": "Modern cities represent one of the greatest achievements of human ingenuity, concentrating knowledge, economic activity, and cultural exchange at a scale no previous human society has approached. And yet they are also, by considerable evidence, making people unwell. Urban living seems to correlate with elevated stress, higher rates of mood disorders, fatigue, and reduced life satisfaction — a pattern robust enough across studies and populations that it can no longer be attributed to confounding alone. When attempting to explain why, urban research has focused extensively on variables such as crowding, inequality, pollution, and social fragmentation, while paying surprisingly little attention to the morphology of the visual environment itself. The point of this Perspective paper is that aesthetic preference in the built environment is not a cultural accident or a matter of individual taste, but is grounded in biology. Social and cultural factors clearly modulate aesthetic judgment, but they do not create the perceptual and affective systems through which humans respond to visual structure. The forms we are drawn to, and the forms that leave us indifferent, or worse, reflect the operation of perceptual systems shaped over a very long evolutionary history. Environments that systematically violate the expectations those systems carry, may constitute a chronic stressor. If this is the case, then architecture may need to be reconsidered partly as a public-health variable rather than solely a cultural or artistic one. And it has been operating, for the better part of a century, largely without that knowledge.",
+  "analysis": {
+    "en": {
+      "title": "From subjective preference to biological constraint: a neuroscience perspective on urban form",
+      "tldr": "This Perspective argues that aesthetic responses to buildings are rooted in evolved perceptual systems, so environments that violate them may be a chronic stressor and architecture a public-health variable.",
+      "keywords": [
+        "urban form",
+        "neuroscience",
+        "aesthetics",
+        "mental health"
+      ]
+    },
+    "zh": {
+      "title": "从主观偏好到生物约束：城市形态的神经科学视角",
+      "tldr": "这篇观点文章认为，人对建筑形态的审美反应根植于进化形成的感知系统；违背这些系统的环境可能成为慢性压力源，建筑应被视为公共健康变量。",
+      "keywords": [
+        "城市形态",
+        "神经科学",
+        "审美",
+        "心理健康"
+      ]
+    },
+    "zh-hant": {
+      "title": "從主觀偏好到生物約束：城市形態的神經科學視角",
+      "tldr": "這篇觀點文章認為，人對建築形態的審美反應根植於演化形成的感知系統；違背這些系統的環境可能成為慢性壓力源，建築應被視為公共衛生變數。",
+      "keywords": [
+        "城市形態",
+        "神經科學",
+        "審美",
+        "心理健康"
+      ]
+    },
+    "ja": {
+      "title": "主観的な好みから生物学的制約へ：都市形態の神経科学的視点",
+      "tldr": "建物への美的反応は進化した知覚システムに根ざしており、それに反する環境は慢性的なストレス要因になりうるため、建築を公衆衛生の変数として捉え直すべきだと論じるパースペクティブ論文です。",
+      "keywords": [
+        "都市形態",
+        "神経科学",
+        "美学",
+        "メンタルヘルス"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-08T05:49:04+00:00"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "compliance-dependent-effects-of-variable-message-sign-2839fcf5",
+  "title": "Compliance-Dependent Effects of Variable Message Sign Strategies on Bridge Traffic Safety and Efficiency: A Microsimulation Study of the 15 Temmuz Şehitler Bridge, Istanbul",
+  "authors": [
+    "Sohaib Abed",
+    "Zeynel Baran Yıldırım",
+    "Ali Almusawi"
+  ],
+  "venue": "Systems",
+  "published": "2026-12-06",
+  "doi": "10.3390/systems14121577",
+  "url": "https://doi.org/10.3390/systems14121577",
+  "pdf_url": null,
+  "source": "Crossref",
+  "source_ids": {},
+  "topics": [
+    "city"
+  ],
+  "digest_date": "2026-12-08",
+  "citations": 0,
+  "open_access": true,
+  "journal_impact": 8.42,
+  "journal_h_index": 94,
+  "abstract_source": "Variable message sign (VMS) evaluations in simulation usually assume full or fixed driver compliance. A SUMO model of the 15 Temmuz Şehitler Bridge, Istanbul, tested six strategies (no sign, advisory speed, advisory headway, lane-change restriction, a large-vehicle lane rule and a combined message) across three demand levels, three large-vehicle shares, dry and rain-and-fog weather, four advisory speeds and four compliance levels, ten replications each (10,260 runs, plus 1005 sensitivity runs). Safety was measured as conflicts per 100 vehicle-kilometres under nine definitions. At its best advisory speed, the combined message removed 74.3% of conflicts and the headway advisory 62.6%, at throughput costs of 11.5% and 8.1%; the benefit was mainly behavioural in rain and fog, partly volume-related in dry conditions. Averages conceal reversals: a 60 km/h advisory gave 3.98 conflicts per 100 veh-km at full compliance but 27.06 at 25% compliance, a penalty that graded compliance reduced but did not remove; lane control gained far more in rain and fog, through longer headways and gentler braking; and one strategy ranked first under five conflict definitions and last under a sixth conflict definition. The combined message was lowest-conflict in 57 of 72 scenarios. Driver behaviour was uncalibrated, so results compare strategies rather than predict conflicts.",
+  "analysis": {
+    "en": {
+      "title": "Variable message signs on Istanbul's 15 July Martyrs Bridge: effects depend on driver compliance",
+      "tldr": "Over 10,000 SUMO runs show a combined message cut conflicts by 74.3% at an 11.5% throughput cost, but a 60 km/h advisory that works at full compliance performs far worse at 25% compliance.",
+      "keywords": [
+        "variable message sign",
+        "driver compliance",
+        "traffic conflicts",
+        "microsimulation"
+      ]
+    },
+    "zh": {
+      "title": "可变情报板策略对大桥交通安全与效率的影响取决于驾驶员遵从度：伊斯坦布尔“7·15 烈士大桥”微观仿真",
+      "tldr": "超过 1 万次 SUMO 仿真显示，组合信息可减少 74.3% 的冲突，代价是通行能力下降 11.5%；但 60 km/h 限速建议在完全遵从时有效，遵从度降至 25% 时效果大幅变差。",
+      "keywords": [
+        "可变情报板",
+        "驾驶员遵从度",
+        "交通冲突",
+        "微观仿真"
+      ]
+    },
+    "zh-hant": {
+      "title": "可變資訊標誌策略對大橋交通安全與效率的影響取決於駕駛人遵從度：伊斯坦堡「7·15 烈士大橋」微觀模擬",
+      "tldr": "超過 1 萬次 SUMO 模擬顯示，組合訊息可減少 74.3% 的衝突，代價是通行能力下降 11.5%；但 60 km/h 速限建議在完全遵從時有效，遵從度降至 25% 時效果大幅變差。",
+      "keywords": [
+        "可變資訊標誌",
+        "駕駛人遵從度",
+        "交通衝突",
+        "微觀模擬"
+      ]
+    },
+    "ja": {
+      "title": "可変情報板の効果はドライバーの遵守率次第：イスタンブール「7月15日殉教者の橋」のミクロシミュレーション",
+      "tldr": "1万回超のSUMO実行で、複合メッセージは交通量を11.5%犠牲にして錯綜を74.3%減らしましたが、60km/hの推奨速度は遵守率100%では有効でも25%では大きく悪化しました。",
+      "keywords": [
+        "可変情報板",
+        "遵守率",
+        "交通錯綜",
+        "ミクロシミュレーション"
+      ]
+    }
+  },
+  "model": "claude (manual, Claude Code session)",
+  "generated_at": "2026-12-08T05:49:04+00:00"
+}
